@@ -12,4 +12,4 @@ copy .env.example .env     # then put your keys into .env
 python config.py           # checks that the keys are loaded
 ```
 
-See `DECISIONS.md` for the design log.
+See `WRITEUP.md` for the project report (updated every session) and `DECISIONS.md` for the design log.
