@@ -56,3 +56,20 @@ Newest entries at the bottom.
 - **Problem:** The OpenAI key was also set as a Windows environment variable, which by default overrides `.env`, so a different key could be used without anyone noticing.
 - **Options considered:** Rely on the environment variable; make `.env` win.
 - **Decision:** `load_dotenv(override=True)`, so `.env` is the single source of truth.
+
+## D8. Commit run logs to git (2026-11-04)
+- **Problem:** Run logs are the evidence for the evaluation.
+- **Options considered:** Commit `runs/`; ignore it in git.
+- **Decision:** Commit `runs/`. The files are small JSON and give a graded history of every run.
+
+## D9. LLM gateway silently substitutes the model (2026-11-04) — OPEN
+- **Problem:** The new OpenAI-format key in `.env` goes to a third-party gateway (`OPENAI_BASE_URL` = heyroute.ai), not to OpenAI. The gateway offers 8 models and none is gpt-6-luna. A request for `gpt-6-luna` was answered by `gpt-6.1-sol` with no error.
+- **What we measured:** `response.model` = `gpt-6.1-sol`. At OpenAI list prices that is $2 / $10 per 1M tokens instead of $0.10 / $0.50, about 20x more. The gateway's own prices are unknown.
+- **What we changed:** `call_llm()` now records the model that actually answered, prices each call by that model (unknown models are counted as "unpriced"), and warns when it differs from the one requested. Run logs list `models_used`.
+- **Decision:** Pending. Either (a) use the gateway and pick one of its models explicitly, or (b) use an official OpenAI key with gpt-6-luna.
+
+## D10. Search tool output (2026-11-04)
+- **Problem:** What the search tool returns to the agents.
+- **What we tried:** One real query ("who won the 2026 FIFA World Cup"), plus one with an invalid key.
+- **What we measured:** 8 organic results in about 1 s; the top 3 were correct and authoritative (FIFA, Britannica). 3 of 8 were video or social pages (YouTube, Facebook) that won't give useful text, and 1 was off-topic. With an invalid key we got a clean `SearchError` (HTTP 403) and the key was not shown.
+- **Decision:** Return only organic results as `SearchResult(query, rank, title, url, snippet, date)`. Skip video and social domains later, in the fetch stage (note for stage 4).

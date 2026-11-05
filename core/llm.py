@@ -5,6 +5,7 @@ Every agent calls `call_llm()`. To switch to a local Ollama model later, only th
 also serves an OpenAI-compatible Chat Completions endpoint.
 """
 
+import warnings
 from dataclasses import dataclass, field
 
 from openai import OpenAI
@@ -45,10 +46,14 @@ def call_llm(messages: list[dict], budget: Budget, tools: list[dict] | None = No
 
     response = _get_client().chat.completions.create(**kwargs)
 
+    # Some gateways silently substitute another model; record and price the one that ACTUALLY answered.
+    if not response.model.startswith(config.LLM_MODEL):
+        warnings.warn(f"requested model '{config.LLM_MODEL}' but '{response.model}' answered", stacklevel=2)
+
     usage = response.usage
     details = usage.prompt_tokens_details
     cached = (details.cached_tokens or 0) if details else 0
-    budget.add_llm_usage(usage.prompt_tokens, cached, usage.completion_tokens)
+    budget.add_llm_usage(response.model, usage.prompt_tokens, cached, usage.completion_tokens)
 
     msg = response.choices[0].message
     return LLMResponse(

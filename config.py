@@ -19,6 +19,7 @@ LLM_REASONING_EFFORT = "low"     # none | low | medium | high ...
 PRICES_PER_M_TOKENS = {
     "gpt-6-luna":   {"input": 0.10, "cached_input": 0.01,  "output": 0.50},
     "gpt-5.4-mini": {"input": 0.75, "cached_input": 0.075, "output": 4.50},
+    "gpt-6.1-sol":  {"input": 2.00, "cached_input": 0.10,  "output": 10.00},
 }
 SERPER_COST_PER_QUERY = 0.001    # ~$1 / 1k queries after free credits
 
