@@ -62,11 +62,14 @@ Newest entries at the bottom.
 - **Options considered:** Commit `runs/`; ignore it in git.
 - **Decision:** Commit `runs/`. The files are small JSON and give a graded history of every run.
 
-## D9. LLM gateway silently substitutes the model (2026-11-04) — OPEN
+## D9. LLM gateway silently substitutes the model (2026-11-04)
 - **Problem:** The new OpenAI-format key in `.env` goes to a third-party gateway (`OPENAI_BASE_URL` = heyroute.ai), not to OpenAI. The gateway offers 8 models and none is gpt-6-luna. A request for `gpt-6-luna` was answered by `gpt-6.1-sol` with no error.
 - **What we measured:** `response.model` = `gpt-6.1-sol`. At OpenAI list prices that is $2 / $10 per 1M tokens instead of $0.10 / $0.50, about 20x more. The gateway's own prices are unknown.
 - **What we changed:** `call_llm()` now records the model that actually answered, prices each call by that model (unknown models are counted as "unpriced"), and warns when it differs from the one requested. Run logs list `models_used`.
-- **Decision:** Pending. Either (a) use the gateway and pick one of its models explicitly, or (b) use an official OpenAI key with gpt-6-luna.
+- **Options considered:** (a) keep the gateway (the user has credit there) and pick one of its models explicitly; (b) use an official OpenAI key with gpt-6-luna.
+- **What we tried:** A tool-calling test ("What time is it in Tokyo?" with a `get_time` tool) on gpt-6.1-terra and gpt-5.6-terra.
+- **What we measured:** Both answered as themselves (no substitution) and made a correct tool call: `get_time({"city":"Tokyo"})`, 51 input / 18 output tokens. heyroute's pricing page loads its prices with JavaScript, so the real prices couldn't be read.
+- **Decision:** (a) heyroute with **gpt-6.1-terra** (OpenAI list price $1 / $5 per 1M tokens, half of gpt-6.1-sol and cheaper than gpt-5.6-terra). Cost estimates use OpenAI list prices; check real spend on the heyroute dashboard. This replaces the model choice in D3.
 
 ## D10. Search tool output (2026-11-04)
 - **Problem:** What the search tool returns to the agents.

@@ -11,15 +11,17 @@ from dotenv import load_dotenv
 load_dotenv(override=True)  # .env wins over system environment variables
 
 # --- LLM ---------------------------------------------------------------------
-LLM_PROVIDER = "openai"          # later: "ollama"
-LLM_MODEL = "gpt-6-luna"
+LLM_PROVIDER = "openai"          # OpenAI-compatible API; endpoint = OPENAI_BASE_URL in .env (heyroute.ai). Later: "ollama"
+LLM_MODEL = "gpt-6.1-terra"      # must be a model the gateway actually serves (see DECISIONS.md D9)
 LLM_REASONING_EFFORT = "low"     # none | low | medium | high ...
 
-# USD per 1M tokens (standard tier, checked 2026-10-26 on OpenAI's pricing page).
+# USD per 1M tokens. OpenAI list prices (checked 2026-10-26), used as an ESTIMATE:
+# heyroute's own per-token prices could not be read from its site, so check real spend on its dashboard.
 PRICES_PER_M_TOKENS = {
-    "gpt-6-luna":   {"input": 0.10, "cached_input": 0.01,  "output": 0.50},
-    "gpt-5.4-mini": {"input": 0.75, "cached_input": 0.075, "output": 4.50},
-    "gpt-6.1-sol":  {"input": 2.00, "cached_input": 0.10,  "output": 10.00},
+    "gpt-6.1-terra": {"input": 1.00, "cached_input": 0.05,  "output": 5.00},
+    "gpt-5.6-terra": {"input": 2.00, "cached_input": 0.20,  "output": 12.00},
+    "gpt-6.1-sol":   {"input": 2.00, "cached_input": 0.10,  "output": 10.00},
+    "gpt-6-luna":    {"input": 0.10, "cached_input": 0.01,  "output": 0.50},
 }
 SERPER_COST_PER_QUERY = 0.001    # ~$1 / 1k queries after free credits
 
