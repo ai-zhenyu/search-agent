@@ -1,0 +1,155 @@
+"""Search agent: question -> search queries -> Google results (via Serper) -> ranked candidate URLs.
+
+The LLM decides WHAT to search and WHICH results look useful. It never answers the question.
+Results are shown to the model with short IDs (R1, R2, ...) and the model picks IDs, not URLs,
+so it cannot mistype or invent a URL.
+"""
+
+import datetime
+import json
+import re
+from urllib.parse import urlparse
+
+import config
+from core.agent_loop import Tool, run_agent
+from core.budget import Budget
+from core.schemas import SearchAgentOutput, SearchResult
+from tools.serper import SearchError, serper_search
+
+SYSTEM_PROMPT = """You are the search agent in a web research system. Your only job is to find web pages \
+that are likely to contain the information needed to answer the user's question. You do NOT answer the question.
+
+Today's date is {today}.
+
+How to work:
+1. Call web_search with a focused query. Use different angles across searches (key entities, exact terms, \
+add a year for time-sensitive questions). You may run at most {max_queries} searches in total; stop early \
+if the results already look sufficient.
+2. Each result has an ID like R7. Judge results by their title, domain, snippet and date.
+3. When done, reply with ONLY a JSON object, no other text:
+{{"selected": ["R3", "R1", ...], "notes": "<one sentence on why>"}}
+List up to {max_candidates} result IDs, best first. Prefer authoritative or primary sources, pages whose \
+snippet directly addresses the question, recent pages for time-sensitive questions, and a mix of domains."""
+
+
+def _domain(url: str) -> str:
+    host = urlparse(url).hostname or ""
+    return host.removeprefix("www.")
+
+
+def _is_skipped(url: str) -> bool:
+    d = _domain(url)
+    return any(d == s or d.endswith("." + s) for s in config.SKIP_DOMAINS)
+
+
+def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
+    queries: list[str] = []
+    all_results: list[SearchResult] = []
+    by_id: dict[str, SearchResult] = {}     # "R1" -> result (only results shown to the model)
+    seen_urls: set[str] = set()
+
+    def web_search(query: str) -> str:
+        if len(queries) >= config.MAX_QUERIES_PER_ROUND:
+            return f"ERROR: search limit ({config.MAX_QUERIES_PER_ROUND}) reached. Give your final JSON answer now."
+        queries.append(query)
+        try:
+            results = serper_search(query, budget)
+        except SearchError as e:
+            return f"ERROR: search failed ({e})"
+        all_results.extend(results)
+
+        lines = []
+        for r in results:
+            if _is_skipped(r.url) or r.url in seen_urls:
+                continue
+            seen_urls.add(r.url)
+            rid = f"R{len(by_id) + 1}"
+            by_id[rid] = r
+            date = f" ({r.date})" if r.date else ""
+            lines.append(f"[{rid}] {r.title} | {_domain(r.url)}{date}\n     {r.snippet}")
+        return "\n".join(lines) or "No new results (all were duplicates or video/social pages)."
+
+    tool = Tool(
+        name="web_search",
+        description="Search Google. Returns up to "
+                    f"{config.RESULTS_PER_QUERY} results, each with an ID, title, domain, date and snippet.",
+        parameters={
+            "type": "object",
+            "properties": {"query": {"type": "string", "description": "The Google search query"}},
+            "required": ["query"],
+        },
+        func=web_search,
+    )
+    prompt = SYSTEM_PROMPT.format(
+        today=datetime.date.today().isoformat(),
+        max_queries=config.MAX_QUERIES_PER_ROUND,
+        max_candidates=config.MAX_CANDIDATES,
+    )
+    result = run_agent(prompt, question, [tool], budget)
+
+    candidates, notes = _parse_selection(result.final_text, by_id)
+    used_fallback = not candidates
+    if used_fallback:
+        # The agent gave no usable selection: fall back to Google's order across all queries.
+        candidates = list(by_id.values())[: config.MAX_CANDIDATES]
+
+    return SearchAgentOutput(
+        queries=queries,
+        candidates=candidates,
+        all_results=all_results,
+        notes=notes,
+        stopped_reason=result.stopped_reason,
+        used_fallback=used_fallback,
+        trace=result.trace,
+    )
+
+
+def _parse_selection(text: str | None, by_id: dict[str, SearchResult]) -> tuple[list[SearchResult], str]:
+    """Extract {"selected": [...], "notes": ...} from the model's reply. Unknown IDs are ignored."""
+    if not text:
+        return [], ""
+    match = re.search(r"\{.*\}", text, re.DOTALL)
+    try:
+        data = json.loads(match.group(0)) if match else {}
+    except json.JSONDecodeError:
+        return [], ""
+    picked, seen = [], set()
+    for rid in data.get("selected", []):
+        rid = str(rid).strip().upper()
+        if rid in by_id and rid not in seen:
+            seen.add(rid)
+            picked.append(by_id[rid])
+    return picked[: config.MAX_CANDIDATES], str(data.get("notes", ""))
+
+
+if __name__ == "__main__":
+    # Stage 3 demo. Usage:
+    #   python -m agents.search_agent "your question"
+    #   python -m agents.search_agent --eval      (runs eval/questions.jsonl, checks gold domains)
+    import sys
+    import time
+
+    def show(question: str, gold_domains: list[str] | None = None) -> None:
+        b = Budget()
+        start = time.perf_counter()
+        out = run_search_agent(question, b)
+        print(f"\nQ: {question}  [{time.perf_counter() - start:.1f}s]")
+        for t in out.trace:
+            print(f"   step {t['step']}: {t['tool']}({t['args']})")
+        print(f"   stopped: {out.stopped_reason}{'  (FALLBACK to Google order)' if out.used_fallback else ''}")
+        print(f"   notes: {out.notes}")
+        for i, c in enumerate(out.candidates, 1):
+            print(f"   {i}. {_domain(c.url):28} {c.title[:70]}")
+        if gold_domains is not None:
+            hits = sorted({_domain(c.url) for c in out.candidates
+                           if any(_domain(c.url).endswith(g) for g in gold_domains)})
+            print(f"   gold-domain hits: {hits or 'NONE'}")
+        print(f"   cost: {b.summary()}")
+
+    if sys.argv[1:] == ["--eval"]:
+        with open("eval/questions.jsonl", encoding="utf-8") as f:
+            for line in f:
+                q = json.loads(line)
+                show(q["question"], q["gold_domains"])
+    else:
+        show(" ".join(sys.argv[1:]) or "Who won the 2026 FIFA World Cup final, and what was the score?")

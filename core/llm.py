@@ -19,7 +19,12 @@ _client: OpenAI | None = None
 def _get_client() -> OpenAI:
     global _client
     if _client is None:
-        _client = OpenAI(api_key=config.get_key("OPENAI_API_KEY"))
+        # The SDK's default timeout is 10 minutes; fail fast instead and let it retry.
+        _client = OpenAI(
+            api_key=config.get_key("OPENAI_API_KEY"),
+            timeout=config.LLM_TIMEOUT_SECONDS,
+            max_retries=config.LLM_MAX_RETRIES,
+        )
     return _client
 
 

@@ -76,3 +76,47 @@ Newest entries at the bottom.
 - **What we tried:** One real query ("who won the 2026 FIFA World Cup"), plus one with an invalid key.
 - **What we measured:** 8 organic results in about 1 s; the top 3 were correct and authoritative (FIFA, Britannica). 3 of 8 were video or social pages (YouTube, Facebook) that won't give useful text, and 1 was off-topic. With an invalid key we got a clean `SearchError` (HTTP 403) and the key was not shown.
 - **Decision:** Return only organic results as `SearchResult(query, rank, title, url, snippet, date)`. Skip video and social domains later, in the fetch stage (note for stage 4).
+
+## D11. First evaluation set (2026-12-07)
+- **Problem:** We need real questions to measure each stage against, before the full eval in stage 6.
+- **Options considered:** Wait for stage 6; draft 5 now and grow to 20-30 later.
+- **Decision:** 5 draft questions in `eval/questions.jsonl`, one of each type: simple fact, recent event, comparison, numeric, disputed. Each has `expected_answer`, `key_facts` (regexes a correct answer must match), `gold_domains` (trusted sites, used to measure recall) and `notes`. To be reviewed by the user.
+
+## D12. Search agent design (2026-12-07)
+- **Problem:** How the search agent picks queries and hands on URLs.
+- **Options considered:** (a) The LLM writes queries and we return every result; (b) the LLM writes queries AND picks results; (c) the LLM returns URLs vs. result IDs.
+- **What we tried:** (b) with IDs. Each result is shown to the model as `[R7] title | domain (date) / snippet`, and the model ends with `{"selected": ["R3", ...], "notes": ...}`.
+- **Decision:**
+  - IDs instead of URLs, so the model can't mistype or invent a URL; unknown IDs are dropped.
+  - Video and social domains (`SKIP_DOMAINS`) are hidden from the model but kept in `all_results` for recall scoring. This moves the filtering from stage 4 (D10) into the search agent, so the model doesn't waste picks on them.
+  - Duplicate URLs across queries are shown only once.
+  - The query limit is enforced inside the tool: past the limit, the tool returns an error telling the model to finish.
+  - If the selection can't be parsed, fall back to Google's order (`used_fallback` is logged).
+  - Today's date goes in the prompt, so time-sensitive questions search for recent pages.
+  - Up to `MAX_CANDIDATES = 8` candidates (more than the 5 pages fetched, to cover fetch failures).
+- **What we measured** (the 5 eval questions, `python -m agents.search_agent --eval`):
+
+  | Q | Searches | LLM calls | Candidates | Gold-domain hits | Cost | Time |
+  |---|---|---|---|---|---|---|
+  | q01 Everest | 1 | 2 | 3 | bbc.com | $0.0026 | 109 s |
+  | q02 World Cup | 1 | 2 | 5 | fifa.com, britannica.com, foxsports.com | $0.0025 | 44 s |
+  | q03 Nigeria vs Brazil | 3 (in parallel) | 2 | 4 | un.org, worldbank.org, worldometers.info | $0.0056 | 78 s |
+  | q04 JWST cost | 3 | 4 | 4 | science.nasa.gov | $0.0069 | 149 s |
+  | q05 Nile vs Amazon | 2 | 3 | 4 | britannica.com, nationalgeographic.com | $0.0046 | 151 s |
+
+  - 5/5 questions have at least one gold-domain candidate; total cost $0.022.
+  - The agent adapts: 1 search for easy questions, up to 3 for harder ones. It used `site:` queries on its own (q04, q05) and ran 3 searches at once in q03.
+  - It picked 3-5 candidates, never 8, so there are few backups if fetching fails.
+  - **Risk noticed:** the model sometimes puts the answer it already believes into the query ("8848.86", "$9.7 billion"). That can bias the search toward confirming what it already thinks. Watch this in stage 6; a possible prompt fix is "don't include a suspected answer in queries".
+
+## D13. LLM request timeout (2026-12-07)
+- **Problem:** The first eval run hung for over 400 s with no output. The OpenAI SDK's default timeout is 10 minutes, so one slow gateway request blocks the whole run.
+- **Decision:** `LLM_TIMEOUT_SECONDS = 60` with `LLM_MAX_RETRIES = 2` in `config.py`, passed to the client in `core/llm.py`.
+
+## D14. Gateway latency (2026-12-07) — OPEN
+- **Problem:** Search-agent runs took 44-151 s each.
+- **What we tried:** Timed a one-word request ("Reply with one word: ok"), with no retries.
+- **What we measured:** gpt-6.1-terra took about 10-11 s per call (one cold call took 24 s), the same with reasoning effort "low" or "none". gpt-5.6-terra and gpt-6.1-sol took 11-12 s. So the heyroute gateway adds a fixed ~10 s to every call, whatever the model. It is not our code and not the model's reasoning.
+- **Impact:** A full run (search agent 2-4 calls + answer agent 1 + critic 1-2) will take roughly 1-2 minutes. A 30-question eval would take about 1 hour.
+- **Options:** (a) accept it and keep LLM calls per run low; (b) ask heyroute support; (c) use an official OpenAI key for speed.
+- **Decision:** Pending (user).

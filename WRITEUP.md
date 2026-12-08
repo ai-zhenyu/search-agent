@@ -2,7 +2,7 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-11-04):** Stages 0–2 of 8 done. LLM gateway and model chosen and verified. The Google search tool works. Next: stage 3, the agent loop and the search agent.
+**Status (2026-12-07):** Stages 0–3 of 8 done. The search agent works end to end and found a trusted source for 5/5 draft evaluation questions at about $0.004 per question. Open issue: the LLM gateway adds about 10 s per call. Next: stage 4, the fetch agent.
 
 ---
 
@@ -45,6 +45,8 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 - **`core/llm.py` → `call_llm()`:** the only function that talks to an LLM. Swapping providers (for example a local Ollama model) only touches this file and `config.py`.
 - **`core/budget.py` → `Budget`:** one per run. It counts tokens, searches and pages, estimates the cost, and stops the run when a hard limit is reached.
 - **`config.py`:** the model, prices and all hard limits in one place.
+- **`core/agent_loop.py` → `run_agent()`:** the hand-written agent loop. Each turn, the LLM either asks for tool calls (we run them and send back the results) or gives a final answer. After `MAX_AGENT_STEPS`, one last call with tools disabled forces an answer. Tool errors go back to the model as text so it can recover.
+- **`agents/search_agent.py`:** the model searches with a `web_search` tool. It sees results as short IDs (`[R7] title | domain (date) / snippet`) and finishes with `{"selected": ["R3", ...], "notes": ...}`. Picking IDs instead of URLs means it can't invent a URL. Video and social sites are hidden from it, and duplicates are removed.
 
 ### Hard limits (per run)
 
@@ -83,14 +85,34 @@ Citation support will be checked automatically: each citation's quote must appea
 | 2. Search tool | "who won the 2026 FIFA World Cup" | 8 results in ~1 s; top 3 correct and authoritative (FIFA, Britannica: Spain 1–0 Argentina, extra time). 3 of 8 were YouTube/Facebook pages with no usable text, and 1 was off-topic |
 | 2. Search tool | Invalid API key | Clean `SearchError` (HTTP 403); the key was not shown |
 | Model check | Tool-calling test on gpt-6.1-terra | Called `get_time({"city":"Tokyo"})` correctly; the answering model matched the requested one |
+| 3. Search agent | 5 draft eval questions | 5/5 have a trusted-domain candidate (details below) |
 
-**Spend so far:** under $0.01 in LLM calls (estimated) and a handful of Serper searches from the free credits.
+### Stage 3: search agent on the 5 draft evaluation questions
+
+| Q | Type | Searches | Candidates | Trusted ("gold") domains found | Cost | Time |
+|---|---|---|---|---|---|---|
+| q01 Everest height | simple fact | 1 | 3 | bbc.com | $0.0026 | 109 s |
+| q02 World Cup 2026 | recent event | 1 | 5 | fifa.com, britannica.com, foxsports.com | $0.0025 | 44 s |
+| q03 Nigeria vs Brazil | comparison | 3 | 4 | un.org, worldbank.org, worldometers.info | $0.0056 | 78 s |
+| q04 JWST cost | numeric | 3 | 4 | science.nasa.gov (plus gao.gov, planetary.org) | $0.0069 | 149 s |
+| q05 Nile vs Amazon | disputed | 2 | 4 | britannica.com, nationalgeographic.com | $0.0046 | 151 s |
+
+**Observations:**
+- The agent decides how hard to work: 1 search for easy questions, 2–3 for harder ones.
+- It used `site:nasa.gov` and `site:britannica.com` queries on its own, and in q03 it ran three searches at once.
+- For the disputed question (q05) it deliberately picked sources from both sides.
+- It picks only 3–5 candidates, which leaves few backups if pages fail to download in stage 4.
+- **Risk:** the model sometimes puts the answer it already believes into the query (for example "8848.86"). That could bias the search toward confirming its prior belief. We'll watch for this in the evaluation.
+
+**Spend so far:** about $0.03 in LLM calls (estimated) and about 15 Serper searches from the free credits.
 
 ## 6. Problems found and how we handled them
 
 1. **The gateway silently substituted the model (D9).** We asked for `gpt-6-luna`, which the gateway doesn't offer, and `gpt-6.1-sol` answered with no error. That model costs about 20× more at list prices, and the logs would have recorded the wrong model. **Fix:** `call_llm()` now records and prices the model that *actually* answered and warns when it differs from the requested one. We then switched to a model the gateway really serves.
 2. **A system environment variable overrode `.env` (D7).** An old OpenAI key set in Windows would have taken priority over `.env`. **Fix:** `.env` is now always the source of truth.
 3. **The real gateway prices are unknown.** heyroute's pricing page loads its prices with JavaScript, so cost estimates use OpenAI list prices. **To do:** compare against the heyroute dashboard.
+4. **The first evaluation run hung (D13).** The OpenAI SDK waits up to 10 minutes per request by default. **Fix:** a 60 s timeout with 2 retries.
+5. **The gateway is slow (D14, open).** Even a one-word reply takes about 10 s, for every model on the gateway, with or without reasoning. A full run will take about 1–2 minutes. **Design consequence:** keep the number of LLM calls per run low.
 
 ## 7. Session log
 
@@ -107,11 +129,15 @@ Citation support will be checked automatically: each citation's quote must appea
 - Decided to commit run logs to git.
 - Started this writeup.
 
+### Session 3 — 2026-12-07
+- Drafted the first 5 evaluation questions (`eval/questions.jsonl`), one of each type, with expected answers, key facts and trusted domains (D11).
+- **Stage 3:** built the agent loop (`core/agent_loop.py`) and the search agent (`agents/search_agent.py`) (D12). Ran it on all 5 questions: each found at least one trusted source, at about $0.004 per question.
+- Fixed a hang by adding an LLM timeout (D13). Measured gateway latency of about 10 s per call across all models (D14, open).
+
 ## 8. Next steps
 
-1. **Stage 3:** hand-written agent loop and the search agent (first use of tool calling).
-2. **Stage 4:** fetch agent (download pages, extract text, skip video and social pages, log failures).
+1. **Stage 4:** fetch agent (download pages, extract the main text, log failures).
 3. **Stage 5:** answer agent, orchestrator, terminal app and run logs: the first end-to-end system.
-4. **Stage 6:** the first 5 evaluation questions and a scoring script.
+4. **Stage 6:** a scoring script over the 5 questions, then grow the set to 20–30.
 5. **Stage 7:** critic agent and the search-again loop, measured against stage 6.
 6. **Stage 8 (optional):** frontend.

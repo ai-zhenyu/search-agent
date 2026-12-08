@@ -14,6 +14,8 @@ load_dotenv(override=True)  # .env wins over system environment variables
 LLM_PROVIDER = "openai"          # OpenAI-compatible API; endpoint = OPENAI_BASE_URL in .env (heyroute.ai). Later: "ollama"
 LLM_MODEL = "gpt-6.1-terra"      # must be a model the gateway actually serves (see DECISIONS.md D9)
 LLM_REASONING_EFFORT = "low"     # none | low | medium | high ...
+LLM_TIMEOUT_SECONDS = 60
+LLM_MAX_RETRIES = 2
 
 # USD per 1M tokens. OpenAI list prices (checked 2026-10-26), used as an ESTIMATE:
 # heyroute's own per-token prices could not be read from its site, so check real spend on its dashboard.
@@ -34,6 +36,13 @@ MAX_CHARS_PER_PAGE = 6000
 MAX_TOKENS_PER_RUN = 30_000
 MAX_OUTPUT_TOKENS_PER_CALL = 2000
 MAX_AGENT_STEPS = 6
+MAX_CANDIDATES = 8               # URLs the search agent may hand on (more than MAX_PAGES_FETCHED, to cover fetch failures)
+
+# Pages that rarely give usable text (video, social). Hidden from the search agent; still kept in the logs.
+SKIP_DOMAINS = (
+    "youtube.com", "youtu.be", "facebook.com", "instagram.com", "tiktok.com",
+    "x.com", "twitter.com", "linkedin.com", "pinterest.com",
+)
 FETCH_TIMEOUT_SECONDS = 15
 
 # --- Paths -------------------------------------------------------------------
