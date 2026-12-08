@@ -44,7 +44,9 @@ def run_agent(
     tools: list[Tool],
     budget: Budget,
     max_steps: int = config.MAX_AGENT_STEPS,
+    require_tool_first: bool = False,
 ) -> AgentResult:
+    """require_tool_first: force a tool call on step 1 (e.g. the search agent must search at least once)."""
     messages = [
         {"role": "system", "content": system_prompt},
         {"role": "user", "content": user_message},
@@ -56,7 +58,8 @@ def run_agent(
 
     try:
         for step in range(1, max_steps + 1):
-            reply = call_llm(messages, budget, tools=tool_schemas)
+            choice = "required" if require_tool_first and step == 1 else None
+            reply = call_llm(messages, budget, tools=tool_schemas, tool_choice=choice)
             messages.append(reply.message)
 
             if not reply.tool_calls:

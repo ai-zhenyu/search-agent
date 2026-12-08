@@ -85,17 +85,19 @@ def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
         max_queries=config.MAX_QUERIES_PER_ROUND,
         max_candidates=config.MAX_CANDIDATES,
     )
-    result = run_agent(prompt, question, [tool], budget)
+    result = run_agent(prompt, question, [tool], budget, require_tool_first=True)
 
-    candidates, notes = _parse_selection(result.final_text, by_id)
-    used_fallback = not candidates
-    if used_fallback:
-        # The agent gave no usable selection: fall back to Google's order across all queries.
-        candidates = list(by_id.values())[: config.MAX_CANDIDATES]
+    selected, notes = _parse_selection(result.final_text, by_id)
+    used_fallback = not selected
+    # Agent's picks first, then the remaining results in Google's order as backups (about a third
+    # of pages fail to download, so a short list can leave too few pages).
+    backups = [r for r in by_id.values() if r not in selected]
+    candidates = (selected + backups)[: config.MAX_CANDIDATES]
 
     return SearchAgentOutput(
         queries=queries,
         candidates=candidates,
+        selected_count=len(selected),
         all_results=all_results,
         notes=notes,
         stopped_reason=result.stopped_reason,

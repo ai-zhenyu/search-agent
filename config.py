@@ -38,10 +38,11 @@ MAX_OUTPUT_TOKENS_PER_CALL = 2000
 MAX_AGENT_STEPS = 6
 MAX_CANDIDATES = 8               # URLs the search agent may hand on (more than MAX_PAGES_FETCHED, to cover fetch failures)
 
-# Pages that rarely give usable text (video, social). Hidden from the search agent; still kept in the logs.
+# Pages that rarely give usable text (video, social, login walls). Hidden from the search agent; still kept in the logs.
 SKIP_DOMAINS = (
     "youtube.com", "youtu.be", "facebook.com", "instagram.com", "tiktok.com",
     "x.com", "twitter.com", "linkedin.com", "pinterest.com",
+    "quora.com", "reddit.com",   # always failed in stage 4 (login wall / JavaScript-only)
 )
 FETCH_TIMEOUT_SECONDS = 15
 

@@ -18,10 +18,45 @@ class SearchResult:
 
 
 @dataclass
+class FetchedPage:
+    """Clean main-body text of one downloaded page."""
+    url: str
+    title: str
+    text: str                 # truncated to MAX_CHARS_PER_PAGE
+    chars: int                # length of the full extracted text, before truncation
+    truncated: bool
+    seconds: float
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class FetchFailure:
+    url: str
+    error: str
+    seconds: float
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class FetchAgentOutput:
+    pages: list[FetchedPage]          # successful pages, in candidate order (at most MAX_PAGES_FETCHED)
+    failures: list[FetchFailure]
+    unused: list[str]                 # fetched fine but not kept (the page limit was already reached)
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
 class SearchAgentOutput:
     """What the search agent hands to the next stage."""
     queries: list[str]                    # queries actually sent to Serper, in order
-    candidates: list[SearchResult]        # chosen URLs, best first (at most MAX_CANDIDATES)
+    candidates: list[SearchResult]        # agent's picks first, then backups in Google order (at most MAX_CANDIDATES)
+    selected_count: int                   # how many of `candidates` the agent picked itself
     all_results: list[SearchResult]       # every result seen, including skipped domains (for recall scoring)
     notes: str = ""                       # the agent's one-line reasoning
     stopped_reason: str = "final"         # "final" | "max_steps" | "budget"

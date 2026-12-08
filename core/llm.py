@@ -35,8 +35,16 @@ class LLMResponse:
     message: dict = field(default_factory=dict)      # assistant message to append to the history
 
 
-def call_llm(messages: list[dict], budget: Budget, tools: list[dict] | None = None) -> LLMResponse:
-    """Send a conversation to the LLM, record token usage in `budget`, and return the reply."""
+def call_llm(
+    messages: list[dict],
+    budget: Budget,
+    tools: list[dict] | None = None,
+    tool_choice: str | None = None,
+) -> LLMResponse:
+    """Send a conversation to the LLM, record token usage in `budget`, and return the reply.
+
+    tool_choice: None/"auto" lets the model decide; "required" forces it to call a tool.
+    """
     budget.check_tokens()
 
     kwargs = {
@@ -48,6 +56,8 @@ def call_llm(messages: list[dict], budget: Budget, tools: list[dict] | None = No
         kwargs["reasoning_effort"] = config.LLM_REASONING_EFFORT
     if tools:
         kwargs["tools"] = tools
+        if tool_choice:
+            kwargs["tool_choice"] = tool_choice
 
     response = _get_client().chat.completions.create(**kwargs)
 

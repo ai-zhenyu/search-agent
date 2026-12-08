@@ -119,4 +119,36 @@ Newest entries at the bottom.
 - **What we measured:** gpt-6.1-terra took about 10-11 s per call (one cold call took 24 s), the same with reasoning effort "low" or "none". gpt-5.6-terra and gpt-6.1-sol took 11-12 s. So the heyroute gateway adds a fixed ~10 s to every call, whatever the model. It is not our code and not the model's reasoning.
 - **Impact:** A full run (search agent 2-4 calls + answer agent 1 + critic 1-2) will take roughly 1-2 minutes. A 30-question eval would take about 1 hour.
 - **Options:** (a) accept it and keep LLM calls per run low; (b) ask heyroute support; (c) use an official OpenAI key for speed.
-- **Decision:** Pending (user).
+- **Decision:** (a), the user's choice: accept the latency, keep LLM calls per run low, and run eval batches in the background.
+
+## D15. Fetch agent design (2026-12-07)
+- **Problem:** Turn candidate URLs into clean main-body text, reliably and quickly.
+- **Options considered:** Raw HTML (too noisy and long); BeautifulSoup with hand-written rules; trafilatura (a library built for main-text extraction); a headless browser (handles JavaScript pages but is heavy and slow).
+- **What we tried:** trafilatura on httpx downloads with a normal browser User-Agent; all candidates fetched in parallel threads; keep the first `MAX_PAGES_FETCHED` successes in ranking order; failures recorded with a reason.
+- **What we measured** (5 fixed test URLs): all 5 handled in 1.0 s total. britannica.com (872 chars) and cnbc.com (4,896 chars) OK. fifa.com gave **0 characters**: the page is rendered by JavaScript, so the downloaded HTML has no article text. YouTube gave 164 chars (rejected). A nonexistent domain gave a clean ConnectError.
+- **Decision:**
+  - trafilatura with no headless browser (keeps it simple and fast).
+  - Pages under 300 characters count as failures (paywall, login or JavaScript page).
+  - PDFs are rejected for now (possible later addition).
+  - Extra candidates act as backups.
+  - Known gap: JavaScript-only sites like fifa.com can't be read, even when they're the best source.
+
+## D16. Search + fetch fixes after the first end-to-end measurement (2026-12-07)
+- **Problem:** First search-then-fetch run on the 5 eval questions (`python -m agents.fetch_agent --eval`):
+  - q01: the agent **never searched**. It replied straight away (1 LLM call, 0 searches, 0 pages).
+  - About a third of downloads failed (6/19: JavaScript pages, 403 blocks, PDFs), while the agent picked only 3-6 candidates. q03 and q05 ended up with only 2 pages each.
+  - q05's 2 surviving pages both argued "Amazon is longer". The Britannica page for the other side failed, so the evidence was one-sided.
+- **Options considered:** For skipped searches: a stronger prompt instruction, or `tool_choice="required"` on step 1 (guaranteed by the API). For too few pages: ask the model to pick more (costs nothing extra but isn't guaranteed), or automatically add the unpicked results as backups (deterministic).
+- **What we tried:** `tool_choice="required"` on the first step (`run_agent(require_tool_first=True)`), and padding candidates with unpicked results in Google order up to `MAX_CANDIDATES`. The agent's own picks stay first.
+- **What we measured** (run 1 → run 2):
+
+  | Metric | Run 1 | Run 2 |
+  |---|---|---|
+  | Questions whose key facts appear in fetched text | 4/5 | **5/5** |
+  | Pages fetched (q01-q05) | 0, 3, 2, 4, 2 (11) | 3, 4, 5, 4, 5 (**21**) |
+  | Backup pages among those fetched | n/a | 8 of 21 |
+  | Fetch failures | 6/19 | 11/32 (403/429 blocks, JavaScript pages, Quora/Reddit login walls) |
+  | Cost for 5 questions | ~$0.015 | ~$0.021 |
+  | q05 evidence | one-sided (pro-Amazon) | both sides (Guinness, Britannica, USGS, National Geographic, Wikipedia) |
+
+- **Decision:** Keep both fixes. Also add quora.com and reddit.com to `SKIP_DOMAINS` (5/5 of their fetches failed); not re-measured yet.
