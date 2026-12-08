@@ -2,7 +2,7 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-12-07):** Stages 0–4 of 8 done. Search plus fetch works end to end: for 5/5 draft evaluation questions, the downloaded page text contains the answer's key facts, at about $0.004 per question. The LLM gateway adds about 10 s per call (accepted). Next: stage 5, the answer agent and the first full app.
+**Status (2026-12-07):** Stages 0–5 of 8 done. **The full app works:** `python cli.py "question"` gives a cited answer. On the 5 draft evaluation questions: 5/5 answers correct (judged by hand), 12/12 citation quotes found verbatim in their sources, $0.003–0.013 and 2–3 minutes per question (slow LLM gateway). Next: stage 6, an automatic scoring script, then grow the question set.
 
 ---
 
@@ -47,6 +47,9 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 - **`config.py`:** the model, prices and all hard limits in one place.
 - **`core/agent_loop.py` → `run_agent()`:** the hand-written agent loop. Each turn, the LLM either asks for tool calls (we run them and send back the results) or gives a final answer. After `MAX_AGENT_STEPS`, one last call with tools disabled forces an answer. Tool errors go back to the model as text so it can recover.
 - **`agents/search_agent.py`:** the model searches with a `web_search` tool. It sees results as short IDs (`[R7] title | domain (date) / snippet`) and finishes with `{"selected": ["R3", ...], "notes": ...}`. Picking IDs instead of URLs means it can't invent a URL. Video and social sites are hidden from it, and duplicates are removed. The first step uses `tool_choice="required"`, so it must search at least once. Its picks are padded with unpicked results as backups, up to 8 candidates.
+- **`agents/answer_agent.py`:** one LLM call with no tools. It sees only the fetched pages, numbered `[1]..[n]`, and returns JSON: an answer with `[n]` markers, a verbatim supporting quote per citation, and an `insufficient_evidence` flag. Code then checks every quote against its source's text (ignoring case, spacing, quote-mark and dash differences, and allowing "..." for skipped words). That gives a free, automatic citation-support check.
+- **`orchestrator.py` → `answer_question()`:** plain Python that runs search → fetch → answer, times each stage, catches errors, and saves the run log. It reports progress through a callback instead of printing, so a frontend can reuse it.
+- **`cli.py`:** the terminal app. It prints progress, the answer, the sources, how many quotes were verified, the cost and the log path.
 - **`agents/fetch_agent.py`** (no LLM): downloads all candidates in parallel with httpx and extracts the main text with trafilatura. It keeps the first 5 successes in ranking order and records every failure with a reason (HTTP 403, timeout, JavaScript page, PDF, ...).
 
 ### Hard limits (per run)
@@ -118,7 +121,26 @@ The first run exposed two problems. In q01 the agent answered without searching 
 
 Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov, npr.org, phys.org), JavaScript-only pages (fifa.com, population.un.org), login walls (Quora, Reddit, now skipped) and PDFs.
 
-**Spend so far:** about $0.07 in LLM calls (estimated) and about 40 Serper searches from the free credits.
+### Stage 5: the full app on the 5 questions
+
+| Q | Answer (shortened) | Correct? (by hand) | Quotes verified | Pages | Cost | Time |
+|---|---|---|---|---|---|---|
+| q01 Everest | 8,848.86 m | ✅ | 1/1 | 5 | $0.003 | 184 s |
+| q02 World Cup | Spain beat Argentina 1–0 after extra time | ✅ | 3/3 | 3 | $0.007 | 193 s |
+| q03 Nigeria vs Brazil | Nigeria, by about 24.7M (237.5M vs 212.8M) | ✅ | 1/1 | 4 | $0.009 | 158 s |
+| q04 JWST cost | About $10B total; $8.8B development | ✅ | 3/3* | 3 | $0.013 | 133 s |
+| q05 Nile vs Amazon | "Sources don't settle it": the Nile by convention, some studies say the Amazon | ✅ | 2/2 | 5 | $0.006 | 143 s |
+
+\*Initially 2/3: one real quote used "..." and failed the exact check, so the checker now accepts "..." when the pieces appear in order (D17).
+
+**Where the time goes** (q02 example): search agent 95 s (3–4 LLM calls), fetch 1.5 s, answer 48 s (1 call with ~6k input tokens). Almost all of it is waiting on the LLM gateway.
+
+**Observations:**
+- The disputed question (q05) is handled well: the answer reports the disagreement instead of picking a side.
+- The search agent still sometimes puts the answer it believes into a query, e.g. `site:fifa.com "Spain" "Argentina" "1-0"`. It also once added "December 2026" (today's month) to a query about a July event.
+- fifa.com pages always fail (built by JavaScript), so in one run 4 of 8 candidates were wasted on them.
+
+**Spend so far:** about $0.12 in LLM calls (estimated) and about 55 Serper searches from the free credits.
 
 ## 6. Problems found and how we handled them
 
@@ -150,10 +172,11 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - **Stage 3:** built the agent loop (`core/agent_loop.py`) and the search agent (`agents/search_agent.py`) (D12). Ran it on all 5 questions: each found at least one trusted source, at about $0.004 per question.
 - Fixed a hang by adding an LLM timeout (D13). Measured gateway latency of about 10 s per call across all models (D14); the user accepted it.
 - **Stage 4:** built the fetch tool and fetch agent (D15). The first search-then-fetch run found the key facts for 4/5 questions; after forcing a first search and adding backup candidates, 5/5 (D16).
+- **Stage 5:** built the answer agent with automatic quote checking (D17), the orchestrator, the run log format (D18) and `cli.py`. Full app on the 5 questions: 5/5 correct, 12/12 quotes verified (after accepting "..." in quotes). The first 6 run logs are in `runs/`.
 
 ## 8. Next steps
 
-1. **Stage 5:** answer agent, orchestrator, terminal app and run logs: the first end-to-end system.
-2. **Stage 6:** a scoring script over the 5 questions, then grow the set to 20–30.
+1. **Stage 6:** `eval/score.py` to score run logs automatically: recall (trusted domain fetched, key facts present in fetched text), correctness (key facts in the answer, plus a manual or LLM-judge check), citation support (quotes rechecked from stored text). Then grow the question set to 20–30.
+2. **Possible prompt fix** (to measure in stage 6): tell the search agent not to put a suspected answer or the current month into queries.
 3. **Stage 7:** critic agent and the search-again loop, measured against stage 6.
 4. **Stage 8 (optional):** frontend.

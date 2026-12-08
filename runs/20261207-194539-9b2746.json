@@ -1,0 +1,495 @@
+{
+  "run_id": "20261207-194539-9b2746",
+  "started_at": "2026-12-07T19:45:39",
+  "question": "How much did the James Webb Space Telescope cost to build and launch, in US dollars?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-terra",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "RUNS_DIR": "runs"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "James Webb Space Telescope cost to build and launch total US dollars NASA",
+          "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+          "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO"
+        ],
+        "candidates": [
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 2,
+            "title": "How much does the James Webb Space Telescope cost?",
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "snippet": "The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft ...",
+            "date": "Oct 25, 2021"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 7,
+            "title": "James Webb Space Telescope: Project Nearing Completion, but Work to Resolve Challenges Continues",
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "snippet": "Now estimated to cost $9.7 billion, the project's costs have nearly doubled and its launch date has been delayed by over 7 years since its cost ...",
+            "date": "May 13, 2021"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 3,
+            "title": "IG-24-014 - Audit of the Nancy Grace Roman Space Telescope Project",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/07/ig-24-014.pdf",
+            "snippet": "Webb, launched in December 2021 with a life-cycle cost estimate of $10 billion, was designed to continue Hubble's work and has the capability to ...",
+            "date": "Jul 31, 2024"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 5,
+            "title": "protecting the american taxpayer:highlighting efforts to ...",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/ct-23-001.pdf?emrc=6ae18b48da5b6",
+            "snippet": "From its inception in 1999 when early estimates ranged from $1 billion to $3.5 billion, the final cost of the telescope ballooned to close to $10 billion.",
+            "date": null
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 2,
+            "title": "NASA Lessons from Ongoing Major Projects Could Improve Future Outcomes",
+            "url": "https://www.gao.gov/assets/720/718989.pdf",
+            "snippet": "GAO found that cost growth for the now $10 billion James Webb Space Telescope would have reverberating effects on the NASA acquisition ...",
+            "date": "Feb 9, 2022"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 1,
+            "title": "James Webb Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+            "snippet": "Casani (JPL), found that the earliest possible launch date was late 2015, at an additional cost of US$1.5 billion (bringing the total to US$6.5 billion).",
+            "date": null
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 1,
+            "title": "Managing Risk for the James Webb Space Telescope Deployment ...",
+            "url": "https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf",
+            "snippet": "by P Kalia · 2023 · Cited by 8 — The $10 billion JWST is perhaps the most ambitious astronomy mission ・ on 12 July 2022. cost overruns and schedule delays ・ human errors cost the program $ ...",
+            "date": null
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 2,
+            "title": "NASA Awards Moon Base Transportation, Technology ...",
+            "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+            "snippet": "The CLPS 2 framework is a 10-year, multiple-award, contract with a combined maximum value of $10 billion.",
+            "date": "Nov 7, 2026"
+          }
+        ],
+        "selected_count": 5,
+        "all_results": [
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 1,
+            "title": "James Webb Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+            "snippet": "Casani (JPL), found that the earliest possible launch date was late 2015, at an additional cost of US$1.5 billion (bringing the total to US$6.5 billion).",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 2,
+            "title": "How much does the James Webb Space Telescope cost?",
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "snippet": "The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft ...",
+            "date": "Oct 25, 2021"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 3,
+            "title": "Why fund the $10 billion James Webb Space Telescope? : r/Physics",
+            "url": "https://www.reddit.com/r/Physics/comments/rpi7ym/why_fund_the_10_billion_james_webb_space_telescope/",
+            "snippet": "JWST total cost will be $9.7 billion over 24 years. But that's just 0.0095% of U.S. spending during the same period — essentially a single penny ...",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 4,
+            "title": "How much did it cost to manufacture James Webb telescope?",
+            "url": "https://www.reddit.com/r/jameswebb/comments/slww0t/how_much_did_it_cost_to_manufacture_james_webb/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 5,
+            "title": "Did NASA made the right choice investing billions in James Webb?",
+            "url": "https://www.facebook.com/groups/431250069492791/posts/967118185905974/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 6,
+            "title": "Why would building a second James Webb Telescope cost almost as much as the first one, even after resolving initial problems?",
+            "url": "https://www.quora.com/Why-would-building-a-second-James-Webb-Telescope-cost-almost-as-much-as-the-first-one-even-after-resolving-initial-problems",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 7,
+            "title": "James Webb Space Telescope: Project Nearing Completion, but Work to Resolve Challenges Continues",
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "snippet": "Now estimated to cost $9.7 billion, the project's costs have nearly doubled and its launch date has been delayed by over 7 years since its cost ...",
+            "date": "May 13, 2021"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch total US dollars NASA",
+            "rank": 8,
+            "title": "James Webb Space Telescope cost and value explained",
+            "url": "https://www.facebook.com/MarkusEggerEPS/posts/this-is-the-james-webb-space-telescope-one-of-the-most-amazing-scientific-machin/10163922824347169/",
+            "snippet": "This is the James Webb Space Telescope. One of the most amazing scientific machines ever built. \n\nBy the time it was all said and done, it cost about ...",
+            "date": null
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 1,
+            "title": "Managing Risk for the James Webb Space Telescope Deployment ...",
+            "url": "https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf",
+            "snippet": "by P Kalia · 2023 · Cited by 8 — The $10 billion JWST is perhaps the most ambitious astronomy mission ・ on 12 July 2022. cost overruns and schedule delays ・ human errors cost the program $ ...",
+            "date": null
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 2,
+            "title": "NASA Awards Moon Base Transportation, Technology ...",
+            "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+            "snippet": "The CLPS 2 framework is a 10-year, multiple-award, contract with a combined maximum value of $10 billion.",
+            "date": "Nov 7, 2026"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 3,
+            "title": "IG-24-014 - Audit of the Nancy Grace Roman Space Telescope Project",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/07/ig-24-014.pdf",
+            "snippet": "Webb, launched in December 2021 with a life-cycle cost estimate of $10 billion, was designed to continue Hubble's work and has the capability to ...",
+            "date": "Jul 31, 2024"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 4,
+            "title": "NASA'S CHALLENGES TO MEETING COST, SCHEDULE, AND ...",
+            "url": "https://oig.nasa.gov/docs/IG-12-021.pdf",
+            "snippet": "NASA estimated JWST would cost $2.6 billion to develop and launch in 2014; however, it is now projected to cost $6.2 billion to develop and ...",
+            "date": "Sep 27, 2012"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 5,
+            "title": "protecting the american taxpayer:highlighting efforts to ...",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/ct-23-001.pdf?emrc=6ae18b48da5b6",
+            "snippet": "From its inception in 1999 when early estimates ranged from $1 billion to $3.5 billion, the final cost of the telescope ballooned to close to $10 billion.",
+            "date": null
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 6,
+            "title": "Executive Summary",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/ig-11-014.pdf?emrc=6ad69c9885d11",
+            "snippet": "Among other projects, we conducted a review of the $75 million in Recovery Act funds allocated to the James Webb Space Telescope (JWST) Project ...",
+            "date": "Mar 3, 2011"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 7,
+            "title": "report",
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/sar0315.pdf?emrc=6ad7a2fc3e119",
+            "snippet": "Today, the JWST's revised baseline life-cycle cost estimate is $8.84 billion and its expected launch date is October 2018.",
+            "date": "Mar 31, 2015"
+          },
+          {
+            "query": "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+            "rank": 8,
+            "title": "Spring 2020 Semiannual Report",
+            "url": "https://oig.nasa.gov/docs/SAR-2020-SPRING.pdf",
+            "snippet": "Overall, the Agency has spent almost $10 billion on the Program with a cost baseline of $11.3 billion.",
+            "date": "Apr 30, 2020"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 1,
+            "title": "Hertz: James Webb Telescope Still on Schedule for Launch Despite GAO Concerns",
+            "url": "https://spacenews.com/39039hertz-james-webb-telescope-still-on-schedule-for-launch-despite-gao/",
+            "snippet": "The JWST program, which the GAO says has about $2.76 billion remaining in its development budget, received $628 million last year, per NASA's ...",
+            "date": "Jan 10, 2014"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 2,
+            "title": "NASA Lessons from Ongoing Major Projects Could Improve Future Outcomes",
+            "url": "https://www.gao.gov/assets/720/718989.pdf",
+            "snippet": "GAO found that cost growth for the now $10 billion James Webb Space Telescope would have reverberating effects on the NASA acquisition ...",
+            "date": "Feb 9, 2022"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 3,
+            "title": "The James Webb Space Telescope",
+            "url": "https://www.congress.gov/crs-product/IF10940",
+            "snippet": "NASA developed a revised plan for the project, with a life-cycle cost of $8.835 billion and a launch date in FY2018. NASA has established March ...",
+            "date": "Aug 3, 2018"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 4,
+            "title": "NASA Lessons from Ongoing Major Projects Can Inform Management of Future Space Telescopes",
+            "url": "https://www.congress.gov/117/meeting/house/114271/witnesses/HHRG-117-SY16-Wstate-RussellW-20211201.pdf",
+            "snippet": "The JWST project has experienced significant cost increases and schedule delays. initial cost estimates for JWST ranged from $1 billion to $3.5 ...",
+            "date": "Dec 1, 2021"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 5,
+            "title": "NASA Human Space Exploration: Significant Investments in Future Capabilities Require Strengthened Management Oversight",
+            "url": "https://www.gao.gov/products/gao-21-105",
+            "snippet": "NASA awarded billions of dollars in development and production contracts to support flights beyond Artemis I, but the flight schedule has ...",
+            "date": "Dec 15, 2020"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 6,
+            "title": "Webb Telescope Continues To Have Problems, GAO Says",
+            "url": "https://spacenews.com/34977webb-telescope-continues-to-have-problems-gao-says/",
+            "snippet": "JWST's total projected cost has risen to $8.8 billion since 2009, when NASA estimated that it could build and operate the infrared telescope ...",
+            "date": "Jan 19, 2023"
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 7,
+            "title": "JWST Project Report to the PMC",
+            "url": "https://ntrs.nasa.gov/api/citations/20120015638/downloads/20120015638.pdf?attachment=true",
+            "snippet": "JWST is a general astrophysics mission for use by the international astronomical community ▪ Often described as the successor to the Hubble Space Telescope,",
+            "date": null
+          },
+          {
+            "query": "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO",
+            "rank": 8,
+            "title": "NASA's James Webb Space Telescope: Report Details Health of Project",
+            "url": "https://www.leonarddavid.com/nasas-james-webb-space-telescope-report-details-health-of-project/",
+            "snippet": "JWST is one of NASA's most complex and expensive projects, at an anticipated cost of $8.8 billion. reports the effort remains on schedule and ...",
+            "date": "Dec 15, 2014"
+          }
+        ],
+        "notes": "The Planetary Society breaks down spacecraft development and total mission costs, while GAO and NASA oversight sources provide authoritative overall estimates.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"James Webb Space Telescope cost to build and launch total US dollars NASA\"}",
+            "result_preview": "[R1] James Webb Space Telescope | en.wikipedia.org\n     Casani (JPL), found that the earliest possible launch date was late 2015, at an additional cost of US$1.5 billion (bringing the total to US$6.5 "
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch\"}",
+            "result_preview": "[R4] Managing Risk for the James Webb Space Telescope Deployment ... | ntrs.nasa.gov\n     by P Kalia · 2023 · Cited by 8 — The $10 billion JWST is perhaps the most ambitious astronomy mission ・ on 12 "
+          },
+          {
+            "step": 3,
+            "tool": "web_search",
+            "args": "{\"query\":\"JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO\"}",
+            "result_preview": "[R12] Hertz: James Webb Telescope Still on Schedule for Launch Despite GAO Concerns | spacenews.com (Jan 10, 2014)\n     The JWST program, which the GAO says has about $2.76 billion remaining in its de"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "title": "How much does the James Webb Space Telescope cost?",
+            "text": "How much does the James Webb Space Telescope cost?\nWritten by \nCasey Dreier\nChief of Space Policy, The Planetary Society                                                                                                                                                                            \nOctober 25, 2021\nThe James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft development between 2003 and 2021; $861 million is planned to support five years of operations. Adjusted for inflation to 2020 dollars, the lifetime cost to NASA will be approximately $10.8 billion.\nThat is only NASA’s portion. The European Space Agency provided the Ariane 5 launch vehicle and two of the four science instruments for an estimated cost of €700 million. The Canadian Space Agency contributed sensors and scientific instrumentation, which cost approximately CA$200 million.\nThis places the James Webb Space Telescope among the most expensive scientific platforms in history, comparable only to the Hubble Space Telescope and the Large Hadron Collider at CERN.\nNASA’s contributions to the telescope were not paid out all at once, but spread out over the course of two decades. Annual expenditures vary depending on the particular needs of the project and how many highly-trained technicians, engineers, and scientists are assigned to the program at any given time. This type of cost phasing makes it easier for NASA to shoulder the expenses of a large project year-to-year. Despite its delays and cost overruns, the project never required more than 3% of NASA's annual budget.\nNASA's annual obligations for the James Webb Space Telescope (JWST) project, not adjusted for inflation. The spacecraft will begin its operational phase in FY 2022. Amounts after the current year are official projections. Source: NASA Budget Requests FYs 2005 - 2022.\nYou can access the raw data behind the charts in this article via this Google Spreadsheet.\nThe Webb telescope was not always planned to be a megaproject. It was originally estimated to cost $4.96 billion and launch in 2014. But serious mismanagement and under-resourcing during critical early planning stages caused the ambitious spacecraft to fall behind schedule. After NASA restructured the project to launch in 2018 the total cost increased to $8.8 billion. In the intervening years, the program struggled to address serious technical problems, further delaying the launch to 2021. This final delay added yet another billion dollars to the total cost.\nThis did not come without consequences for NASA’s Astrophysics Division, which is responsible for the agency’s space telescope missions. Since 2003, one out of every three dollars spent on astrophysics has gone toward the Webb telescope, crowding out and delaying other projects. Only a handful of small missions have launched in the last decade. The Nancy Grace Roman Space Telescope, the top recommendation of the National Academy of Sciences’ decadal survey for the 2010s, will not launch until 2027 at the earliest.\nDevelopment costs of NASA's James Webb Space Telescope (JWST) represented a significant portion of total spending on all astrophysics programs, as demonstrated by this chart comparing annual program obligations. Between 2003 and 2022, 1 out of every 3 dollars spent on astrophysics went to the JWST project. Amounts after the current year are official projections. Source: NASA Budget Requests FYs 2005 - 2022.\nMost scientists believe this investment will be worth it. For comparison, the Hubble Space Telescope also suffered years of delays and billions of dollars in cost overruns, but it is arguably the most successful space science project of all time. As of 2021, the program had produced over 18,000 peer-reviewed publications that had been cited more than a million times in the scientific literature. It literally revealed new perspectives on the cosmos and is one of a handful of scientific projects to become a household name. Few (if any) people now wish that the Hubble had been canceled during its troubled development period. The James Webb Space Telescope, with its ability to peer further into space and time than the Hubble, is expected to provide similar rewards to our scientific knowledge.\nIt is also important to consider the cost of the James Webb Space Telescope in context. Not only are its costs spread out over more than two decades, but its total cost pales in comparison to human spaceflight projects, infrastructure spending, or even a partial border wall. Compared to the hundreds of billions of dollars the United States spends per year on defense, social, and medical safety net programs, the James Webb Space Telescope’s cost is a rounding error.\nTo quantify this, in the same 2003 - 2026 period that NASA will spend $9.7 billion on Webb, the United States government will spend, in total, approximately $101 trillion. The James Webb Space Telescope accounts for a mere 0.0095% of all U.S. spending during this period — the equivalent of setting aside a single penny out of a 100 dollars to answer fundamental questions about our cosmos.\nThe James Webb Space Telescope is expensive for a purely scientific endeavor, but perhaps that says more about our society’s limited investments in science than anything else. Should the mission succeed, the dollars and cents it took to create this technological marvel will look paltry compared to the priceless insights it provides into our cosmos.\nPowered by people like you\nTogether, we make space exploration and discoveries possible. Please make your gift today to keep that work going strong into 2027 and beyond.\nDonate",
+            "chars": 5688,
+            "truncated": false,
+            "seconds": 0.13
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+            "title": "James Webb Space Telescope - Wikipedia",
+            "text": "James Webb Space Telescope\n| James Webb Space Telescope |  | \n|---|---|\n| Names | Next Generation Space Telescope (NGST; 1996–2002) James Webb Space Telescope (JWST; 2002–present) | \n|---|---|\n| Mission type | Astronomy | \n| Operator | STScI (NASA)[1] / ESA / CSA | \n| COSPAR ID | 2021-130A | \n| SATCAT no. | 50463 | \n| Website | jwst.nasa.gov webbtelescope.org | \n| Mission duration |  | \n| Spacecraft properties |  | \n| Manufacturer |  | \n| Launch mass | 6,500 kg (14,300 lb)[4] | \n| Dimensions | 21.197 × 14.162 m (69.54 × 46.46 ft),[5] sunshield | \n| Power | 2 kW | \n| Start of mission |  | \n| Launch date | 25 December 2021, 12:20 UTC[4] | \n| Rocket | Ariane 5 ECA+ (S/N 5113, Flight VA256) | \n| Launch site | Guiana, ELA-3 | \n| Contractor | Arianespace | \n| Entered service | 12 July 2022 | \n| Orbital parameters |  | \n| Reference system | Sun–Earth L2 orbit | \n| Regime | Halo orbit | \n| Periapsis altitude | 250,000 km (160,000 mi)[6] | \n| Apoapsis altitude | 832,000 km (517,000 mi)[6] | \n| Period | 6 months | \n| Main telescope |  | \n| Type | Korsch telescope | \n| Diameter | 6.5 m (21 ft) | \n| Focal length | 131.4 m (431 ft) | \n| Focal ratio | f/20.2 | \n| Collecting area | 25.4 m2 (273 sq ft)[7] | \n| Wavelengths | 0.6–28.5 μm (orange to mid-infrared) | \n| Transponders |  | \n| Band |  | \n| Bandwidth |  | \n| Instruments |  | \n| Elements |  | \n| James Webb Space Telescope mission logo Large Strategic Science Missions Astrophysics Division |  | \nThe James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope.[9] This enables investigations across many fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.[10][11][12]\nDespite Webb's mirror diameter being 2.7 times larger than that of the Hubble Space Telescope, it produces images of comparable resolution because it observes in the infrared spectrum, which has longer wavelengths than the Hubble's visible spectrum. The longer the wavelength the telescope is designed to observe, the larger the information-gathering surface (mirrors in the infrared spectrum or antenna area in the millimeter and radio ranges) required to achieve the desired resolution.\nThe Webb was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, French Guiana. In January 2022, it arrived at its destination, a solar orbit near the Sun–Earth L2 Lagrange point, about 1.5 million kilometers (930,000 mi) from Earth. The telescope's first image was released to the public on 11 July 2022.[13]\nThe U.S. National Aeronautics and Space Administration (NASA) led Webb's design and development and partnered with two central agencies: the European Space Agency (ESA) and the Canadian Space Agency (CSA). The NASA Goddard Space Flight Center in Maryland managed telescope development, while the Space Telescope Science Institute in Baltimore on the Homewood Campus of Johns Hopkins University operates Webb. The primary contractor for the project was Northrop Grumman.\nThe telescope is named after James E. Webb, who was the administrator of NASA from 1961 to 1968 during the Mercury, Gemini, and Apollo programs.\nWebb's primary mirror consists of 18 hexagonal mirror segments made of gold-plated beryllium, which together create a 6.5-meter-diameter (21 ft) mirror, compared with Hubble's 2.4 m (7 ft 10 in). This gives Webb a light-collecting area of about 25 m2 (270 sq ft), about six times that of Hubble. Unlike Hubble, which observes in the near ultraviolet, visible, and near infrared spectra (0.1–2.5 μm),[14] Webb observes a lower frequency range, from long-wavelength visible light (red) through mid-infrared (0.6–28.5 μm).[15] The telescope must be kept extremely cold, below 50 K (−223 °C; −370 °F), so that the infrared radiation emitted by the telescope itself does not interfere with the collected light. Its five-layer sunshield protects it from warming by the Sun, Earth, and Moon.\nInitial designs for the telescope, then named the Next Generation Space Telescope, began in 1996. Two concept studies were commissioned in 1999, for a potential launch in 2007 and a US$1 billion budget. The program saw enormous cost overruns and delays. A significant redesign was carried out in 2005, with construction completed in 2016, followed by years of exhaustive testing, at a total cost of US$10 billion.\nFeatures\n[edit]\nThe mass of the James Webb Space Telescope (JWST) is about half that of the Hubble Space Telescope. Webb has a 6.5-meter-diameter (21-foot) gold-coated beryllium primary mirror made up of 18 separate hexagonal mirrors. The mirror has a polished area of 26.3 m2 (283 ft2), of which 0.9 m2 (9.7 ft2) is obscured by the secondary support struts,[16] giving a total collecting area of 25.4 m2 (273 ft2). This is over six times larger than the collecting area of Hubble's 2.4 m (7.9 ft) diameter mirror, which has a collecting area of 4.0 m2 (43 ft2). The mirror has a gold coating to provide infrared reflectivity, covered by a thin layer of glass for durability.[17]\nWebb is designed primarily for near-infrared astronomy, but can also detect orange and red visible light and the mid-infrared region, depending on the instrument used.[10][11] It can detect objects up to 100 times fainter than Hubble can, and objects much earlier in the history of the universe, back to redshift z≈20 (about 180 million years cosmic time after the Big Bang).[18] For comparison, the earliest stars are thought to have formed between z≈30 and z≈20 (100–180 million years cosmic time),[19] and the first galaxies may have formed around redshift z≈15 (about 270 million years cosmic time). Hubble is unable to see further back than very early reionization[20][21] at about z≈11",
+            "chars": 140174,
+            "truncated": true,
+            "seconds": 1.3
+          },
+          {
+            "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+            "title": "NASA Awards Moon Base Transportation, Technology, Science Projects - NASA",
+            "text": "NASA announced a suite of awards and mission updates on Saturday to expand the agency’s Moon Base exploration, science, and infrastructure capabilities. The investments will advance commercial robotic deliveries, a nuclear-powered rover named PROMISE, launch and orbital transfer services, and surface infrastructure as the agency works with American industry to establish a sustained presence on the Moon’s South Pole.\nThe agency shared the news at the MAX POWER aerospace expo and air show at NASA’s Kennedy Space Center in Florida.\n“We are building the Moon Base mission by mission,” said NASA Administrator Jared Isaacman. “Today’s announcements expand nearly every part of that campaign, using the playbook that carried NASA through its greatest eras: fly often, learn, apply those lessons, and get more better and more capable with every mission. When our astronauts return to the Moon, they will arrive with the first elements of the Moon Base already waiting for them on the surface.”\n“In the eight months since Ignition, we’ve made incredible strides in accomplishing the near impossible: establishing a permanent outpost on the lunar surface,” said Carlos García-Galán, manager, Moon Base Program. “We’ve consolidated numerous efforts into a streamlined program, evolving our human exploration architecture into an iterative and sustained campaign for Moon Base technology development and implementation. Most importantly, we’ve taken action, awarding new contracts and forging new partnerships to accelerate development.”\nMoon Base cargo landers\nTo strengthen the cargo lander network needed to support the Moon Base, NASA selected eight companies for the next phase of its CLPS (Commercial Lunar Payload Services) initiative. The companies are eligible to compete for future lunar surface delivery missions under the new CLPS 2 contract:\n- Blue Origin\n- Firefly Aerospace\n- Intuitive Machines\n- ispace-U.S.\n- Lockheed Martin Space\n- Northrop Grumman Space Systems\n- SpaceX\n- Voyager Technologies\nUnder the CLPS 2 framework, the companies will provide lunar delivery services, including managing, building, and operating landers that transport NASA science, technology, and infrastructure payloads to the Moon.\nThe CLPS 2 framework is a 10-year, multiple-award, indefinite-delivery/indefinite-quantity master contract with a combined maximum value of $10 billion. NASA increased the value of the current CLPS 1.0 contract from $2.6 billion to $4.2 billion to support initial Phase One Moon Base objectives. The original CLPS contract will remain in place through November 2028, with an additional five-year period to complete awarded lunar deliveries through November 2033.\nNuclear-powered Moon rover\nNASA also announced it is moving forward with development of PROMISE (Polar Rover for Observation, Mapping, and In-Situ Exploration). Carrying science instruments and technology demonstrations, the six-wheeled rover will land at the Moon’s South Pole to characterize the surface and subsurface, assess resource potential, and provide data to enable landing site selection, as well as future infrastructure and exploration activities. The nuclear-powered rover can operate during long lunar nights and within permanently shadowed regions thought to harbor ice, which is crucial for a sustained human presence on the Moon.\nThe agency’s Jet Propulsion Laboratory in Southern California, a division of Caltech, will manage the mission and build the rover from a combination of spare flight components and engineering test models for NASA’s Curiosity and Perseverance Mars rovers. Using proven hardware, software, and Mars rover operation approaches significantly reduces cost and enables integration and testing of the complex PROMISE rover on a shorter timeline. NASA has assessed the compatibility of the hardware with the lunar environment and determined it can tolerate the harsh conditions found near the Moon’s South Pole.\nThe PROMISE rover will carry a drill to extract regolith, or lunar dust, to characterize ice and other resources from approximately 3 feet (1 meter) below the surface, spectrometers for analyzing the chemical composition of surface material, temperature and radiation sensors, and visible-light cameras. It will demonstrate a next-generation, radiation-tolerant computing system, NASA’s High Performance Spaceflight Computing, and advanced autonomy sensors and algorithms. NASA is targeting late 2028 to launch PROMISE and planning an 18-month mission for the rover.\nNASA awarded Blue Origin a $94 million base contract, with an option period worth an additional $140 million based on performance to deliver PROMISE to the lunar South Pole. The award expands the task order awarded in May 2026 to deliver two lunar terrain vehicles to the Moon. Blue Origin will use its Mark 1 lander to deliver and deploy the rover as part of the Moon Base’s first phase.\nLaunch, transportation awards\nDelivering Moon Base infrastructure will require a robust transportation network between Earth and the Moon. Orbital Transfer Vehicles (OTVs) act like long-distance freight trucks, carrying large loads across space. Lunar landers handle the final delivery, bringing supplies, equipment, and infrastructure safely down to the Moon’s surface.\nTo demonstrate those capabilities, NASA awarded six task orders as part of the agency’s Venture-Class Acquisition of Dedicated and Rideshare (VADR) launch services contract. The awards were given to Arrow Science and Technology, Blue Origin, and Impulse Space to integrate and transport Moon Base cargo.\nThree mission types will allow NASA flexibility to fly science and technology demonstrations when they are ready.\nThe first will include missions to reduce risks of future long-term human spaceflight for lunar exploration. The missions will verify that communication and navigation methods work properly during the journey from Earth orbit to the Moon, and OTV capability to support delivery of a CLPS lunar lander to a desired orbi",
+            "chars": 10502,
+            "truncated": true,
+            "seconds": 0.17
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "error": "HTTP 403",
+            "seconds": 0.22
+          },
+          {
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/07/ig-24-014.pdf",
+            "error": "PDF not supported",
+            "seconds": 1.4
+          },
+          {
+            "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/ct-23-001.pdf?emrc=6ae18b48da5b6",
+            "error": "PDF not supported",
+            "seconds": 0.61
+          },
+          {
+            "url": "https://www.gao.gov/assets/720/718989.pdf",
+            "error": "HTTP 403",
+            "seconds": 0.22
+          },
+          {
+            "url": "https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf",
+            "error": "PDF not supported",
+            "seconds": 3.49
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "The James Webb Space Telescope cost approximately **US$10 billion** in total [2]. NASA’s spacecraft development alone accounted for **$8.8 billion**, while ESA provided the launch vehicle at an estimated **€700 million** [1].",
+    "citations": [
+      {
+        "source": 2,
+        "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+        "quote": "construction completed in 2016, followed by years of exhaustive testing, at a total cost of US$10 billion.",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+        "quote": "$8.8 billion was spent on spacecraft development between 2003 and 2021",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+        "quote": "The European Space Agency provided the Ariane 5 launch vehicle ... for an estimated cost of €700 million.",
+        "verified": false
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-terra"
+    ],
+    "input_tokens": 7686,
+    "cached_input_tokens": 0,
+    "output_tokens": 528,
+    "llm_calls": 5,
+    "unpriced_llm_calls": 0,
+    "searches": 3,
+    "pages_fetched": 3,
+    "cost_usd": 0.013326,
+    "summary": "~$0.01333 (7,686 in / 528 out tokens, 5 LLM calls, 3 searches, 3 pages; models: gpt-6.1-terra)"
+  },
+  "seconds": {
+    "search": 75.6,
+    "fetch": 3.5,
+    "answer": 53.5,
+    "total": 132.6
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "James Webb Space Telescope cost to build and launch total US dollars NASA",
+      "site:nasa.gov Webb telescope development cost launch cost $10 billion construction launch",
+      "JWST $8.8 billion spacecraft development $861 million launch cost source NASA GAO"
+    ],
+    "urls_fetched": [
+      "https://www.planetary.org/articles/cost-of-the-jwst",
+      "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.gao.gov/products/gao-21-406",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://oig.nasa.gov/wp-content/uploads/2024/07/ig-24-014.pdf",
+        "error": "PDF not supported"
+      },
+      {
+        "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/ct-23-001.pdf?emrc=6ae18b48da5b6",
+        "error": "PDF not supported"
+      },
+      {
+        "url": "https://www.gao.gov/assets/720/718989.pdf",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://ntrs.nasa.gov/api/citations/20220011964/downloads/ManagingRisk.pdf",
+        "error": "PDF not supported"
+      }
+    ],
+    "answer": "The James Webb Space Telescope cost approximately **US$10 billion** in total [2]. NASA’s spacecraft development alone accounted for **$8.8 billion**, while ESA provided the launch vehicle at an estimated **€700 million** [1].",
+    "citations_verified": "2/3",
+    "cost_usd": 0.013326,
+    "total_seconds": 132.6
+  }
+}

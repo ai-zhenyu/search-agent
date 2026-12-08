@@ -1,0 +1,411 @@
+{
+  "run_id": "20261207-194302-d84e37",
+  "started_at": "2026-12-07T19:43:02",
+  "question": "Which country has a larger population, Nigeria or Brazil, and by roughly how much?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-terra",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "RUNS_DIR": "runs"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Nigeria Brazil population comparison 2025 UN population estimates",
+          "World Bank population total Nigeria Brazil 2024 2025"
+        ],
+        "candidates": [
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 6,
+            "title": "Population 2025",
+            "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
+            "snippet": "Population 2025 Ranking Economy. Nigeria 237,528 7 Brazil 212,812 8. South Africa 64,747 25. Africa 1,321,654 Low income 767,490 Lower middle income 2,945,283 ...",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 2,
+            "title": "Population, total - , Brazil",
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG%20-BR",
+            "snippet": "Brazil from The World Bank: Data. Brazil 2025 212,812.40 British. Niger 2025 27,917.83 Nigeria 2025 237,527.78 North",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 1,
+            "title": "Population, total - Nigeria",
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG",
+            "snippet": "Population, total - Nigeria from The World Bank: Data. Brazil 2025 212,812.40 British. Rep. 2025 112,832.47",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 5,
+            "title": "UN projects Nigeria's population at 237m in 2025",
+            "url": "https://thenicheng.com/un-projects-nigerias-population-at-237m-in-2025/",
+            "snippet": "Nigeria's population is projected by the United Nations to reach 237,527,782 in 2025, up from 235,072,214 in December 2024",
+            "date": "Jan 8, 2025"
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 4,
+            "title": "UNdata | record view | Population aged 0-4, males (thousands) - the United Nations",
+            "url": "http://data.un.org/Data.aspx?q=population+world&d=PopDiv&f=variableID%3A1049%3BcrID%3A900",
+            "snippet": "The 2024 Revision of World Population Prospects represents the latest global set of demographic estimates and projections prepared by the Population ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 6,
+            "title": "Country comparison Brazil vs Nigeria International emigrant percent 2026",
+            "url": "https://countryeconomy.com/countries/compare/brazil/nigeria?sc=XE2F",
+            "snippet": "Countries data: Demographic and economy · Country comparison Brazil vs Nigeria ... Population [+], 2025, 213,362,000, chart, 227,882,945, 2023, Population [+].",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 8,
+            "title": "Country comparison Nigeria vs Brazil Childbirths per 1000 people per year 2026",
+            "url": "https://countryeconomy.com/countries/compare/nigeria/brazil?sc=XE25",
+            "snippet": "Here you have the comparison of Nigeria vs Brazil, Population: 227,882,945. Population: 213,362,000 Surface Area: 8,510,418 km2",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 3,
+            "title": "Brazil vs Nigeria — Population Compared 2026 | World Alive",
+            "url": "https://www.theworldalive.com/compare/brazil-vs-nigeria/",
+            "snippet": "Nigeria has 12% more people than Brazil: 237,527,782 vs 212,812,405, a gap of 24.7 million. Nigeria is growing faster (+2.06% vs +0.38% a year), ...",
+            "date": null
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 1,
+            "title": "Nairametrics - \"UN: Nigeria and 7 others to drive population growth by 2050\"",
+            "url": "https://www.facebook.com/Nairametrics/posts/nairametrics-un-nigeria-and-7-others-to-drive-population-growth-by-2050/6607040089307699/",
+            "snippet": "Nigeria now has a projected population of 216 million people. Nigeria in its new position now has about 2.7% of the global population. ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 2,
+            "title": "With an estimated population of about 234.5 million in 2025, which is expected to hit 401.3 million by 2050, Nigeria is, undoubtedly, one of the most populous nations in the world...",
+            "url": "https://www.facebook.com/vanguardngr/posts/with-an-estimated-population-of-about-2345-million-in-2025-which-is-expected-to-/1213540147485102/",
+            "snippet": "According to the UN Population Fund, Nigeria's current population stands at about 237.5 million, meaning the country could exceed 360 million ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 3,
+            "title": "UN World Population Prospects: Nigeria 54.8 years in 2025, 55.0 in 2026, lowest globally. Chad is next at 55.6. World average life expectancy is 73.8. Lagos State's last official figures were a bit",
+            "url": "https://www.facebook.com/NURSINGNIGERIA/posts/un-world-population-prospects-nigeria-548-years-in-2025-550-in-2026-lowest-globa/1081889597540982/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 4,
+            "title": "UNdata | record view | Population aged 0-4, males (thousands) - the United Nations",
+            "url": "http://data.un.org/Data.aspx?q=population+world&d=PopDiv&f=variableID%3A1049%3BcrID%3A900",
+            "snippet": "The 2024 Revision of World Population Prospects represents the latest global set of demographic estimates and projections prepared by the Population ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 5,
+            "title": "UN projects Nigeria's population at 237m in 2025",
+            "url": "https://thenicheng.com/un-projects-nigerias-population-at-237m-in-2025/",
+            "snippet": "Nigeria's population is projected by the United Nations to reach 237,527,782 in 2025, up from 235,072,214 in December 2024",
+            "date": "Jan 8, 2025"
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 6,
+            "title": "Country comparison Brazil vs Nigeria International emigrant percent 2026",
+            "url": "https://countryeconomy.com/countries/compare/brazil/nigeria?sc=XE2F",
+            "snippet": "Countries data: Demographic and economy · Country comparison Brazil vs Nigeria ... Population [+], 2025, 213,362,000, chart, 227,882,945, 2023, Population [+].",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 7,
+            "title": "According to projections by the United Nations, Nigeria's population will exceed 300 million by 2050.",
+            "url": "https://www.facebook.com/thecableng/posts/according-to-projections-by-the-united-nations-nigerias-population-will-exceed-3/1142096325966025/",
+            "snippet": "According to projections by the United Nations, Nigeria’s population will exceed 300 million by 2050.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 8,
+            "title": "Country comparison Nigeria vs Brazil Childbirths per 1000 people per year 2026",
+            "url": "https://countryeconomy.com/countries/compare/nigeria/brazil?sc=XE25",
+            "snippet": "Here you have the comparison of Nigeria vs Brazil, Population: 227,882,945. Population: 213,362,000 Surface Area: 8,510,418 km2",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 1,
+            "title": "Population, total - Nigeria",
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG",
+            "snippet": "Population, total - Nigeria from The World Bank: Data. Brazil 2025 212,812.40 British. Rep. 2025 112,832.47",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 2,
+            "title": "Population, total - , Brazil",
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG%20-BR",
+            "snippet": "Brazil from The World Bank: Data. Brazil 2025 212,812.40 British. Niger 2025 27,917.83 Nigeria 2025 237,527.78 North",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 3,
+            "title": "Brazil vs Nigeria — Population Compared 2026 | World Alive",
+            "url": "https://www.theworldalive.com/compare/brazil-vs-nigeria/",
+            "snippet": "Nigeria has 12% more people than Brazil: 237,527,782 vs 212,812,405, a gap of 24.7 million. Nigeria is growing faster (+2.06% vs +0.38% a year), ...",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 4,
+            "title": "World Development Indicators | DataBank",
+            "url": "https://databank.worldbank.org/reports.aspx?country=NGA%2CGEO&series=SP.POP.TOTL&source=2",
+            "snippet": "World Development Indicators (WDI) is the primary World Bank collection of development indicators, 2024 2025 Nigeria 97,120,925.0 126,382,494.0 195,443,700.0 ...",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 5,
+            "title": "Population in Brazil, 2025: 212,812,405 - ENCLAI",
+            "url": "https://enclai.net/country/bra/population",
+            "snippet": "Population in Brazil, 2025. Brazil has a projected population of 212,812,405 for 2025. In 2024 it was 211,998,573. In 2015 it was 201,675,532.",
+            "date": "20 hours ago"
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 6,
+            "title": "Population 2025",
+            "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
+            "snippet": "Population 2025 Ranking Economy. Nigeria 237,528 7 Brazil 212,812 8. South Africa 64,747 25. Africa 1,321,654 Low income 767,490 Lower middle income 2,945,283 ...",
+            "date": null
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 7,
+            "title": "Nigeria population 2025: 237.5 million people · World Bank",
+            "url": "https://govpulse.pages.dev/nigeria/population/",
+            "snippet": "Nigeria had a population of about 237.5 million — 237,527,782 people — in 2025, up from 232.7 million in 2024 (a change of about 4,848,304 ...",
+            "date": "Nov 2, 2026"
+          },
+          {
+            "query": "World Bank population total Nigeria Brazil 2024 2025",
+            "rank": 8,
+            "title": "Current World Population: 8,298,979,488",
+            "url": "https://worldpopulationreview.com/",
+            "snippet": "Current World Population: 8,298,979,488. Population Still growing, but more slowly every year. 9.7 billion people by 2050 and a peak near 10.3 billion in 2084. ...",
+            "date": null
+          }
+        ],
+        "notes": "World Bank sources provide 2025 estimates of about 237.5 million for Nigeria and 212.8 million for Brazil, indicating Nigeria is larger by roughly 25 million people.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Nigeria Brazil population comparison 2025 UN population estimates\"}",
+            "result_preview": "[R1] UNdata | record view | Population aged 0-4, males (thousands) - the United Nations | data.un.org\n     The 2024 Revision of World Population Prospects represents the latest global set of demograph"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"World Bank population total Nigeria Brazil 2024 2025\"}",
+            "result_preview": "[R5] Population, total - Nigeria | data.worldbank.org\n     Population, total - Nigeria from The World Bank: Data. Brazil 2025 212,812.40 British. Rep. 2025 112,832.47\n[R6] Population, total - , Brazil"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG",
+            "title": "World Bank Open Data",
+            "text": "Population, total - Nigeria\nWorld Population Prospects, United Nations ( UN ), uri: population.un.org/wpp, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices ( NSOs ), uri: unstats.un.org/home/nso_sites, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat ( ESTAT ), uri: ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report ( various years ), United Nations ( UN ), uri: unstats.un.org, publisher: UN Statistics Division",
+            "chars": 611,
+            "truncated": false,
+            "seconds": 0.42
+          },
+          {
+            "url": "https://thenicheng.com/un-projects-nigerias-population-at-237m-in-2025/",
+            "title": "UN projects Nigeria’s population at 237m in 2025 - TheNiche",
+            "text": "UN projects Nigeria’s population at 237m, accounts for 2.8% of world’s population\nNigeria’s population is projected by the United Nations to reach 237,527,782 in 2025, up from 235,072,214 in December 2024 – based on data compiled by Worldometer, which shows a population growth of 4,796,533 between 2023 and 2024 alone.\nThe new figure highlights Nigeria’s position as the world’s sixth most populous country, accounting for 2.85 per cent of global population.\nAmong the most populated Nigerian cities, Lagos leads with 15,388,000 residents, followed by Kano (4,910,000), Ibadan (3,649,000), Abuja (2,690,000), and Port Harcourt (2,120,000).\nThe report shows that 53.9 per cent of Nigeria’s population resides in urban areas, which equates to approximately 125.4 million people in 2024.\nPopulation density stands at 255 people per square kilometre (662 per square mile), with a total land area of 910,770 square kilometre (351,650 square miles).\nThe country has a median age of 17.9 years, and life expectancy at birth for both genders is 54.6 years – 54.9 years for females, 54.3 years for males.\n– Leadership.\nRead also:\n19-year-old woman’s breasts quadruple in size after taking Pfizer Covid vaccine",
+            "chars": 1201,
+            "truncated": false,
+            "seconds": 0.49
+          },
+          {
+            "url": "https://countryeconomy.com/countries/compare/nigeria/brazil?sc=XE25",
+            "title": "Country comparison Nigeria vs Brazil Childbirths per 1,000 people per year 2026",
+            "text": "AfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurundiCabo VerdeCambodiaCameroonCanadaCentral African RepublicChadChileChinaColombiaComorosCosta RicaCôte d'IvoireCroatiaCubaCyprusCzechiaDemocratic Republic of the CongoDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaEuro zoneFederated States of MicronesiaFijiFinlandFranceGabonGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHong KongHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyJamaicaJapanJordanKazakhstanKenyaKiribatiKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmarNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNorth KoreaNorth MacedoniaNorwayOmanPakistanPalauPanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRepublic of the CongoRomaniaRussiaRwandaSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSao Tome and PrincipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth KoreaSouth SudanSpainSri LankaState of PalestineSudanSurinameSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandThe GambiaTimor-LesteTogoTongaTrinidad and TobagoTunisiaTürkiyeTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVenezuelaViet NamYemenZambiaZimbabwe AfghanistanAlbaniaAlgeriaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurundiCabo VerdeCambodiaCameroonCanadaCentral African RepublicChadChileChinaColombiaComorosCosta RicaCôte d'IvoireCroatiaCubaCyprusCzechiaDemocratic Republic of the CongoDenmarkDjiboutiDominicaDominican RepublicEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEswatiniEthiopiaEuro zoneFederated States of MicronesiaFijiFinlandFranceGabonGeorgiaGermanyGhanaGreeceGrenadaGuatemalaGuineaGuinea-BissauGuyanaHaitiHondurasHong KongHungaryIcelandIndiaIndonesiaIranIraqIrelandIsraelItalyJamaicaJapanJordanKazakhstanKenyaKiribatiKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMauritaniaMauritiusMexicoMoldovaMonacoMongoliaMontenegroMoroccoMozambiqueMyanmarNamibiaNauruNepalNetherlandsNew ZealandNicaraguaNigerNigeriaNorth KoreaNorth MacedoniaNorwayOmanPakistanPalauPanamaPapua New GuineaParaguayPeruPhilippinesPolandPortugalQatarRepublic of the CongoRomaniaRussiaRwandaSaint Kitts and NevisSaint LuciaSaint Vincent and the GrenadinesSamoaSan MarinoSao Tome and PrincipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth KoreaSouth SudanSpainSri LankaState of PalestineSudanSurinameSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandThe GambiaTimor-LesteTogoTongaTrinidad and TobagoTunisiaTürkiyeTurkmenistanTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUruguayUzbekistanVanuatuVenezuelaViet NamYemenZambiaZimbabwe Compare Childbirths per 1,000 people per year Nigeria vs Brazil comparison Nigeria Brazil Gouvernement GDP Growth (%) [+] 2025 4.0% 2.3% 2025 GDP Growth (%) [+] 2,714K 2026Q2 Qu. GDP Per Capita [+] Annual GDP [+] 2025 €257,598M €2,020,295M 2025 Annual GDP [+] Annual GDP [+] 2025 $290,491M $2,279,918M 2025 Annual GDP [+] GDP per capita [+] 2025 €1,083 €9,460 2025 GDP per capita [+] GDP per capita [+] 2025 $1,223 $10,683 2025 GDP per capita [+] €579,187M 2026Q2 Quarterly GDP [+] Debt (M.€.) [+] 2025 92,759 1,884,131 2025 Debt (M.€.) [+] Debt ($M) [+] 2025 104,757 2,127,829 2025 Debt ($M) [+] Debt (%GDP) [+] 2025 36.06% 93.33% 2025 Debt (%GDP) [+] Debt Per Capita [+] 2025 €399 €8,828 2025 Debt Per Capita [+] Debt Per Capita [+] 2025 $450 $9,970 2025 Debt Per Capita [+] Deficit (M.€) [+] 2025 -4,522 -149,973 2025 Deficit (M.€) [+] Deficit ($M) [+] 2025 -5,107 -169,371 2025 Deficit ($M) [+] Deficit (%GDP) [+] 2025 -1.76% -7.43% 2025 Deficit (%GDP) [+] Expenditure (M.€) [+] 2025 30,817.0 947,520.6 2025 Expenditure (M.€) [+] Expenditure ($M) [+] 2025 34,803.0 1,070,075.0 2025 Expenditure ($M) [+] Education Expenditure (M.€) [+] 2024 535.7 115,083.7 2023 Education Expenditure (M.€) [+] Education Expenditure ($M) [+] 2024 579.6 124,461.8 2023 Education Expenditure ($M) [+] Education Expenditure (%Bud.) [+] 2024 2.98% 12.54% 2023 Education Expenditure (%Bud.) [+] Gov. Health Exp. (M.€) [+] 2023 2,018.5 94,324.1 2024 Gov. Health Exp. (M.€) [+] Gov. Health Exp.($M) [+] 2023 2,183.4 102,023.0 2024 Gov. Health Exp.($M) [+] Gov. Health Exp. (%Bud.) [+] 2023 4.31% 9.48% 2023 Gov. Health Exp. (%Bud.) [+] Defence Expenditure (M.€) [+] 2025 2,342.7 21,303.9 2025 Defence Expenditure (M.€) [+] Defence Expenditure ($M) [+] 2025 2,641.9 24,041.6 2025 Defence Expenditure ($M) [+] Defence Expenditure (%Bud.) [+] 2025 5.90% 2.20% 2025 Defence Expenditure (%Bud.) [+] Expenditure (%GDP) [+] 2025 11.98% 46.94% 2025 Expenditure (%GDP) [+] Expenditure Per Capita [+] 2025 €132 €4,440 2025 Expenditure Per Capita [+] Expenditure Per Capita [+] 2025 $150 $5,014 2025 Expenditure Per Capita [+] Education Expenditure P.C [+] 2024 €2 €544 2023 Education Expenditure P.C [+] Education Expenditure P.C [+] 2024 $2 $588 2023 Education Expenditure P.C [+] Gov. Health Exp. P.C. [+] 2023 €9 €433 2024 Gov. Health Exp. P.C. [+] Gov. Health Exp. P.C. [+] 2023 $10 $469 2024 Gov. Health Exp. P.C. [+] Defence Expenditure P.C. [+] 2025 €10 €100 2025 Defence Expenditure P.C. [+] Defence Expenditure P.C. [+] 2025 $11 $113 2025 Defence Expenditure P.C. [+] Ba1 05/30/2025",
+            "chars": 16144,
+            "truncated": true,
+            "seconds": 1.46
+          },
+          {
+            "url": "https://www.theworldalive.com/compare/brazil-vs-nigeria/",
+            "title": "Brazil vs Nigeria — Population Compared 2026 | World Alive",
+            "text": "Brazil vs Nigeria\nNigeria has 12% more people than Brazil: 237,527,782 vs 212,812,405, a gap of 24.7 million. Nigeria is growing faster (+2.06% vs +0.38% a year), adding about 4,898,468 people a year against +815,392. At these source-year rates the modelled relative population gap is widening. Brazil is the older society: 11.5% aged 65+ against 3.1% in Nigeria, while Nigeria has more children (40.5% under 15 vs 19.4%). Nigeria is 9.9× as densely populated (250.2 vs 25.3 people per km²). People in Brazil live 21.4 years longer on average (76.0 vs 54.6). GDP per capita is 8.8× higher in Brazil ($10,713 vs $1,224).\nCountry/territory population bases: World Bank 2025 (Brazil) and 2025 (Nigeria); growth years 2025 / 2025. Annual source values, not live counts; years may differ. Growth is national, not local.\nBrazil vs Nigeria — side by side\n|  | Brazil | Nigeria | \n|---|---|---|\n| Population | 212,812,4052025 | 237,527,7822025 | \n| Growth rate / yr | +0.38%2025 | +2.06%2025 | \n| Births per 1,000 | 12.12024 | 32.52024 | \n| Deaths per 1,000 | 7.12024 | 11.62024 | \n| Children per woman | 1.612024 | 4.382024 | \n| Life expectancy | 76.0 yrs2024 | 54.6 yrs2024 | \n| Aged 0–14 | 19.4%2025 | 40.5%2025 | \n| Aged 65+ | 11.5%2025 | 3.1%2025 | \n| Density | 25.3 /km²2023 | 250.2 /km²2023 | \n| Area | 8,510,420 km²2023 | 923,770 km²2023 | \n| Urban population | 88.2%2025 | 63.8%2025 | \n| Net migration / yr | -217,2832025 | -15,2582025 | \n| GDP per capita | $10,7132025 | $1,2242025 | \n| Country population rank (available records) | #7 | #6 | \n| Base / world population (World Bank 2025) | 2.59% | 2.89% | \nHighlighted cell = the higher value (not \"better\"). Small print under each value is its own data year. Source: World Bank; country/territory population bases may have different years. These are not live counts.\nPopulation since 1960\nWorld Bank population history (not the separate UN WPP timeline). Brazil: 2.9× from 1960 to 2025; Nigeria: 5.3× from 1960 to 2025. Left: absolute population. Right: each series indexed to its own first available year = 100; baseline years may differ.\nMore comparisons\nRegions: Latin America & Caribbean · Sub-Saharan Africa · rankings\nBrazil: Brazil vs India, Brazil vs China, Brazil vs United States, Brazil vs Indonesia, Brazil vs Pakistan, Brazil vs Nigeria, Brazil vs Bangladesh, Brazil vs Russia.\nNigeria: Nigeria vs India, Nigeria vs China, Nigeria vs United States, Nigeria vs Indonesia, Nigeria vs Pakistan, Nigeria vs Brazil, Nigeria vs Bangladesh, Nigeria vs Russia.\nCompare anything\nPick any two. The result renders instantly from the same live data as the map, and the URL updates so you can share it.\nWhat changed during your lifetime?\nTurn these figures into a private, five-scene personal world story.\nCompare like with like\nThis page is a structured reference entry. Its sources, geographic definition and reference dates determine what the figures mean; it is not independent reporting about the causes of change. Read the accompanying explanation before comparing different places or vintages.",
+            "chars": 3053,
+            "truncated": false,
+            "seconds": 0.43
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
+            "error": "unsupported content type: application/octet-stream",
+            "seconds": 0.64
+          },
+          {
+            "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG%20-BR",
+            "error": "HTTP 502",
+            "seconds": 0.42
+          },
+          {
+            "url": "http://data.un.org/Data.aspx?q=population+world&d=PopDiv&f=variableID%3A1049%3BcrID%3A900",
+            "error": "timeout",
+            "seconds": 15.13
+          },
+          {
+            "url": "https://countryeconomy.com/countries/compare/brazil/nigeria?sc=XE2F",
+            "error": "HTTP 429",
+            "seconds": 0.57
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "Nigeria has the larger population by roughly 24.7 million people: about 237.5 million versus Brazil’s 212.8 million [4].",
+    "citations": [
+      {
+        "source": 4,
+        "url": "https://www.theworldalive.com/compare/brazil-vs-nigeria/",
+        "quote": "Nigeria has 12% more people than Brazil: 237,527,782 vs 212,812,405, a gap of 24.7 million.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-terra"
+    ],
+    "input_tokens": 5785,
+    "cached_input_tokens": 0,
+    "output_tokens": 242,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 4,
+    "cost_usd": 0.008995,
+    "summary": "~$0.00899 (5,785 in / 242 out tokens, 4 LLM calls, 2 searches, 4 pages; models: gpt-6.1-terra)"
+  },
+  "seconds": {
+    "search": 122.7,
+    "fetch": 15.1,
+    "answer": 19.9,
+    "total": 157.7
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Nigeria Brazil population comparison 2025 UN population estimates",
+      "World Bank population total Nigeria Brazil 2024 2025"
+    ],
+    "urls_fetched": [
+      "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG",
+      "https://thenicheng.com/un-projects-nigerias-population-at-237m-in-2025/",
+      "https://countryeconomy.com/countries/compare/nigeria/brazil?sc=XE25",
+      "https://www.theworldalive.com/compare/brazil-vs-nigeria/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038126/DR0046429/POP.pdf",
+        "error": "unsupported content type: application/octet-stream"
+      },
+      {
+        "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG%20-BR",
+        "error": "HTTP 502"
+      },
+      {
+        "url": "http://data.un.org/Data.aspx?q=population+world&d=PopDiv&f=variableID%3A1049%3BcrID%3A900",
+        "error": "timeout"
+      },
+      {
+        "url": "https://countryeconomy.com/countries/compare/brazil/nigeria?sc=XE2F",
+        "error": "HTTP 429"
+      }
+    ],
+    "answer": "Nigeria has the larger population by roughly 24.7 million people: about 237.5 million versus Brazil’s 212.8 million [4].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.008995,
+    "total_seconds": 157.7
+  }
+}

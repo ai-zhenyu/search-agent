@@ -1,0 +1,286 @@
+{
+  "run_id": "20261207-193645-642c91",
+  "started_at": "2026-12-07T19:36:45",
+  "question": "What is the official height of Mount Everest in metres according to the 2020 China-Nepal survey?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-terra",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "RUNS_DIR": "runs"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source"
+        ],
+        "candidates": [
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 1,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.aspenpublicradio.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 3,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.wwno.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 4,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.wfae.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 6,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 8,
+            "title": "Stat of the day",
+            "url": "https://restofworld.org/2020/stat-of-the-day/everest-new-heights/",
+            "snippet": "29,031.69 feet. The new official height of Mount Everest. China and Nepal agreed that the world's highest peak is nearly three feet taller than the measurement ...",
+            "date": null
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 1,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.aspenpublicradio.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 2,
+            "title": "The new height of Mt. Everest was announced as per the joint ...",
+            "url": "https://www.facebook.com/Sharemaandu/posts/the-new-height-of-mt-everest-was-announced-as-per-the-joint-measurement-efforts-/399255361424442/",
+            "snippet": "The new height of Mt Everest, the world's highest peak, is 8,848.86 metres, China and Nepal jointly announced on Tuesday, China's state-run ...",
+            "date": null
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 3,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.wwno.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 4,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.wfae.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 5,
+            "title": "8848.86 metres is the newly-measured height of Mount Everest ...",
+            "url": "https://www.facebook.com/GoNuapada/posts/884886-metres-is-the-newly-measured-height-of-mount-everest-nepals-foreign-minis/2508088039316515/",
+            "snippet": "The widely accepted height of 8,848 metres or 29,028 feet was determined by the Survey of India in 1954 from Bihar using the trigonometric ...",
+            "date": null
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 6,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level. That makes the official measurement more ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 7,
+            "title": "New height of Mount Everest 8848.86 metres: Nepal, China joint survey ...",
+            "url": "https://www.facebook.com/100063625128754/posts/new-height-of-mount-everest-884886-metres-nepal-china-joint-surveynepal-and-chin/2725198117742119/",
+            "snippet": "2020: A collaborative survey by Nepalese and Chinese teams established the mountain's height at 8,848.86 meters (29,031.69 feet), approximately ...",
+            "date": null
+          },
+          {
+            "query": "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source",
+            "rank": 8,
+            "title": "Stat of the day",
+            "url": "https://restofworld.org/2020/stat-of-the-day/everest-new-heights/",
+            "snippet": "29,031.69 feet. The new official height of Mount Everest. China and Nepal agreed that the world's highest peak is nearly three feet taller than the measurement ...",
+            "date": null
+          }
+        ],
+        "notes": "These results directly report the 2020 China-Nepal survey’s official Everest elevation as 8,848.86 metres.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"official height Mount Everest 2020 China Nepal survey metres 8848.86 official source\"}",
+            "result_preview": "[R1] Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ... | aspenpublicradio.org (Dec 8, 2020)\n     Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.aspenpublicradio.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation Upward",
+            "text": "The world's highest peak just grew a couple of feet overnight — on paper, at least.\nOn Tuesday, after years of fraught discussion and surveying work, China and Nepal announced a revision to the elevation of Mount Everest: Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level.\nThat makes the official measurement more than 2 feet taller than the consensus had it on Monday.\n\"It is a historic day today,\" Nepali President Bidya Devi Bhandari said in a letter to Chinese President Xi Jinping, read aloud during a joint news conference Tuesday. \"Indeed, completing this important task with our own human resources and technical capacity is a significant achievement. While sharing this happy moment, I extend my sincere congratulations to the governments and peoples of both Nepal and China.\"\nNow, the change's significance may be lost on the uninitiated at first. After all, the difference between the old elevation and the new number rolled out Tuesday is less than a meter. This reporter's 4-month-old baby could just about span the difference by standing on her tippy-toes (if she could stand).\nYet the new measurement, which demanded a gargantuan, multiyear undertaking, seeks to settle an important — and stubbornly persistent — dispute about the height of the world's tallest peak, situated on the border of Nepal and Chinese-ruled Tibet.\nBack in 1856, the Survey of India estimated it to stand 29,002 feet above sea level — a widely accepted conclusion that held until 1955, when an Indian survey reestablished the number at 29,029 feet.\nThe decades since that consensus calculation, though, have racked up reasons to reevaluate the accepted height. A 2005 Chinese survey estimated it to be 29,017 feet, for instance, while another survey sponsored by the National Geographic Society several years earlier placed the number at 29,035 feet.\nAnd there's another factor at play: The actual mountain is moving, thanks to geological forces such as plate tectonics slowly thrusting it upward and the massive 2015 earthquake that possibly made it shorter.\nSo Chinese authorities and the Nepali Survey Department undertook an ambitious project to pin down the exact elevation of the highest point on Everest, also called Sagarmatha in Nepal and Chomolungma in Tibet. The two countries each dispatched a surveying team, equipped with GPS receivers, to brave the elements at the summit. From there, they spent months discussing and analyzing their findings.\nThe project culminated Tuesday with a ceremony broadcast remotely from both countries' capitals, during which each side revealed and formalized the new number by pressing a crystal ball simultaneously.\nCopyright 2021 NPR. To see more, visit https://www.npr.org.",
+            "chars": 2760,
+            "truncated": false,
+            "seconds": 0.53
+          },
+          {
+            "url": "https://www.wwno.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation Upward",
+            "text": "The world's highest peak just grew a couple of feet overnight — on paper, at least.\nOn Tuesday, after years of fraught discussion and surveying work, China and Nepal announced a revision to the elevation of Mount Everest: Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level.\nThat makes the official measurement more than 2 feet taller than the consensus had iton Monday.\n\"It is a historic day today,\" Nepali President Bidya Devi Bhandari said in a letter to Chinese President Xi Jinping, read aloud during a joint news conference Tuesday. \"Indeed, completing this important task with our own human resources and technical capacity is a significant achievement. While sharing this happy moment, I extend my sincere congratulations to the governments and peoples of both Nepal and China.\"\nNow, the change's significance may be lost on the uninitiated at first. After all, the difference between the old elevation and the new number rolled out Tuesday is less than a meter. This reporter's 4-month-old baby could just aboutspan the difference by standing on her tippy-toes (if she could stand).\nYet the new measurement, which demanded a gargantuan, multiyear undertaking, seeks to settle an important — and stubbornly persistent — dispute about the height of the world's tallest peak, situated on the border of Nepal and Chinese-ruled Tibet.\nBack in 1856, the Survey of India estimated it to stand 29,002 feet above sea level — a widely accepted conclusion that held until 1955, when an Indian survey reestablished the number at 29,029 feet.\nThe decades since that consensus calculation, though, have racked up reasons to reevaluate the accepted height. A 2005 Chinese survey estimated it to be 29,017 feet, for instance, while another survey sponsored by the National Geographic Society several years earlier placed the number at 29,035 feet.\nAnd there's another factor at play: The actual mountain is moving, thanks to geological forces such as plate tectonics slowly thrusting it upward and the massive 2015 earthquake that possibly made it shorter.\nSo Chinese authorities and the Nepali Survey Department undertook an ambitious project to pin down the exact elevation of the highest point on Everest, also called Sagarmatha in Nepal and Chomolungma in Tibet. The two countries each dispatched a surveying team, equipped with GPS receivers, to brave the elements at the summit. From there, they spent months discussing and analyzing their findings.\nThe project culminated Tuesday with a ceremony broadcast remotely from both countries' capitals, during which each side revealed and formalized the new number by pressing a crystal ball simultaneously.\nCopyright 2021 NPR. To see more, visit https://www.npr.org.",
+            "chars": 2758,
+            "truncated": false,
+            "seconds": 0.6
+          },
+          {
+            "url": "https://www.wfae.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation Upward",
+            "text": "The world's highest peak just grew a couple of feet overnight — on paper, at least.\nOn Tuesday, after years of fraught discussion and surveying missions, China and Nepal announced a revision to the elevation of Mount Everest: Officials say the summit now stands precisely at at 8,848.86 meters, or 29,031.69 feet above sea level.\nThat makes the official measurement more than 2 feet taller than it was on Monday.\nNow, the change's significance may be lost on the uninitiated at first. After all, the difference between the old elevation and the new number rolled out Tuesday is less than a meter. This reporter's 4-month-old baby could span the difference by standing on her tippy-toes (if she could stand, that is).\nYet the new measurement, which demanded a gargantuan, multi-year undertaking, seeks to settle an important — and stubbornly persistent — dispute about the height of the world's tallest peak, situated on the border of Nepal and Chinese-ruled Tibet.\nBack in 1856, the Survey of India estimated it to stand 29,002 feet above sea level — a widely accepted conclusion that held until 1955, when an Indian survey re-established the number at 29,029 feet.\nThe decades since that consensus calculation, though, have racked up reasons to re-evaluate the accepted height. A 2005 Chinese survey estimated it to be 29,017 feet, for instance, while another survey sponsored by the National Geographic Society several years earlier placed the number at 29,035 feet.\nAnd there's another factor at play: the actual mountain is moving, thanks to geological forces such as plate tectonics slowly thrusting it upward and the massive 2015 earthquake that possibly made it shorter.\nCopyright 2020 NPR. To see more, visit https://www.npr.org.",
+            "chars": 1737,
+            "truncated": false,
+            "seconds": 0.81
+          },
+          {
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation Upward",
+            "text": "The world's highest peak just grew a couple of feet overnight — on paper, at least.\nOn Tuesday, after years of fraught discussion and surveying work, China and Nepal announced a revision to the elevation of Mount Everest: Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level.\nThat makes the official measurement more than 2 feet taller than the consensus had it on Monday.\n\"It is a historic day today,\" Nepali President Bidya Devi Bhandari said in a letter to Chinese President Xi Jinping, read aloud during a joint news conference Tuesday. \"Indeed, completing this important task with our own human resources and technical capacity is a significant achievement. While sharing this happy moment, I extend my sincere congratulations to the governments and peoples of both Nepal and China.\"\nNow, the change's significance may be lost on the uninitiated at first. After all, the difference between the old elevation and the new number rolled out Tuesday is less than a meter. This reporter's 4-month-old baby could just about span the difference by standing on her tippy-toes (if she could stand).\nYet the new measurement, which demanded a gargantuan, multiyear undertaking, seeks to settle an important — and stubbornly persistent — dispute about the height of the world's tallest peak, situated on the border of Nepal and Chinese-ruled Tibet.\nBack in 1856, the Survey of India estimated it to stand 29,002 feet above sea level — a widely accepted conclusion that held until 1955, when an Indian survey reestablished the number at 29,029 feet.\nThe decades since that consensus calculation, though, have racked up reasons to reevaluate the accepted height. A 2005 Chinese survey estimated it to be 29,017 feet, for instance, while another survey sponsored by the National Geographic Society several years earlier placed the number at 29,035 feet.\nAnd there's another factor at play: The actual mountain is moving, thanks to geological forces such as plate tectonics slowly thrusting it upward and the massive 2015 earthquake that possibly made it shorter.\nSo Chinese authorities and the Nepali Survey Department undertook an ambitious project to pin down the exact elevation of the highest point on Everest, also called Sagarmatha in Nepal and Chomolungma in Tibet. The two countries each dispatched a surveying team, equipped with GPS receivers, to brave the elements at the summit. From there, they spent months discussing and analyzing their findings.\nThe project culminated Tuesday with a ceremony broadcast remotely from both countries' capitals, during which each side revealed and formalized the new number by pressing a crystal ball simultaneously.\nCopyright 2021 NPR. To see more, visit https://www.npr.org.",
+            "chars": 2760,
+            "truncated": false,
+            "seconds": 0.68
+          },
+          {
+            "url": "https://restofworld.org/2020/stat-of-the-day/everest-new-heights/",
+            "title": "Stat of the day",
+            "text": "- \n              29,031.69 feetThe new official height of Mount EverestChina and Nepal agreed that the world’s highest peak is nearly three feet taller than the measurement from previous surveys. The new measurement comes from a combination of readings from satellites and a model of sea level, and involved putting global positioning devices and surveying equipment in almost 300 locations around Nepal. Since 1953, a total of 6,507 mountaineers have climbed Everest from the Nepal side.\n- \n              96 millionHow many people ride motorbikes in Vietnam, where a billionaire hopes riders will go electricVietnamese billionaire Phạm Nhật Vượng spent $3.5 billion on a factory to crank out electric scooters, buses, and cars, betting that concerns over air pollution will convince Vietnam’s growing middle class to kick the gas-powered habit. The country had the 15th most-polluted air in the world last year.\n- \n              20%The highest average revenue bump for Indonesia’s mom-and-pop stores from joining a new digital platformE-commerce unicorn Bukalapak is courting these warungs to join their growing network, which lets neighbourhood store owners buy products wholesale, sell data top-ups, and service small loans and other financial transactions.\n- \n              1 in 5Resorts in the Maldives that have reopened to touristsThe Maldives depends heavily on tourism and saw more than 1.7 million tourists last year. Officials say visitors will not be required to be tested for coronavirus unless they have symptoms.\n- \n              427%The rise in Nintendo’s operating profit last quarter, mostly due to Animal CrossingNintendo, a Kyoto-based company, sold another 10 million copies of Animal Crossing, bringing the total copies of the game sold to 22 million. The game was released in late March. Compared to a year ago, Nintendo’s total software sales doubled to over 50 million copies.",
+            "chars": 1901,
+            "truncated": false,
+            "seconds": 0.58
+          }
+        ],
+        "failures": [],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "The official height of Mount Everest according to the 2020 China-Nepal survey is 8,848.86 metres [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.aspenpublicradio.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+        "quote": "Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-terra"
+    ],
+    "input_tokens": 3978,
+    "cached_input_tokens": 2816,
+    "output_tokens": 164,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.003123,
+    "summary": "~$0.00312 (3,978 in / 164 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-terra)"
+  },
+  "seconds": {
+    "search": 95.7,
+    "fetch": 0.8,
+    "answer": 87.5,
+    "total": 184.1
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "official height Mount Everest 2020 China Nepal survey metres 8848.86 official source"
+    ],
+    "urls_fetched": [
+      "https://www.aspenpublicradio.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+      "https://www.wwno.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+      "https://www.wfae.org/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+      "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+      "https://restofworld.org/2020/stat-of-the-day/everest-new-heights/"
+    ],
+    "urls_failed": [],
+    "answer": "The official height of Mount Everest according to the 2020 China-Nepal survey is 8,848.86 metres [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.003123,
+    "total_seconds": 184.1
+  }
+}

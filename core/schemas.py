@@ -52,6 +52,28 @@ class FetchAgentOutput:
 
 
 @dataclass
+class Citation:
+    source: int               # 1-based number of the source, as shown to the answer agent
+    url: str
+    quote: str                # verbatim supporting text, copied by the model from the source
+    verified: bool            # True if the quote really appears in that source's fetched text
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class Answer:
+    text: str                             # answer with inline markers like [1], [2]
+    citations: list[Citation]
+    insufficient_evidence: bool = False   # the model said the sources don't answer the question
+    parse_ok: bool = True                 # False if the model's JSON couldn't be parsed
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
 class SearchAgentOutput:
     """What the search agent hands to the next stage."""
     queries: list[str]                    # queries actually sent to Serper, in order
@@ -62,6 +84,34 @@ class SearchAgentOutput:
     stopped_reason: str = "final"         # "final" | "max_steps" | "budget"
     used_fallback: bool = False           # True if the agent's selection couldn't be parsed and we used Google rank order
     trace: list[dict] = field(default_factory=list)
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class Round:
+    """One search -> fetch pass. Stage 7's critic may add more rounds."""
+    number: int
+    search: SearchAgentOutput
+    fetch: FetchAgentOutput
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class RunResult:
+    """Everything about one question, written to runs/<run_id>.json."""
+    run_id: str
+    started_at: str                       # ISO timestamp
+    question: str
+    config: dict                          # snapshot of config.py limits and model
+    rounds: list[Round] = field(default_factory=list)
+    answer: Answer | None = None
+    usage: dict = field(default_factory=dict)        # Budget.to_dict()
+    seconds: dict = field(default_factory=dict)      # time per stage
+    error: str | None = None              # set if the run stopped early
 
     def to_dict(self) -> dict:
         return asdict(self)

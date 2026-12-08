@@ -152,3 +152,14 @@ Newest entries at the bottom.
   | q05 evidence | one-sided (pro-Amazon) | both sides (Guinness, Britannica, USGS, National Geographic, Wikipedia) |
 
 - **Decision:** Keep both fixes. Also add quora.com and reddit.com to `SKIP_DOMAINS` (5/5 of their fetches failed); not re-measured yet.
+
+## D17. Answer agent and citation checking (2026-12-07)
+- **Problem:** Answers must use only the fetched text, and citation support must be measurable without a human.
+- **Options considered:** (a) free-text answer with [n] markers only; (b) JSON with [n] markers plus a verbatim quote per citation, checked by code; (c) an LLM judge for every citation (an extra ~10 s call per run on our gateway, plus cost).
+- **What we tried:** (b). One LLM call with no tools. Sources are numbered `[1]..[n]` with title, URL and text. The model returns `{"answer", "citations": [{"source", "quote"}], "insufficient_evidence"}`. Code then checks each quote against its source after normalizing case, whitespace, quote marks and dashes. Offline tests: a real quote with an en dash vs a hyphen → found; a paraphrase → not found; a citation to a nonexistent source → flagged; a non-JSON reply → `parse_ok=False`.
+- **What we measured:** First full run (q02 via `cli.py`): correct answer, 2/2 quotes verified, 4 pages, ~$0.006, 145 s (search 95 s, fetch 1.5 s, answer 48 s).
+- **Decision:** (b). It's free, deterministic and gives a per-citation verified flag that stage 6 can score directly. Limitation: a verified quote shows the text exists in the source, not that it supports the claim. A sample can be judged by hand or by an LLM later.
+- **Follow-up (same day), after the 5-question full run:** all 5 answers were correct by manual comparison with `expected_answer`, and 9/10 quotes were verified. The single failure (q04) was a real quote shortened with "...", which the exact-substring check rejected. **Change:** a quote with "..." passes if every piece appears in the source in order (tested: in order → pass, wrong order → fail, paraphrase → fail). Re-checked offline against the stored page text: **12/12** citations across all 6 logged runs verified. Also added "plain text only, no markdown" to the prompt (q04 used `**bold**`). Stage 6's scorer must recompute verification from the stored text rather than trust the stored flag.
+
+## D18. Run log format (2026-12-07)
+- **Decision:** One JSON file per run, `runs/<YYYYMMDD-HHMMSS>-<6 hex>.json`, containing: the question; a config snapshot (UPPER_CASE constants only, so no API keys); per round, the search output (queries, all results, candidates, trace) and fetch output (pages **with their text**, so citations can be re-checked offline, plus failures with errors); the answer and citations; usage and cost; seconds per stage; any error. A flat `summary` block at the top-level gives the queries, URLs fetched and failed, the answer, citations verified, cost and time for quick reading. Checked: no key-like strings in the log.
