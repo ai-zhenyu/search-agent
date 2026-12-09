@@ -2,9 +2,58 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-12-09):** Stages 0–6 of 8 done. On 15 evaluation questions (model gpt-6.1-sol), the current system scores **97% correct** (LLM judge), **100% evidence recall** and **100% citation support**, at about $0.025 and 13 s per question. This is up from a 87% baseline after one measured iteration (JSON mode). **A web frontend** (`python -m web.app`, then open http://127.0.0.1:8000) shows each agent's work live, with time and cost per agent. Next: human-grade a batch to check the judge, then stage 7 (critic / second search round).
+**Status (2026-12-09):** Stages 0–6 and 8 done; stage 7 (critic) remains. On 15 evaluation questions (model gpt-6.1-sol), the current system scores **97% correct** (LLM judge), **100% evidence recall** and **100% citation support**, at about $0.025 and 13 s per question. This is up from a 87% baseline after one measured iteration (JSON mode). **A web frontend** (`python -m web.app`, then open http://127.0.0.1:8000) shows each agent's work live, with time and cost per agent. Next: human-grade a batch to check the judge, then stage 7 (critic / second search round).
 
 ---
+
+## Summary: how the search agent was built with tools
+
+### The idea in one paragraph
+
+An LLM on its own can only produce text: it cannot search the web, and its knowledge stops at its training date. **Tool calling** fixes that. We describe Python functions to the model, the model replies "call `web_search` with this query" instead of answering, **our code** runs the function, and the result goes back into the conversation. Repeating this until the model gives a final answer is an **agent loop**. We wrote that loop by hand (about 40 lines, no framework) and built three agents around it, coordinated by plain Python.
+
+### Step by step
+
+1. **One gateway to the LLM** (`core/llm.py`). Every model call goes through `call_llm()`, which also records tokens and cost in a per-run `Budget` and enforces hard limits (tokens, searches, pages). This made swapping models trivial: we changed models twice, once because the gateway silently substituted a model and once because of an outage.
+2. **Tools are plain functions** (`tools/`). `serper_search(query)` returns Google results through the Serper API; `fetch_url(url)` downloads a page and extracts its main text with trafilatura. Neither uses an LLM.
+3. **The agent loop** (`core/agent_loop.py`). Each tool is described to the model with a name, a description and a JSON Schema of its arguments. Each turn, the model either requests tool calls (we run them and append each result as a `tool` message linked by its call id) or answers in plain text, which ends the loop. Safeguards:
+   - a step limit, after which one final call with tools disabled forces an answer;
+   - tool errors are returned to the model as text so it can recover instead of crashing;
+   - `tool_choice="required"` on the first step, because the model once answered from memory without searching at all.
+4. **The search agent** (`agents/search_agent.py`) is the real tool-using agent. It writes its own queries, decides whether to search again (1 search for easy questions, up to 3 for hard ones, sometimes several at once), and picks the best results. Design choices that made it reliable:
+   - results are shown to the model with short IDs (`[R7] title | domain | snippet`) and the model returns IDs, never URLs, so it can't invent a link;
+   - limits are enforced **inside** the tool (past the limit, it tells the model to stop);
+   - things the model kept getting wrong are fixed in code rather than in the prompt (`site.x.com` → `site:x.com`);
+   - its picks are padded with backups, because about a third of web pages can't be downloaded.
+5. **The fetch agent** (`agents/fetch_agent.py`) is deliberately **not** an LLM. Downloading and cleaning pages is deterministic, so it's faster, free and testable. It downloads all candidates in parallel and keeps the first 5 that work, in ranking order.
+6. **The answer agent** (`agents/answer_agent.py`) is one LLM call with no tools. It sees only the fetched text, as numbered sources, and must return JSON (enforced with **JSON mode**) containing the answer with `[n]` markers and an exact supporting quote for each citation. Our code then checks every quote against its source, giving a free, automatic citation-support score.
+7. **The orchestrator** (`orchestrator.py`) runs search → fetch → answer, measures time and cost per agent, saves a structured JSON log of every run, and emits events that the terminal app and the web frontend display. The core never prints, so both interfaces share it.
+8. **Evaluation** (`eval/`). 15 questions of 9 types, scored for recall, correctness (key facts plus an LLM judge plus optional human grades) and citation support. The baseline scored 87%; reading the failed runs' logs led to JSON mode and two small fixes, and the next batch scored 97%, with 100% evidence recall and 100% citation support.
+
+### Lessons learned
+
+- **Prompts are suggestions; code is a guarantee.** Searching, the JSON format and the `site:` syntax were all unreliable as prompt instructions and became reliable once enforced by the API (`tool_choice`, JSON mode) or by our code.
+- **Not every agent needs an LLM.** The deterministic fetch agent is the fastest and cheapest part of the system, and it never makes things up.
+- **Logs make agents debuggable.** Every fix was found by reading a run log, not by guessing.
+- **The environment is the hardest part.** Gateway model substitution, an outage, a 10 s per-call latency, and websites that block downloads (36% of fetches) took more effort than the agent logic itself.
+- **Measure noise before claiming gains.** With 15 questions and one run each, a 1–2 question difference can be luck.
+
+### Is this a supervisor or a network architecture?
+
+**Neither exactly. It is a supervisor-style (hub-and-spoke) topology whose supervisor is ordinary code, not an LLM: a fixed, sequential workflow.**
+
+| | Network architecture | Supervisor architecture | **This project** |
+|---|---|---|---|
+| Who decides which agent runs next? | Each agent decides and hands off to any other agent | A central **LLM** supervisor decides | Central **Python** orchestrator, fixed order |
+| Do agents talk to each other? | Yes, peer to peer | No, only through the supervisor | **No**, only through the orchestrator |
+| Shape | Many-to-many graph | Hub and spoke | **Hub and spoke**, run as a pipeline |
+| Predictability, cost control | Lowest | Medium | **Highest** |
+
+- **Why not a network:** our agents never call or hand off to each other. Each receives a typed input from the orchestrator and returns a typed output (`SearchAgentOutput`, `FetchAgentOutput`, `Answer`).
+- **Why "supervisor-style":** all coordination and data flows through one central component, as in a supervisor architecture.
+- **Why not a full supervisor:** the routing is hard-coded, so no LLM chooses the next agent. The "agentic" decisions happen **inside** the search agent (which queries, how many, which results).
+- **Why this was the right choice here:** the project is graded on measurable recall, correctness and citation support within a ~$5 budget. A fixed pipeline makes every run predictable, cheap and comparable across evaluation batches.
+- **Stage 7 moves it toward a supervisor:** the planned critic agent is an LLM that decides whether the evidence is sufficient or sends the search agent out again (with a hard cap on rounds). That adds LLM-driven routing at one decision point, while still not becoming a network.
 
 ## 1. Goal
 
@@ -227,6 +276,8 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - First 15-question batch failed: the gateway's gpt-6.1-terra returned 503 for every request; other gateway models worked. Switched to gpt-6.1-sol at the user's request (D21).
 - Baseline batch: judge 87%. Analyzed the failures from the logs, then added JSON mode, the `site:` rewrite and the table-aware quote check. v2 batch: judge 97%, evidence recall 100%, citation support 100% (D22).
 - **Stage 8 (frontend, moved ahead of stage 7 at the user's request):** event streaming from the orchestrator, per-agent usage tracking, a FastAPI server and a live web page showing each agent's work (D23).
+- Investigated the fetch failures across all 248 logged downloads: about 36% fail, mostly because sites block automated downloads (401/403; all 401s were reuters.com), JavaScript-only pages, PDFs and timeouts. Options are listed under next steps; deferred by the user.
+- Added the summary section at the top of this writeup: how the search agent was built with tools, and how the architecture compares with supervisor and network architectures.
 
 ## 8. Next steps
 
@@ -235,3 +286,4 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 3. **Search agent:** make the final pick list a tool call (`submit_selection`) to remove fallbacks; test a "don't put a guessed answer in the query" prompt.
 4. **Evaluation:** grow to 20–30 questions; run each configuration 2–3 times to measure noise.
 5. **Frontend polish (optional):** a history of past runs; showing the critic's rounds once stage 7 exists.
+6. **Fetch failures (deferred):** deprioritize domains that always fail in our logs (reuters.com, gao.gov, fifa.com, ...); add PDF support. A headless browser is not worth it.

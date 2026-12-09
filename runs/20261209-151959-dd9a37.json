@@ -1,0 +1,547 @@
+{
+  "run_id": "20261209-151959-dd9a37",
+  "started_at": "2026-12-09T15:19:59",
+  "question": "What are the recent news on technology",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "source": "web"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+          "technology news December 9 2026 Apple Google Microsoft gadgets",
+          "site:reuters.com technology December 9 2026 technology news latest"
+        ],
+        "candidates": [
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 3,
+            "title": "Tech News | Today's Latest Technology News",
+            "url": "https://www.reuters.com/technology/",
+            "snippet": "Technology December 8, 2026 · 11:49 PM PST. Australia becomes latest victim in global wave of AI cyberattacks. Australia said on Wednesday (December 9) that a ...",
+            "date": null
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 2,
+            "title": "ASML warns on US bill that could curb its China sales",
+            "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+            "snippet": "Dutch computer chip equipment ​maker ASML warned on Wednesday of the \"unintended consequences\" of a bill under consideration by the US ...",
+            "date": "5 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 5,
+            "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
+            "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/",
+            "snippet": "Rivian on Wednesday announced limited rollout of its driver-assistance technology, Point to Point, December 9, 2026. Point to Point lets ...",
+            "date": "2 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 6,
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+            "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+            "snippet": "December 9, 2026. The United Nations human rights chief on Wednesday called for regulation on ​the design, development and use of artificial ...",
+            "date": "14 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 2,
+            "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+            "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+            "snippet": "A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption ...",
+            "date": "5 days ago"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 1,
+            "title": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports",
+            "url": "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+            "snippet": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports. Reuters. Wed, December 9, 2026 at 11:10 AM UTC.",
+            "date": "12 hours ago"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 5,
+            "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+            "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+            "snippet": "There are only a few weeks left in the year and there have been more than 225000 job losses across the tech industry. Here are the details.",
+            "date": "4 hours ago"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 2,
+            "title": "Top tech of the month: the best new gadgets we've tested for December 2026",
+            "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+            "snippet": "Three of Apple's newest gadgets made their way into our testing rooms, and there wasn't a dud amongst them. The MacBook Pro with PROLED XDR ...",
+            "date": "11 hours ago"
+          }
+        ],
+        "selected_count": 8,
+        "all_results": [
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 1,
+            "title": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports",
+            "url": "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+            "snippet": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports. Reuters. Wed, December 9, 2026 at 11:10 AM UTC.",
+            "date": "12 hours ago"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 2,
+            "title": "ASML warns on US bill that could curb its China sales",
+            "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+            "snippet": "Dutch computer chip equipment ​maker ASML warned on Wednesday of the \"unintended consequences\" of a bill under consideration by the US ...",
+            "date": "5 hours ago"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 3,
+            "title": "Tech News | Today's Latest Technology News",
+            "url": "https://www.reuters.com/technology/",
+            "snippet": "Technology December 8, 2026 · 11:49 PM PST. Australia becomes latest victim in global wave of AI cyberattacks. Australia said on Wednesday (December 9) that a ...",
+            "date": null
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 4,
+            "title": "How China got access to Nvidia's AI chips despite rules to stop them",
+            "url": "https://www.reuters.com/world/china/how-china-got-access-nvidias-ai-chips-despite-rules-stop-them-2026-11-25/",
+            "snippet": "About a year ago, President Donald Trump allowed Nvidia ​to ship its H200 chip to China, drawing criticism from experts who said the chips would ...",
+            "date": "Nov 25, 2026"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 5,
+            "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+            "url": "https://www.yahoo.com/news/politics/articles/trump-meets-ai-advisers-corporate-223005739.html",
+            "snippet": "The administration ​faces mounting pressure to address ​the risk of malicious ​actors using AI to carry out ‌hacks, after an uptick in ​hacks ...",
+            "date": "51 minutes ago"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 6,
+            "title": "US signed off on sales of nearly 900000 AI chips to China in six months, House committee says",
+            "url": "https://www.reuters.com/world/license-information-ai-chips-sent-china-released-by-us-house-committee-2026-11-19/",
+            "snippet": "The Trump administration approved shipments of nearly 900000 advanced AI chips made by Nvidia and AMD for Chinese companies from ‌December ...",
+            "date": "Nov 19, 2026"
+          },
+          {
+            "query": "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+            "rank": 7,
+            "title": "US signed off on sales of nearly 900000 AI chips to China in six months, House committee says",
+            "url": "https://x.com/Reuters/status/2123575840797524453",
+            "snippet": "US signed off on sales of nearly 900000 AI chips to China in six months, House committee says https://t.co/PWVs9mY7xk.",
+            "date": null
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 1,
+            "title": "AI Business Weekly Dec 9, 2026: Microsoft Sounds AI Alarm",
+            "url": "https://aibusinessweekly.net/p/dec-9-2026-microsoft-sounds-the-ai-alarm",
+            "snippet": "AI Business Weekly | Dec 9, 2026: Microsoft Sounds the AI Alarm. A call for AI safety laws, a newsroom lawsuit and a chip smuggling indictment.",
+            "date": "10 hours ago"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 2,
+            "title": "Top tech of the month: the best new gadgets we've tested for December 2026",
+            "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+            "snippet": "Three of Apple's newest gadgets made their way into our testing rooms, and there wasn't a dud amongst them. The MacBook Pro with PROLED XDR ...",
+            "date": "11 hours ago"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 3,
+            "title": "Eight major tech companies—including OpenAI, Google, Microsoft, and Apple—joined a US ...",
+            "url": "https://www.facebook.com/61586992693292/posts/eight-major-tech-companiesincluding-openai-google-microsoft-and-applejoined-a-us/122144918397233089/",
+            "snippet": "Eight major tech companies—including OpenAI, Google, Microsoft, and Apple—joined a U.S. government push on December 2, 2026, urging ...",
+            "date": null
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 4,
+            "title": "December 9 2026 #shorts #news #technology #tech #AI #Google #Microsoft",
+            "url": "https://www.youtube.com/shorts/e5YVveJaP-I",
+            "snippet": "Too busy to follow the news? We cover the 10 most talked-about stories of the day in one quick, easy-to-follow Short: what happened, ...",
+            "date": null
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 5,
+            "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+            "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+            "snippet": "There are only a few weeks left in the year and there have been more than 225000 job losses across the tech industry. Here are the details.",
+            "date": "4 hours ago"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 6,
+            "title": "WHAT THE TECH? What is the deal with all of the outages? Banks, Microsoft, the FAA? There's something new every day. All tied to technology. Jamey Tucker can't explain why it's happening",
+            "url": "https://www.facebook.com/KTVN2/videos/what-the-tech-what-is-the-deal-with-all-of-the-outages-banks-microsoft-the-faa-t/1140146878384914/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 7,
+            "title": "Best tech gifts of 2026, picked by professional gadget nerds",
+            "url": "https://mashable.com/life/best-tech-gifts-for-2026",
+            "snippet": "Mashable reporters curated a list of the year's best tech gifts for any budget. Shop gadgets from Apple, Nintendo, GoPro, and more.",
+            "date": "Nov 16, 2026"
+          },
+          {
+            "query": "technology news December 9 2026 Apple Google Microsoft gadgets",
+            "rank": 8,
+            "title": "The tech that died in 2026—from Ask Jeeves to the Apple Mac Pro",
+            "url": "https://www.popsci.com/technology/tech-that-died-2026/",
+            "snippet": "The tech that died in 2026—from Ask Jeeves to the Apple Mac Pro · The Apple Mac Pro · The Fitbit app · The Google Nest Mini and Nest Audio · The ...",
+            "date": "4 days ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 1,
+            "title": "Tech News | Today's Latest Technology News",
+            "url": "https://www.reuters.com/technology/",
+            "snippet": "Technology December 8, 2026 · 11:49 PM PST. Australia becomes latest victim in global wave of AI cyberattacks. Australia said on Wednesday (December 9) that a ...",
+            "date": null
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 2,
+            "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+            "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+            "snippet": "A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption ...",
+            "date": "5 days ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 3,
+            "title": "2026 in photos: AI, robots and new technology",
+            "url": "https://www.reuters.com/technology/2026-photos-ai-robots-new-technology-2026-11-27/",
+            "snippet": "Technology advanced rapidly this year and long-anticipated developments in artificial intelligence, drones ​and robots appeared to be ...",
+            "date": "Nov 27, 2026"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 4,
+            "title": "Wall Street indexes advance as tech rebounds, investors await Fed ...",
+            "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+            "snippet": "Wall Street's main indexes closed higher on Tuesday, led by the Nasdaq as investors returned to technology stocks after recent declines ...",
+            "date": "23 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 5,
+            "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
+            "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/",
+            "snippet": "Rivian on Wednesday announced limited rollout of its driver-assistance technology, Point to Point, December 9, 2026. Point to Point lets ...",
+            "date": "2 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 6,
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+            "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+            "snippet": "December 9, 2026. The United Nations human rights chief on Wednesday called for regulation on ​the design, development and use of artificial ...",
+            "date": "14 hours ago"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 7,
+            "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+            "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+            "snippet": "US charges person working on behalf of Megaspeed with diverting Nvidia technology to China · Technologycategory · December 8, 2026 · 16 hours ...",
+            "date": "Dec 1, 2026"
+          },
+          {
+            "query": "site:reuters.com technology December 9 2026 technology news latest",
+            "rank": 8,
+            "title": "US signed off on sales of nearly 900000 AI chips to China in six months, House ...",
+            "url": "https://www.reuters.com/world/license-information-ai-chips-sent-china-released-by-us-house-committee-2026-11-19/",
+            "snippet": "The Trump administration approved shipments of nearly 900000 advanced AI chips made by Nvidia and AMD for Chinese companies from ‌December ...",
+            "date": "Nov 19, 2026"
+          }
+        ],
+        "notes": "These sources provide current technology coverage as of December 9, 2026, prioritizing Reuters reporting and adding consumer-device and tech-employment coverage.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"latest technology news December 9 2026 AI chips cybersecurity Reuters AP\"}",
+            "result_preview": "[R1] Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports | yahoo.com (12 hours ago)\n     Trump administration seeks AI cybersecurity engineers to protect fe"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"technology news December 9 2026 Apple Google Microsoft gadgets\"}",
+            "result_preview": "[R7] AI Business Weekly Dec 9, 2026: Microsoft Sounds AI Alarm | aibusinessweekly.net (10 hours ago)\n     AI Business Weekly | Dec 9, 2026: Microsoft Sounds the AI Alarm. A call for AI safety laws, a "
+          },
+          {
+            "step": 3,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:reuters.com technology December 9 2026 technology news latest\"}",
+            "result_preview": "[R12] NSA and Big Tech sound alarm over AI threat to encryption | reuters.com (5 days ago)\n     A coalition of US tech companies made an extraordinary late-night call for organizations to urgently ado"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+            "title": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports",
+            "text": "Trump administration seeks AI cybersecurity engineers to protect federal systems, Axios reports\nDec 9 (Reuters) - The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems, Axios reported on Wednesday.\nThe US Office of Personnel Management is recruiting engineers through its US Tech Force initiative to assess vulnerabilities in government systems and develop AI-enabled cybersecurity protections, according to the report.\nReuters could not immediately verify the report. The White House and OPM did not immediately respond to requests for comment.\nOPM Director Scott Kupor said protecting federal services requires engineers who understand how best to implement leading AI technologies to stay ahead of adversaries. Kupor has set a goal of recruiting 1,000 technology workers from the private sector by the end of the year, Axios reported.\nSeparately, Reuters reported that President Donald Trump's AI task force would host a cybersecurity roundtable on Wednesday with executives from banking, utilities and other critical infrastructure sectors, alongside senior US officials, citing an administration official.\nThe hiring push comes amid growing concerns over AI-powered cyberattacks. The Cybersecurity and Infrastructure Security Agency, which protects civilian government networks, has seen its staffing fall by about a third since Trump took office in 2025.\nReuters reported in November that the Trump administration's AI task force had discussed ways to encourage critical US sectors to report AI-powered attacks.\n(Reporting by Disha Mishra in Bengaluru, Editing by Louise Heavens)",
+            "chars": 1659,
+            "truncated": false,
+            "seconds": 0.39
+          },
+          {
+            "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+            "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+            "text": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others\nThere are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.\n2026 is almost over, but unfortunately we didn't get here without a ton of tech layoffs. In June, 14,000 job cuts happened at EV automaker Lucid, game developer Bungie, trading platform company Robinhood and others. Microsoft's round of layoffs in July affected 4,800 jobs — mostly across its Xbox gaming division. Shortly after, companies including Samsung, Amazon, Uber and Monday.com followed suit.\nAccording to many reports, the U.S. is at the center of these job cuts. Oracle has had the biggest impact on layoffs this year so far. The annual financial disclosure the company filed on June 23 showed the software giant cut 21,000 jobs over the past year, roughly 13% of its workforce.\n\"The adoption and deployment of AI technologies across our operations have resulted, and may continue to result, in reductions to our workforce,\" Oracle said in the filing.\nIn response to the numerous job cuts, California Governor Gavin Newsom in June unveiled a tool to track AI's impact on the workforce. \"As AI advances, we aren't just watching from the sidelines; we're reimagining how we prepare California through strong governance and innovative policy.\" In addition, more than 4,500 Google workers signed a petition calling for layoff protections as things get worse. Some of the protections they're asking for include buyouts before mandatory layoffs and guaranteed severance.\nTrueUp finds that layoffs seem to be moving at a faster rate than last year — over 245,000 workers in tech were let go in 2025, while there have been more than 225,000 layoffs in 2026 so far. Several of the companies below have laid off employees due to increased spending in AI. We'll get into the reasons for the layoffs.\nDecember 2026\nSpotify\nSpotify announced it would lay off 5% of its workforce, which accounts for about 400 people. As part of this restructuring, the company is closing its office in the Netherlands and reducing its footprint in Germany, so it can concentrate its workforce in its Stockholm, London, São Paulo, New York, Singapore and Los Angeles offices. The layoffs will affect a number of teams at Spotify, including Global Units, Experience, Platform, Personalization, Markets, Subscriptions and Advertising.\n\"Our industry is going through its biggest shift since piracy and the move to mobile,\" according to Spotify's blog post about the layoffs. \"Each of those shifts created an opportunity for Spotify, and we led through both by being deliberate about where we were headed and disciplined about how we got there. So is this one, and we intend to lead again.\"\nAmazon\nAmazon laid off an undisclosed number of employees at the start of December. The cuts are reportedly on the retail and e-commerce side of the business, as well as human resources. \"We're always looking at our team structures to ensure we're best set up to move fast as we innovate for customers,\" Amazon spokesperson Brad Glasser told the Seattle Times. \"We've adjusted parts of our teams in particular businesses because we believe this structure will better enable us to deliver on our priorities.\"\nFlock\nFlock, the company behind the controversial license plate reader cameras, will reportedly lay off about 28% of its staff after having \"the most challenging\" year. That's due in part to reporting about how local police officers were using information obtained by Flock cameras to coordinate with Immigration and Customs Enforcement (ICE). That prompted some local communities to advocate for the removal of Flock cameras from their neighborhoods.\nNovember 2026\nDisney\nDisney is reportedly planning to lay off thousands in an effort to cut annual costs by 20%. Layoffs have not been confirmed yet, but we'll update this story if and when they are. According to people familiar with the matter, the cost reductions could come from layoffs in addition to expense reductions.\nIntel\nIntel reportedly initiated another round of layoffs this month, primarily affecting its IT organization. The number of jobs affected this time hasn't been disclosed. This is just the latest in a number of layoffs at Intel in 2026 that, in total, have affected hundreds of employees.\nUbisoft\nUbisoft's latest round of layoffs has reportedly affected 166 jobs, mostly in its Montreal and Quebec hubs. Ubisoft representatives told IGN that the job cuts were accounting for an \"evolving portfolio and changing production needs.\"\nPolymarket\nPolymarket staff reportedly experienced layoffs, but the scope of which is not known. The reports also suggest the company has reduced the number of contractors it will work with moving forward, particularly in the marketing department.\nSquarespace\nSquarespace, the website-building company, is laying off 19% of its workforce, which amounts to about 300 people. \"The changes are intended to simplify how we operate, sharpen our priorities and enable the company to move faster as we position Squarespace for its next phase of growth,\" Jeff Seedman, a representative from Squarespace, told TechCrunch. Squarespace's industry has been disrupted by AI, as \"vibe-coding\" website builders have become more popular.\nCanva\nDesign software company Canva's recent layoffs will impact 22% of its staff, or just over 1,200 employees. According to reports, the company is reorganizing its business and merging its product, growth and platform teams. Canva is also looking to reduce \"subspecialisation,\" which could result in remaining employees taking on more responsibilities.\nBlock\nFintech company Block started its second round of layoffs recently, after cutting more than 4,000 jobs earlier this year. According to reports, the Jack Dorsey-led company hasn't disclosed how many jobs were affected this time around, but reportedly teams at Cash App and Square (both",
+            "chars": 30939,
+            "truncated": true,
+            "seconds": 0.68
+          },
+          {
+            "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+            "title": "From a pair of cheap Sony headphones that punch above their price tag to a TV that shows off the potential of RGB LED tech, these are the best new gadgets we've tested for December 2026",
+            "text": "Top tech of the month: the best new gadgets we've tested for December 2026\nWe've tested dozens of gadgets in the past few weeks — here are the standouts\nThe year is drawing to close, and it's time for our final monthly Reviews Roundup of 2026. The past few weeks have delivered some especially strong new tech. The standout of the bunch is the Samsung S90H, a mid-range OLED TV that \"delivers a fantastic overall experience\". It's not the only TV that has impressed us recently, though — the Hisense UR9 shows off the potential of RGB LED technology — although you might want to wait until it's a little less new before buying, unless you're happy to pay a premium for being first to the party.\nThree of Apple's newest gadgets made their way into our testing rooms, and there wasn't a dud amongst them. The MacBook Pro with PROLED XDR Display won our tester over with its gorgeous display and never-ending battery life, our reviewer found the slimline iPad mini A20 Pro \"a joy to use\", and the M6 iMac is a stone-cold winner if you're looking for an all-in-one desktop.\nOn the audio front, Sony delivered another scorcher in the form of the WH-CH530. These over-ears deliver plenty of nifty features, plus \"strong sound quality with satisfyingly warm bass\" for an incredibly budget-friendly price. All that, and we haven't even got onto the home or gaming gadgets that stood out in our tests this past month.\nRead on for a roundup of all the best tech we tested for December — that is, everything that scores 4.5 stars or higher in our reviews. Tap the See more button to open up a summary of our tests, plus a link to read the full review for each product.\nNote: only the products that are available in your region will display as cards.\nTop tech\nFollow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds.\nSign up for breaking news, reviews, opinion, top tech deals, and more.\nRuth is TechRadar's Collections Editor, responsible for masterminding TechRadar's approach towards the new Collections format — a themed, curated selection of product recommendations designed to provide readers with an exciting new way to shop for the very best new gadgets and gizmos.\nYou must confirm your public display name before commenting\nPlease logout and then login again, you will then be prompted to enter your display name.",
+            "chars": 2379,
+            "truncated": false,
+            "seconds": 0.2
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.reuters.com/technology/",
+            "error": "HTTP 401",
+            "seconds": 0.07
+          },
+          {
+            "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+            "error": "HTTP 401",
+            "seconds": 0.08
+          },
+          {
+            "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/",
+            "error": "HTTP 401",
+            "seconds": 0.07
+          },
+          {
+            "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+            "error": "HTTP 401",
+            "seconds": 0.08
+          },
+          {
+            "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+            "error": "HTTP 401",
+            "seconds": 0.07
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "Here are highlights from the supplied technology coverage for December 2026 [2][3]. AI and cybersecurity: Axios reports that the Trump administration is recruiting engineers to build AI-enabled protections for federal systems; Reuters says it could not immediately verify the report [1]. Tech jobs: the layoffs tracker reports more than 225,000 tech layoffs in 2026, including Spotify’s announced reduction of about 400 people, or 5% of its workforce [2]. Gadgets: TechRadar’s December testing highlights include Samsung’s S90H OLED TV and Hisense’s UR9, which showcases RGB LED technology [3].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+        "quote": "Reuters could not immediately verify the report.",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+        "quote": "The US Office of Personnel Management is recruiting engineers through its US Tech Force initiative to assess vulnerabilities in government systems and develop AI-enabled cybersecurity protections",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+        "quote": "December 2026",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+        "quote": "there have been more than 225,000 layoffs in 2026 so far.",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+        "quote": "Spotify announced it would lay off 5% of its workforce, which accounts for about 400 people.",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+        "quote": "Top tech of the month: the best new gadgets we've tested for December 2026",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+        "quote": "The standout of the bunch is the Samsung S90H, a mid-range OLED TV that \"delivers a fantastic overall experience\".",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026",
+        "quote": "the Hisense UR9 shows off the potential of RGB LED technology",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 22782,
+    "cached_input_tokens": 8832,
+    "output_tokens": 521,
+    "llm_calls": 5,
+    "unpriced_llm_calls": 0,
+    "searches": 3,
+    "pages_fetched": 3,
+    "cost_usd": 0.036993,
+    "summary": "~$0.03699 (22,782 in / 521 out tokens, 5 LLM calls, 3 searches, 3 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 188.2,
+    "fetch": 0.7,
+    "answer": 41.6,
+    "total": 230.5
+  },
+  "stages": {
+    "search": {
+      "seconds": 188.2,
+      "llm_calls": 4,
+      "input_tokens": 15964,
+      "output_tokens": 183,
+      "searches": 3,
+      "cost_usd": 0.019977
+    },
+    "fetch": {
+      "seconds": 0.7,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 41.6,
+      "llm_calls": 1,
+      "input_tokens": 6818,
+      "output_tokens": 338,
+      "searches": 0,
+      "cost_usd": 0.017016
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "latest technology news December 9 2026 AI chips cybersecurity Reuters AP",
+      "technology news December 9 2026 Apple Google Microsoft gadgets",
+      "site:reuters.com technology December 9 2026 technology news latest"
+    ],
+    "urls_fetched": [
+      "https://www.yahoo.com/news/politics/articles/trump-administration-seeks-ai-cybersecurity-111036377.html",
+      "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+      "https://www.techradar.com/tech/top-tech-of-the-month-the-best-new-gadgets-weve-tested-for-december-2026"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.reuters.com/technology/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/technology/rivian-starts-limited-rollout-point-point-assisted-driving-tech-2026-12-09/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+        "error": "HTTP 401"
+      }
+    ],
+    "answer": "Here are highlights from the supplied technology coverage for December 2026 [2][3]. AI and cybersecurity: Axios reports that the Trump administration is recruiting engineers to build AI-enabled protections for federal systems; Reuters says it could not immediately verify the report [1]. Tech jobs: the layoffs tracker reports more than 225,000 tech layoffs in 2026, including Spotify’s announced reduction of about 400 people, or 5% of its workforce [2]. Gadgets: TechRadar’s December testing highlights include Samsung’s S90H OLED TV and Hisense’s UR9, which showcases RGB LED technology [3].",
+    "citations_verified": "8/8",
+    "cost_usd": 0.036993,
+    "total_seconds": 230.5
+  }
+}
