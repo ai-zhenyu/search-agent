@@ -8,6 +8,7 @@ so it cannot mistype or invent a URL.
 import datetime
 import json
 import re
+from typing import Callable
 from urllib.parse import urlparse
 
 import config
@@ -48,7 +49,9 @@ def fix_operators(query: str) -> str:
     return re.sub(r"(?<![\w.])site\.(?=[\w-]+\.[a-z]{2,})", "site:", query)
 
 
-def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
+def run_search_agent(question: str, budget: Budget, on_event: Callable[[dict], None] | None = None) -> SearchAgentOutput:
+    """on_event (optional) is called with a dict for each search, so an interface can show progress live."""
+    emit = on_event or (lambda event: None)
     queries: list[str] = []
     all_results: list[SearchResult] = []
     by_id: dict[str, SearchResult] = {}     # "R1" -> result (only results shown to the model)
@@ -62,6 +65,7 @@ def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
         try:
             results = serper_search(query, budget)
         except SearchError as e:
+            emit({"type": "search_query", "query": query, "results": 0, "new": 0, "error": str(e)})
             return f"ERROR: search failed ({e})"
         all_results.extend(results)
 
@@ -74,6 +78,7 @@ def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
             by_id[rid] = r
             date = f" ({r.date})" if r.date else ""
             lines.append(f"[{rid}] {r.title} | {_domain(r.url)}{date}\n     {r.snippet}")
+        emit({"type": "search_query", "query": query, "results": len(results), "new": len(lines)})
         return "\n".join(lines) or "No new results (all were duplicates or video/social pages)."
 
     tool = Tool(

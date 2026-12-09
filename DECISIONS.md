@@ -203,3 +203,19 @@ Newest entries at the bottom.
   - Search-selection fallbacks stayed at 3 (q07, q11, q13); all three answers were still correct.
 - **Caveat:** one run per question on 15 questions. q12 went from incorrect to correct mostly because the search returned different results, not because of a fix. A 1-2 question difference is within run-to-run noise. Repeated batches are needed before claiming small gains.
 - **Decision:** Keep JSON mode, the table-aware quote check and the `site:` rewrite. Next candidates: (1) the stage 7 critic / second search round when evidence is missing (q12 baseline); (2) make the search agent's final pick list a tool call (`submit_selection`) to remove fallbacks; (3) test a "don't put a guessed answer in the query" prompt; (4) human-grade a batch to check the judge.
+
+## D23. Web frontend (2026-12-09)
+- **Problem:** The user wants to type questions in a clean, professional interface and see which agent contributes what. The core must stay interface-free (D2).
+- **Options considered:** Streamlit or Gradio (fast to build, but they hide the step-by-step flow behind their own widgets and look generic); FastAPI plus a hand-written HTML/JS page (more code, full control over showing each agent); Server-Sent Events vs. a fetch-based NDJSON stream for live updates.
+- **What we built:**
+  - **Events:** `orchestrator.answer_question(on_event=...)` emits structured events: `run_start`, `agent_start`, `search_query` (per search), `agent_done` (per agent, with its usage and output), `fetch_page` (per URL, as each download finishes), `run_done`. The search and fetch agents accept an optional `on_event`; nothing in the core prints or knows about the web.
+  - **Per-agent usage:** a `_StageMeter` records time, LLM calls, tokens, searches and cost for each agent. It is also saved in the run log as `stages` (useful for the evaluation).
+  - **Server:** `web/app.py` (FastAPI, bound to 127.0.0.1 only). `POST /api/ask` runs the orchestrator in a thread and streams events as NDJSON. We chose POST + fetch streaming over EventSource because EventSource auto-reconnects when a stream ends, which would silently re-run (and re-pay for) the question.
+  - **Page:** `web/static/index.html` (no build step, no JS framework). It shows a three-card agent pipeline with live status, time and cost; the answer with clickable citation chips and one card per source with every quote and its verified/unverified badge; a live activity timeline tagged by agent; the search agent's queries, its reasoning and its candidates (picked vs. backup); and the fetch agent's per-page result (source number, failure reason, or not needed). Light and dark mode; responsive.
+  - **Safety:** all web-derived text (titles, snippets, quotes, errors) is inserted with `textContent`, never as HTML. Questions are limited to 500 characters.
+- **What we measured:**
+  - Live run ("2026 Nobel Prize in Physics"): events streamed in order over 13.4 s. Search 9.3 s / $0.0074 (3 LLM calls, 2 searches), fetch 1.3 s / $0 (8 pages, all OK), answer 2.9 s / $0.0104.
+  - Second live run (tomato): search $0.0037 vs. answer $0.0115. The answer agent is the most expensive step because it reads ~5k tokens of page text.
+  - Headless test (jsdom in Node, replaying a captured event stream, including a simulated mid-run failure): no JS errors; all metrics, badges and verified quotes render; injected `<b>` in an error message is shown as text.
+  - Found and fixed: several quotes from the same source produced duplicate source cards; the "Working on…" spinner stayed visible after a failure.
+- **Decision:** FastAPI + plain HTML/JS with NDJSON streaming. Built before stage 7 at the user's request; the critic's events will slot into the same pipeline view.

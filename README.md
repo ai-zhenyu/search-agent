@@ -12,4 +12,12 @@ copy .env.example .env     # then put your keys into .env
 python config.py           # checks that the keys are loaded
 ```
 
+## Use it
+
+```powershell
+python -m web.app          # web interface: open http://127.0.0.1:8000 (shows every agent's work live)
+python cli.py "question"   # terminal interface
+python -m eval.run_eval    # run the evaluation questions, then: python -m eval.score <batch_id>
+```
+
 See `WRITEUP.md` for the project report (updated every session) and `DECISIONS.md` for the design log.

@@ -1,0 +1,347 @@
+{
+  "run_id": "20261209-151115-5fd6ce",
+  "started_at": "2026-12-09T15:11:15",
+  "question": "Is a tomato a fruit or a vegetable?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "source": "web"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "tomato fruit or vegetable botanical culinary classification authoritative source"
+        ],
+        "candidates": [
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 1,
+            "title": "Is a Tomato a Fruit or a Vegetable and Why?",
+            "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+            "snippet": "The botanical classification: Tomatoes are fruits. The Culinary Classification: Tomatoes are vegetables.",
+            "date": "Mar 4, 2020"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 8,
+            "title": "The Difference Between Fruits & Vegetables",
+            "url": "https://www.ice.edu/blog/the-difference-between-fruits-and-vegetables",
+            "snippet": "Tomatoes are fruits botanically, since the seeds contained within are obvious. foods we consider fruits are prized for their natural sweetness, ...",
+            "date": "Sep 7, 2026"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 2,
+            "title": "Are Tomatoes a Fruit or Vegetable?",
+            "url": "https://naturesweet.com/are-tomatoes-a-fruit-or-vegetable/",
+            "snippet": "While the Supreme Court did acknowledge the botanical origins of the tomato as a “fruit of the vine,” its classification was ultimately ruled as a vegetable.",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 3,
+            "title": "Fruit or Vegetable? Botanical Classification versus Culinary Usage.",
+            "url": "https://www.cityfruit.org/fruit-or-vegetable-botanical-classification-versus-culinary-usage/",
+            "snippet": "A tomato is a botanical fruit and rhubarb is botanically a vegetable. Fruit is botanically classified as the reproductive method of plants, ...",
+            "date": "Nov 9, 2023"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 5,
+            "title": "Tomato",
+            "url": "https://en.wikipedia.org/wiki/Tomato",
+            "snippet": "Tomato both the state fruit and the state vegetable in the same law, citing both its culinary and botanical classifications.",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 7,
+            "title": "Is Tomato a Fruit or a Vegetable?",
+            "url": "https://www.treehugger.com/is-tomato-a-fruit-or-vegetable-5094980",
+            "snippet": "Tomato Is a Fruit. From the botanical perspective, the humble tomato is indeed a fruit. It checks all of the appropriate boxes of fruit ...",
+            "date": "Mar 1, 2022"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 1,
+            "title": "Is a Tomato a Fruit or a Vegetable and Why?",
+            "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+            "snippet": "The botanical classification: Tomatoes are fruits. The Culinary Classification: Tomatoes are vegetables.",
+            "date": "Mar 4, 2020"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 2,
+            "title": "Are Tomatoes a Fruit or Vegetable?",
+            "url": "https://naturesweet.com/are-tomatoes-a-fruit-or-vegetable/",
+            "snippet": "While the Supreme Court did acknowledge the botanical origins of the tomato as a “fruit of the vine,” its classification was ultimately ruled as a vegetable.",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 3,
+            "title": "Fruit or Vegetable? Botanical Classification versus Culinary Usage.",
+            "url": "https://www.cityfruit.org/fruit-or-vegetable-botanical-classification-versus-culinary-usage/",
+            "snippet": "A tomato is a botanical fruit and rhubarb is botanically a vegetable. Fruit is botanically classified as the reproductive method of plants, ...",
+            "date": "Nov 9, 2023"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 4,
+            "title": "Tomatoes Are Fruits Not Vegetables: 5 Botanical Reasons & Mexico Origin",
+            "url": "https://www.facebook.com/MAFBAanu/videos/did-you-know/1575117350465301/",
+            "snippet": "Scientific classification Botanically, tomatoes are classified as a berry, which is a type of fruit. So technically, tomatoes are fruits twice ...",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 5,
+            "title": "Tomato",
+            "url": "https://en.wikipedia.org/wiki/Tomato",
+            "snippet": "Tomato both the state fruit and the state vegetable in the same law, citing both its culinary and botanical classifications.",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 6,
+            "title": "TIL Tomatoes are botanically defined as fruits because they form from a ...",
+            "url": "https://www.reddit.com/r/todayilearned/comments/hhqmfl/til_tomatoes_are_botanically_defined_as_fruits/",
+            "snippet": "Vegetable is a culinary classification, fruit is a botanic one. ... Thus, tomatoes are a botanical \"fruit\" but a culinary \"vegetable\".",
+            "date": null
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 7,
+            "title": "Is Tomato a Fruit or a Vegetable?",
+            "url": "https://www.treehugger.com/is-tomato-a-fruit-or-vegetable-5094980",
+            "snippet": "Tomato Is a Fruit. From the botanical perspective, the humble tomato is indeed a fruit. It checks all of the appropriate boxes of fruit ...",
+            "date": "Mar 1, 2022"
+          },
+          {
+            "query": "tomato fruit or vegetable botanical culinary classification authoritative source",
+            "rank": 8,
+            "title": "The Difference Between Fruits & Vegetables",
+            "url": "https://www.ice.edu/blog/the-difference-between-fruits-and-vegetables",
+            "snippet": "Tomatoes are fruits botanically, since the seeds contained within are obvious. foods we consider fruits are prized for their natural sweetness, ...",
+            "date": "Sep 7, 2026"
+          }
+        ],
+        "notes": "These sources directly explain why tomatoes are botanically fruits and treated as vegetables in cooking.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"tomato fruit or vegetable botanical culinary classification authoritative source\"}",
+            "result_preview": "[R1] Is a Tomato a Fruit or a Vegetable and Why? | eufic.org (Mar 4, 2020)\n     The botanical classification: Tomatoes are fruits. The Culinary Classification: Tomatoes are vegetables.\n[R2] Are Tomato"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+            "title": "Is a Tomato a Fruit or a Vegetable and Why?",
+            "text": "Is a Tomato a Fruit or a Vegetable and Why?\nLast Updated : 04 March 2020\nMany of us can easily distinguish the differences between most fruit and vegetables but when it comes to the age-old question of, is a tomato a fruit or a vegetable, we are not really sure what to answer!\nLook no further, because the answer is, tomatoes are technically both! While fruits and vegetables both count as part of our recommended 5-a-day, fruits and vegetables have distinct differences. However, these can depend on whether you’re talking to a botanist, who uses the botanical definition or a nutritionist or chef, who will most likely use the culinary definition.\nThe botanical classification: Tomatoes are fruits.\nA botanist would use the botanical classification, which is based on the plant’s physiological characteristics, like the structure, function and organisation of the plant. 1Therefore, botanically speaking, a ‘fruit’ is the seed-bearing product that grows from the ovary of a flowering plant or, in other words, a fruit is the plant’s way of spreading its seeds. 2 A botanical fruit would have at least one seed and grow from the flower of the plant. 1 With this definition in mind, tomatoes are classified as fruit because they contain seeds and grow from the flower of the tomato plant.\nA ‘vegetable’ in botanical terms on the other hand, does not have a set definition but is more of a general term encompassing all other edible aspects of the plant; the roots, stems and leaves. 1 So putting our botany caps on, we would classify foods like apples, strawberries and peaches as fruits including tomatoes!\nThe Culinary Classification: Tomatoes are vegetables.\nA nutritionist, chef or even your grandma, would use the culinary classification system, that defines fruits and vegetables in a slightly different manner, basing it on the way the plants are used and their flavour profiles. 1 Culinary speaking, a ‘vegetable’ usually has a tougher texture, tastes blander and often requires cooking in dishes like stews, soups or stir-fries. 1,2 Whereas, a ‘fruit’ has a soft texture, tends to be either sweet or tart and is often enjoyed raw or in desserts or jams. 1,2\nTomatoes can be juicy, sweet and enjoyed raw. Yet, we also prepare tomatoes in savoury dishes, which is why we usually classify tomatoes as vegetables.\n    \nFigure 1. Botanical vs culinary definition of tomatoes\nBotanical vs Culinary Classification\nSo why can we classify tomatoes in two different ways, when it confuses us all? These definitions have their own purposes. For example, the botanical classification is useful for a botanist when they want to discover the origins of tomatoes, help them identify different varieties of tomatoes, or understand how to grow and harvest various tomatoes. 1\nThe culinary definition may be more useful for the general public, nutritionists and chefs because the foods that are from the same botanical family, may not have the same nutritional compositions. For example, cantaloupe melons, watermelons, butternut squash, cucumbers and pumpkins all belong to the same botanical family but have different nutritional compositions. 1\nOther botanical fruit that are culinarily considered vegetables are: avocado, olives, pumpkin, tomato, sweecorn, courgette, cucumber, green peas, chili, aubergine.\n    \nFigure 2. Botanical fruit that are culinary vegetables\nTomatoes are part of your 5-a-day\nFor the 5-a-day recommendations, tomatoes are classified as a vegetable, which is the culinary definition, because that is how most people learn about fruit and vegetables. One adult portion of a tomato is a medium sized tomato or 7 cherry tomatoes, remember to eat a wide variety of fruit and vegetables so you can reach your daily 5-a-day. 3\n    \nFigure 3. Portion size of tomatoes\nSummary – Tomatoes are both fruits and vegetables!\nTo summarise, tomatoes are usually prepared in savoury dishes despite botanically being a fruit, which is why they are often described as a vegetable from a culinary perspective. Who cares, though, when tomatoes taste as good as they do! We can all agree tomatoes are easy snacks, delicious in stews and are a healthy option in our diets, providing us with fibre, vitamins and minerals.\nWhen do you think the best season for tomatoes is? Want to know the best time to buy fruits and vegetables? Check out our article on seasonal fruits and vegetables by month in Europe!",
+            "chars": 4403,
+            "truncated": false,
+            "seconds": 0.86
+          },
+          {
+            "url": "https://www.ice.edu/blog/the-difference-between-fruits-and-vegetables",
+            "title": "What is the Difference Between Fruits and Vegetables?",
+            "text": "Tomato, tomahto. Potato, potahto. (One of those is technically a fruit, if you haven’t already run into the tomato-is-a-fruit argument.)\nWhen it comes to which stars of the food pyramid qualify as either fruits or vegetables, the answer is rarely simple.\nWhat makes a fruit a fruit and a vegetable a vegetable (and there’s a fair amount of crossover between the two), often depends on whether you’re thinking like a botanist, a nutritionist or a professional chef.\nWhile the argument is often a semantic one, these distinctions can deepen our appreciation and understanding of produce. Here’s how three unique disciplines define what’s on your plate.\nThe Biological Blueprint\nBotanically speaking, fruit comprises the structures within a plant that continue said plant’s lineage by bearing and scattering seeds. All other plant parts — roots, stems, leaves, flowers and tubers — fall into the vegetable category.\nWith that definition in mind, many of your favorite fruits are easy to identify based on their obvious seeds:\n- Orchard fruits like late-summer apples and pears contain small seeds or “pips” in their core.\n- Stone fruits like peaches and plums feature large central pits.\n- Citrus and grapes are loaded with internal seeds (unless bred to be seedless).\n- Bananas reveal tiny seed remnants when sliced.\n- Melons feature distinct internal seed cavities.\nSo does that settle the great tomato debate? Tomatoes are fruits botanically, since the seeds contained within are obvious. And they aren't the only miscategorized culinary staple — peppers, eggplants, olives, squash, avocados, cucumbers, beans and even some nuts all fit the botanical definition of a fruit.\nImagine ordering a fruit salad at brunch and getting a hodgepodge of berries — bananas, melons, peppers, avocado and olives. It’s certainly not what you’d expect, even though it is botanically accurate.\nThe Culinary Divide\nIn culinary terms, foods we consider fruits are prized for their natural sweetness, while vegetables generally offer savory notes with lower sugar levels.\nYet even this sweet-versus-savory logic has exceptions.\nIn salsa, for example, tomatoes balance savory onions, garlic and cilantro with sweetness. (So, too, does mango.)\nRhubarb, on the other hand, appears regularly in desserts despite its celery-like texture and lack of sweetness. (Chefs are constantly innovating on unexpected ways to use the vegetable — watch Chef Ann Ziata make her rhubarb crostini in the video below.)\nAnd some root vegetables, like sweet potatoes and carrots, contain higher dietary sugar levels than many fruits, blurring the culinary boundaries even further.\nNext time you see butternut squash in a “root vegetable” salad, object. Squashes are not roots — they are fruits.\nThe Nutritionist Perspective\nIf botany focuses on the structural definition and culinary arts on flavor profile, nutrition emphasizes dietary function.\nIn culinary nutrition, considerations like caloric impact and fiber, dietary sugar and vitamin content direct the conversation.\nBut even in nutrition there is debate, and when terms like macro- and micro-nutrients enter the arena, herbs, otherwise semantically vegetables, get tossed out of the category. (You’re not getting nutritional credit for those couple sprigs of cilantro on your nachos.)\nIn Summary: Eat the Rainbow\nWhile the distinction between fruits and vegetables varies depending on who you ask, the underlying principle remains simple: celebrate seasonal diversity.\nEat a variety of colorful produce, get those vitamins and minerals, and experiment with recipes that blur the lines between sweet and savory.",
+            "chars": 3626,
+            "truncated": false,
+            "seconds": 0.45
+          },
+          {
+            "url": "https://naturesweet.com/are-tomatoes-a-fruit-or-vegetable/",
+            "title": "Are Tomatoes a Fruit or Vegetable?",
+            "text": "The tomato is a versatile food found in many types of cuisines internationally. They can be incorporated into a number of main dishes, side dishes and even beverages.\nYou can trace the origin of tomatoes back to South America thousands of years ago, where wild tomato species grew in Ecuador, Peru, northern Chile, and the Galapagos Islands.\nDespite our growing knowledge about the origins, culinary uses and health benefits of tomatoes, we continue to ask the age-old question – are tomatoes a fruit or vegetable?\nWe commonly refer to tomatoes as a vegetable due to their use in savory dishes, but it is indeed a fruit.\nThe Botany of Tomatoes\nTo understand why tomatoes are a fruit, we must start with defining the botanical classifications for fruits and vegetables.\nFruit-bearing is a part of the natural life cycle of a flowering plant. Once a flower gets pollinated, a fruit (or plant ovary) develops to surround and protect seeds until they are spread by animals or the environment.\nA vegetable, on the other hand, has a looser definition as an edible portion of a plant. This can include the leaves, stem, roots, tubers, bulb, or flower of the plant.\nTomatoes can grow on bushes or vines and develop yellow flowers once the plant is mature for pollination. Once the flowers are pollinated, the flowers of the plant typically drop off and a tomato begins growing in its place.\nIf you cut open a ripening tomato, you can see within its chambers a number of seeds. Therefore, tomatoes meet the botanical requirements to be classified as fruit, despite not sharing many flavor characteristics with other fruits.\nGoing deeper into the botanical classifications, tomatoes are technically berries because they are fleshy fruits without pits that develop from a single flower with only one ovary.\nNow that you know how tomatoes are botanically fruits, let’s talk about how they became legally classified as vegetables. The answer is a bit stranger than what you would imagine.\nTo put it simply, we can thank the Supreme Court of the United States and some simple linguistics.\nNix v Hedden, 1893\nIn the United States, tomatoes are one of the few foods that required a Supreme Court ruling to determine its classification.\nIts classification was important because it determined the amount of taxes that importers of fruits and vegetables would have to pay on tomatoes.\nYears prior to the initial filing of the suit, President Chester A. Arthur signed the Tariff Act of March 3, 1883 into law. This act required produce shippers to pay an import tax on vegetables but not fruit.\nJohn Nix was founder of one of the largest produce sellers at the time in New York City and filed a claim against Edward L. Hedden, the Collector of the Port of New York, for having to unfairly pay the vegetable tax on tomatoes.\nIn this 1893 case, Nix argued that because tomatoes were botanically classified as fruits, he shouldn’t have to pay the vegetable tax.\nWhile the Supreme Court did acknowledge the botanical origins of the tomato as a “fruit of the vine,” its classification was ultimately ruled as a vegetable.\nTomatoes differed from other fruits because they are served with the main meal instead of dessert, and the public already generally thought of tomatoes as a vegetable. There was no evidence that the words “fruit” or “vegetable” had any special meaning in trade or commerce, so the common language interpretation of a tomato prevailed.\nEver since this case, tomatoes have been classified as a vegetable by the U.S. Customs and Border Protection agency.\nNo matter if you call tomatoes a fruit or vegetable, they are a delicious addition to meals. The proper variety of tomato can provide unique flavors and visual appeal for your enjoyment.\nNatureSweet Eclipse tomatoes are a premium variety of tomatoes that offers bold flavors and a beautiful color to elevate any dish you choose. A single bite of a NatureSweet Eclipses tomato will have you experiencing a total eclipse of your taste buds.",
+            "chars": 3987,
+            "truncated": false,
+            "seconds": 0.23
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Tomato",
+            "title": "Tomato - Wikipedia",
+            "text": "Tomato\n| Tomato |  | \n|---|---|\n| Scientific classification |  | \n| Kingdom: | Plantae | \n| Clade: | Tracheophytes | \n| Clade: | Angiosperms | \n| Clade: | Eudicots | \n| Clade: | Asterids | \n| Order: | Solanales | \n| Family: | Solanaceae | \n| Genus: | Solanum | \n| Species: | S. lycopersicum | \n| Binomial name |  | \n| Solanum lycopersicum L. |  | \n| Synonyms[1] |  | \n|  |  | \nThe tomato (US: /təˈmeɪtoʊ/, UK: /təˈmɑːtoʊ/; Solanum lycopersicum) is a plant whose fruit is an edible berry that is eaten as a vegetable. The tomato is a member of the nightshade family that includes tobacco, potato, and chili peppers. It originated from western South America, and may have been domesticated there, in Mexico, or in Central America. The Spanish introduced tomatoes to Eurasia in the Columbian exchange in the 16th century.\nTomato plants are vines, largely annual, and vulnerable to frost, though sometimes living longer in greenhouses. The flowers can self-fertilize. Modern varieties have been bred to ripen uniformly red, in a process that has impaired the fruit's sweetness and flavor. There are thousands of cultivars, varying in size, color, shape, and flavor. Tomatoes are attacked by many insect pests and nematodes and are subject to diseases caused by viruses, mildew, and blight fungi.\nThe tomato has a strong savory umami flavor and is an important ingredient in cuisines around the world. Tomatoes are widely used in sauces for pasta and pizza, in soups such as gazpacho and tomato soup, in salads and condiments like salsa and ketchup, and in various curries. Tomatoes are also consumed as juice and in beverages such as the Bloody Mary cocktail.\nNaming\nEtymology\nThe word tomato comes from the Spanish tomate, which in turn comes from the Nahuatl word tomatl [ˈtomat͡ɬ] ⓘ.[2] The specific name lycopersicum, meaning 'wolf peach', originated with Galen, who used it to denote a plant that has never been identified. Luigi Anguillara speculated in the 16th century that Galen's lycopersicum might be the tomato, and despite the impossibility of this identification, lycopersicum entered scientific use as a name for the fruit.[3]\nPronunciation\nThe usual pronunciations of tomato are /təˈmeɪtoʊ/ (in North American English) and /təˈmɑːtoʊ/ (in British English).[4] The word's dual pronunciations were immortalized in Ira and George Gershwin's 1937 song \"Let's Call the Whole Thing Off\" (\"You like /pəˈteɪtoʊ/ and I like /pəˈtɑːtoʊ/ / You like /təˈmeɪtoʊ/ and I like /təˈmɑːtoʊ/\").[5]\nHistory\nThe likely wild ancestor of the tomato, the red-fruited Solanum pimpinellifolium, is native to western South America,[6] namely Chile, Peru, and Ecuador. The exact date of domestication is unknown;[7] the site of domestication was either western South America, thought probable by some authorities,[6][8] or Central America.[7]\nThe resulting domesticated plant, ancestral to the modern large-fruited tomato varieties, was probably the cherry tomato, S. lycopersicum var. cerasiforme.[6][8] However, genomic analysis suggests that the domestication process may have been more complex than this. S. lycopersicum var. cerasiforme may have existed before domestication, while traits supposedly typical of domestication may have been reduced in that variety and then reselected (in a case of convergent evolution) in the cultivated tomato. The analysis predicts that var. cerasiforme appeared around 78,000 years ago, while the cultivated tomato originated around 7,000 years ago (5,000 BCE), with substantial uncertainty, making it unclear how humans may have been involved in the process.[9]\nThe Spanish first introduced tomatoes to Europe, where they became used in Spanish food. Elsewhere in Europe, its first use was ornamental, not least because it was understood to be related to the nightshades and assumed to be poisonous.[10]\nMesoamerica\nBy 500 BCE, it was already being cultivated in southern Mexico and probably other areas.[11] A large, lumpy variety of tomato, a mutation from a smoother, smaller fruit, originated in Mesoamerica, and may be the direct ancestor of some modern cultivated tomatoes.[7]\nThe Aztecs raised several varieties of tomato, with red tomatoes called xitomatl.[12] Bernardino de Sahagún reported seeing a great variety of tomatoes in the Aztec market at Tenochtitlán (Mexico City): \"large tomatoes, small tomatoes, leaf tomatoes, sweet tomatoes, large serpent tomatoes, nipple-shaped tomatoes\", and tomatoes of all colors from the brightest red to the deepest yellow.[13] Sahagún mentioned Aztecs cooking various sauces, some with tomatoes of different sizes, serving them in city markets: \"foods sauces, hot sauces; ... with tomatoes, ... sauce of large tomatoes, sauce of ordinary tomatoes, ...\"[14]\nSpanish distribution\nThe Spanish conquistador Hernán Cortés's capture of Tenochtitlan in 1521 initiated the widespread cultural and biological interchange called the Columbian exchange. The tomato was cultivated in Europe only a few years after that event,[15] by the 1540s, and grew easily in the Mediterranean climates. The earliest mention of the tomato in European literature appeared in Pietro Andrea Mattioli's 1544 herbal. He suggested that a new type of eggplant had been brought to Italy. He stated that it was blood-red or golden in color when mature and could be divided into segments and eaten like an eggplant, that is, cooked and seasoned with salt, black pepper, and oil. Ten years later, Mattioli named the fruits in print as pomi d'oro, or \"golden apples\".[11]\nIt was probably eaten shortly after it was introduced, and tomatoes were used as food by the early 17th century in Spain, as documented in the 1618 play La octava maravilla by Lope de Vega with \"lovelier than ... a tomato in season\".[15]\nAfter the Spanish colonization of the Americas, the Spanish distributed the tomato throughout their colonies in the Caribbean. After they introduced it to the Philippines, it spread to Southeast Asia and then across Asia.[16]\nChina\nThe tomato was intro",
+            "chars": 55980,
+            "truncated": true,
+            "seconds": 0.87
+          },
+          {
+            "url": "https://www.treehugger.com/is-tomato-a-fruit-or-vegetable-5094980",
+            "title": "Is Tomato a Fruit or a Vegetable?",
+            "text": "Let's settle this debate once and for all: the tomato is both a fruit and a vegetable. There's enough evidence from both sides to support this stance and put the dispute to an end. Of course, the specific answer will depend on whom you ask, and scientists, culinary experts, and the U.S. Supreme Court all have strong opinions on the matter.\nThe tomato, which is an edible part of the Solanum lycopersicum plant, shares the qualities of both fruits and vegetables. It is an excellent source of vitamins, minerals, fiber, and potassium; it has low fat content; and it can be consumed cooked or raw. Tomatoes are also full of antioxidants, and are a great source of lycopene, a naturally occurring compound which gives the tomato its red coloring and may be linked to reducing certain disease risks.\nDifferences Between Fruits and Vegetables\nThe difference between fruits and vegetables starts at the developmental stage. Fruits, according to the simplest scientific definition, grow from the flowering part of a plant. Also known as the ovary, the fruit starts its journey once the flower has bloomed and fallen from the plant. Once the growth has fully matured and ripened, it's known as a fruit because it contains seeds and its sweet, sometimes sour, fleshy contents are edible. Due in part to their natural sweetness, fruits are higher in sugar content.\nVegetables, on the other hand, are defined as any other part of a plant that can be consumed, such as the leafy stalks of kale and collard greens, heads of broccoli and cauliflower, and the edible tubers of root vegetables, such as carrots and potatoes.\nFrom a culinary standpoint, the lines are less clearly defined. As Insider reports, \"The confusion arises because 'vegetable' isn't a botanical classification so much as it is a culinary one.\" In the kitchen, vegetables and fruits are primarily divided based upon taste. Fruits are sweet, and (most) vegetables are savory; and so, in general, the two are used differently as ingredients when it comes to the preparation and enhancement of certain dishes.\nTomato Is a Fruit\nFrom the botanical perspective, the humble tomato is indeed a fruit. It checks all of the appropriate boxes of fruit classification. A fruit develops from the ovary which is the female organ of the plant. Inside the ovary, small ovules grow into seeds which eventually become the fruit. On the tomato plant, once the yellow flowers are produced, the tomato will appear and bear a seed-filled center. Pumpkins, peppers, eggplant, okra, peas, avocado, and string beans undergo a similar process, and are also part of the age-old fruit-or-vegetable debate.\n\"Knowledge is knowing a tomato is a fruit. Wisdom is not putting it in a fruit salad.\"\n- Miles Kington, British journalist\nTomato Is a Vegetable\nWhile there may be some camps still arguing the merit of a tomato as a fruit, the U.S. government has clearly taken a side and legally declared the tomato a vegetable in the 1893 U.S. Supreme Court case of Nix v. Hedden. The case was brought by John Nix, who filed a suit in response to President Chester A. Arthur's Tariff Act of 1883, which taxed imported vegetables but not fruit. Nix, the owner of a large produce distribution company, argued that the tomato was a fruit and should be taxed at a lesser value. However, the Court ruled that the tomato should be classified as a vegetable and was thus subject to the import tax.\nThe government's position has been further clarified by the U.S. Department of Agriculture, which clearly includes the tomato as a vegetable in its Dietary Guidelines for Americans. It's categorized as a \"red and orange vegetable,\" as is 100% tomato juice.\nNutritionally speaking, tomato fits the bill as a vegetable for its savory flavor profile and low fructose content. Once raw tomatoes are added to canned soups, sauces, or fruit juices, however, the sugar levels in the products increase dramatically. Tomatoes are acidic, but a pinch of white sugar or baking soda can temper the acidity in a tomato sauce, giving it a richer flavor.\nNo matter how you use it, the tomato is a versatile vegetable that tastes great grilled, stewed, or just fresh from the garden in a salad or a sandwich. Just be sure to eat it in season, and you'll never be disappointed. And if you can't, learn how to preserve it for a taste of summer all year round.",
+            "chars": 4355,
+            "truncated": false,
+            "seconds": 0.34
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.cityfruit.org/fruit-or-vegetable-botanical-classification-versus-culinary-usage/",
+            "error": "HTTP 520",
+            "seconds": 0.16
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "A tomato is both: botanically it is a fruit, while in culinary use it is commonly considered a vegetable [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+        "quote": "Summary – Tomatoes are both fruits and vegetables!",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+        "quote": "The botanical classification: Tomatoes are fruits.",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+        "quote": "The Culinary Classification: Tomatoes are vegetables.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 10329,
+    "cached_input_tokens": 4224,
+    "output_tokens": 155,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.015182,
+    "summary": "~$0.01518 (10,329 in / 155 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.1,
+    "fetch": 0.9,
+    "answer": 2.7,
+    "total": 8.6
+  },
+  "stages": {
+    "search": {
+      "seconds": 5.1,
+      "llm_calls": 2,
+      "input_tokens": 5063,
+      "output_tokens": 61,
+      "searches": 1,
+      "cost_usd": 0.00371
+    },
+    "fetch": {
+      "seconds": 0.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 2.7,
+      "llm_calls": 1,
+      "input_tokens": 5266,
+      "output_tokens": 94,
+      "searches": 0,
+      "cost_usd": 0.011472
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "tomato fruit or vegetable botanical culinary classification authoritative source"
+    ],
+    "urls_fetched": [
+      "https://www.eufic.org/en/healthy-living/article/is-a-tomato-a-fruit-or-a-vegetable-and-why",
+      "https://www.ice.edu/blog/the-difference-between-fruits-and-vegetables",
+      "https://naturesweet.com/are-tomatoes-a-fruit-or-vegetable/",
+      "https://en.wikipedia.org/wiki/Tomato",
+      "https://www.treehugger.com/is-tomato-a-fruit-or-vegetable-5094980"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.cityfruit.org/fruit-or-vegetable-botanical-classification-versus-culinary-usage/",
+        "error": "HTTP 520"
+      }
+    ],
+    "answer": "A tomato is both: botanically it is a fruit, while in culinary use it is commonly considered a vegetable [1].",
+    "citations_verified": "3/3",
+    "cost_usd": 0.015182,
+    "total_seconds": 8.6
+  }
+}

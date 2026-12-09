@@ -2,7 +2,7 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-12-09):** Stages 0–6 of 8 done. On 15 evaluation questions (model gpt-6.1-sol), the current system scores **97% correct** (LLM judge), **100% evidence recall** and **100% citation support**, at about $0.025 and 13 s per question. This is up from a 87% baseline after one measured iteration (JSON mode). Next: human-grade a batch to check the judge, then stage 7 (critic / second search round).
+**Status (2026-12-09):** Stages 0–6 of 8 done. On 15 evaluation questions (model gpt-6.1-sol), the current system scores **97% correct** (LLM judge), **100% evidence recall** and **100% citation support**, at about $0.025 and 13 s per question. This is up from a 87% baseline after one measured iteration (JSON mode). **A web frontend** (`python -m web.app`, then open http://127.0.0.1:8000) shows each agent's work live, with time and cost per agent. Next: human-grade a batch to check the judge, then stage 7 (critic / second search round).
 
 ---
 
@@ -49,6 +49,7 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 - **`agents/search_agent.py`:** the model searches with a `web_search` tool. It sees results as short IDs (`[R7] title | domain (date) / snippet`) and finishes with `{"selected": ["R3", ...], "notes": ...}`. Picking IDs instead of URLs means it can't invent a URL. Video and social sites are hidden from it, and duplicates are removed. The first step uses `tool_choice="required"`, so it must search at least once. Its picks are padded with unpicked results as backups, up to 8 candidates.
 - **`agents/answer_agent.py`:** one LLM call with no tools. It sees only the fetched pages, numbered `[1]..[n]`, and returns JSON: an answer with `[n]` markers, a verbatim supporting quote per citation, and an `insufficient_evidence` flag. Code then checks every quote against its source's text (ignoring case, spacing, quote-mark and dash differences, and allowing "..." for skipped words). That gives a free, automatic citation-support check.
 - **`orchestrator.py` → `answer_question()`:** plain Python that runs search → fetch → answer, times each stage, catches errors, and saves the run log. It reports progress through a callback instead of printing, so a frontend can reuse it.
+- **`web/app.py` + `web/static/index.html`:** the web frontend. The orchestrator emits a structured event for each step (each search, each page download, each agent finishing with its usage), and the server streams them to the browser as they happen. The page shows the agent pipeline with live status, time and cost; the answer with clickable citations and a verified badge for every quote; a live activity timeline tagged by agent; and the search agent's candidates and the fetch agent's per-page results (D23).
 - **`cli.py`:** the terminal app. It prints progress, the answer, the sources, how many quotes were verified, the cost and the log path.
 - **`agents/fetch_agent.py`** (no LLM): downloads all candidates in parallel with httpx and extracts the main text with trafilatura. It keeps the first 5 successes in ranking order and records every failure with a reason (HTTP 403, timeout, JavaScript page, PDF, ...).
 
@@ -181,6 +182,13 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 
 **Cost note:** gpt-6.1-sol costs about $0.025 per question, roughly 3× gpt-6.1-terra. A 15-question batch costs about $0.38.
 
+### Stage 8: web frontend (built before stage 7, at the user's request)
+
+- **What you see:** three agent cards (Search → Fetch → Answer), each with live status and its own time and cost; the answer with clickable `[n]` citations; one card per source with every supporting quote and a ✓/✗ "quote found in source" badge; a live activity timeline tagged by agent; the search agent's queries, reasoning and candidates (picked vs. backup); and the fetch agent's per-page outcome (source number, failure reason, or not needed).
+- **How it streams:** the core emits events through an optional callback, so it still has no idea a web page exists. The server runs the agents in a thread and streams one JSON line per event.
+- **Per-agent cost** (now also in every run log as `stages`): in a tomato-question run, search was 5.1 s / $0.0037, fetch 0.9 s / $0, answer 2.7 s / $0.0115. **The answer agent is the most expensive step** because it reads about 5k tokens of page text. That makes `MAX_CHARS_PER_PAGE` the main cost lever.
+- **Testing:** a live streamed run, plus a headless browser test (jsdom) that replays a captured event stream, including a simulated failure. No JS errors; web text is never inserted as HTML. Two display bugs were found and fixed (duplicate source cards; a leftover spinner after a failure).
+
 ## 6. Problems found and how we handled them
 
 1. **The gateway silently substituted the model (D9).** We asked for `gpt-6-luna`, which the gateway doesn't offer, and `gpt-6.1-sol` answered with no error. That model costs about 20× more at list prices, and the logs would have recorded the wrong model. **Fix:** `call_llm()` now records and prices the model that *actually* answered and warns when it differs from the requested one. We then switched to a model the gateway really serves.
@@ -218,6 +226,7 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - **Stage 6 (tooling):** `eval/run_eval.py` (batch runner, 3 in parallel) and `eval/score.py` (recall, correctness with auto check plus LLM judge plus optional human grades, citation support) (D20). Validated the scorer on the 5 stage-5 runs.
 - First 15-question batch failed: the gateway's gpt-6.1-terra returned 503 for every request; other gateway models worked. Switched to gpt-6.1-sol at the user's request (D21).
 - Baseline batch: judge 87%. Analyzed the failures from the logs, then added JSON mode, the `site:` rewrite and the table-aware quote check. v2 batch: judge 97%, evidence recall 100%, citation support 100% (D22).
+- **Stage 8 (frontend, moved ahead of stage 7 at the user's request):** event streaming from the orchestrator, per-agent usage tracking, a FastAPI server and a live web page showing each agent's work (D23).
 
 ## 8. Next steps
 
@@ -225,4 +234,4 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 2. **Stage 7:** critic / second search round when evidence is missing or pages fail (the q12 baseline failure). Compare against v2.
 3. **Search agent:** make the final pick list a tool call (`submit_selection`) to remove fallbacks; test a "don't put a guessed answer in the query" prompt.
 4. **Evaluation:** grow to 20–30 questions; run each configuration 2–3 times to measure noise.
-5. **Stage 8 (optional):** frontend.
+5. **Frontend polish (optional):** a history of past runs; showing the critic's rounds once stage 7 exists.

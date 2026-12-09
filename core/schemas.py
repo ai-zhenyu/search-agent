@@ -112,6 +112,7 @@ class RunResult:
     answer: Answer | None = None
     usage: dict = field(default_factory=dict)        # Budget.to_dict()
     seconds: dict = field(default_factory=dict)      # time per stage
+    stages: dict = field(default_factory=dict)       # per agent: llm_calls, tokens, searches, cost_usd, seconds
     error: str | None = None              # set if the run stopped early
 
     def to_dict(self) -> dict:

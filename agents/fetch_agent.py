@@ -6,7 +6,8 @@ are kept; extra candidates act as backups when some pages fail.
 """
 
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from typing import Callable
 
 import config
 from core.budget import Budget
@@ -32,10 +33,23 @@ def _fetch_one(url: str) -> FetchedPage | FetchFailure:
     )
 
 
-def run_fetch_agent(candidates: list[SearchResult], budget: Budget) -> FetchAgentOutput:
+def run_fetch_agent(
+    candidates: list[SearchResult],
+    budget: Budget,
+    on_event: Callable[[dict], None] | None = None,
+) -> FetchAgentOutput:
+    """on_event (optional) is called once per URL as soon as its download finishes."""
+    emit = on_event or (lambda event: None)
     urls = [c.url for c in candidates]
+    results: list[FetchedPage | FetchFailure | None] = [None] * len(urls)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(_fetch_one, urls))   # map keeps the input (ranking) order
+        futures = {pool.submit(_fetch_one, url): i for i, url in enumerate(urls)}
+        for future in as_completed(futures):      # report each page as it finishes...
+            i = futures[future]
+            results[i] = r = future.result()      # ...but keep the ranking order for selection below
+            ok = isinstance(r, FetchedPage)
+            emit({"type": "fetch_page", "url": r.url, "rank": i + 1, "ok": ok, "seconds": r.seconds,
+                  "chars": r.chars if ok else 0, "error": None if ok else r.error})
 
     pages, failures, unused = [], [], []
     for r in results:
