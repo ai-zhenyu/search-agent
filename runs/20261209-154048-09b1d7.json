@@ -1,0 +1,520 @@
+{
+  "run_id": "20261209-154048-09b1d7",
+  "started_at": "2026-12-09T15:40:48",
+  "question": "Which country has a larger population, Nigeria or Brazil, and by roughly how much?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-154048",
+    "qid": "q03"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Nigeria Brazil population comparison 2025 UN population estimates",
+          "site:worldometers.info world population Nigeria Brazil 2026 242 213"
+        ],
+        "candidates": [
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 1,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Countries in the world by population (2026) ; 6. Nigeria. 242,431,832 ; 7. Brazil. 213,562,666 ; 8. Bangladesh. 177,818,044 ; 9. Russia. 143,394,458 ...",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 2,
+            "title": "Nigeria Population (2026)",
+            "url": "https://www.worldometers.info/world-population/nigeria-population/",
+            "snippet": "The current population of Nigeria is 244,367,073 as of Monday, December 7, 2026, based on Worldometer's elaboration of the latest United Nations data1. Nigeria ...",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 3,
+            "title": "Brazil Population (2026)",
+            "url": "https://www.worldometers.info/world-population/brazil-population/",
+            "snippet": "The current population of Brazil is 213,974,746 as of Tuesday, December 8, 2026, based on Worldometer's elaboration of the latest United Nations data1. · Brazil ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 1,
+            "title": "Population: how does Brazil compare to Nigeria?",
+            "url": "https://versus.com/en/brazil-vs-nigeria/population",
+            "snippet": "Population 210.15 million Brazil 200.96 million Nigeria Populous cities or countries usually offer better employment opportunities because of their large ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 2,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/ab8aa4fa-5111-4f9a-84e9-fbc4d9b72077",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 4,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/a0d60664-9027-4fd6-8623-5df55e013d0b",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 5,
+            "title": "https://adr.unaids.org/dataset/nigeria-country-est...",
+            "url": "https://adr.unaids.org/dataset/nigeria-country-estimates-2025?activity_id=1c3a80a3-d984-4adc-a724-40612b49f449",
+            "snippet": "No information is available for this page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 6,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/unhcr-population-data-for-slb/resource/b4aa6c3a-a218-4cf0-b8eb-e2b8fa006fbe",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 1,
+            "title": "Population: how does Brazil compare to Nigeria?",
+            "url": "https://versus.com/en/brazil-vs-nigeria/population",
+            "snippet": "Population 210.15 million Brazil 200.96 million Nigeria Populous cities or countries usually offer better employment opportunities because of their large ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 2,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/ab8aa4fa-5111-4f9a-84e9-fbc4d9b72077",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 3,
+            "title": "Global population shift from 1950 to 2025",
+            "url": "https://www.facebook.com/groups/3104675846451610/posts/4197780583807792/",
+            "snippet": "Brazil – 53.4 M 9. Nigeria – 37.3 M 14. Total: 8,232 M. Nigeria 237.6 M M 11. particularly in Africa and Asia, higher growth rates. UN's global ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 4,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/a0d60664-9027-4fd6-8623-5df55e013d0b",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 5,
+            "title": "https://adr.unaids.org/dataset/nigeria-country-est...",
+            "url": "https://adr.unaids.org/dataset/nigeria-country-estimates-2025?activity_id=1c3a80a3-d984-4adc-a724-40612b49f449",
+            "snippet": "No information is available for this page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 6,
+            "title": "Untitled",
+            "url": "https://data.humdata.org/dataset/unhcr-population-data-for-slb/resource/b4aa6c3a-a218-4cf0-b8eb-e2b8fa006fbe",
+            "snippet": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 7,
+            "title": "According to United Nations World Population Prospects 2024 projections, Nigerian ...",
+            "url": "https://www.facebook.com/terese.robert.1/posts/according-to-united-nations-world-population-prospects-2024-projections-nigerian/2697309584065506/",
+            "snippet": "Nigeria's Population Nears 240 Million Amid Census Uncertainty, UN Data ... Nigeria's mid-year population for 2025 at 237.5 million. Other ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 UN population estimates",
+            "rank": 8,
+            "title": "swp25-layout-en-v250609-web.pdf",
+            "url": "https://us11.admin.mailchimp.com/www.unfpa.org/sites/default/files/pub-pdf/swp25-layout-en-v250609-web.pdf",
+            "snippet": "No information is available for this page.",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 1,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Countries in the world by population (2026) ; 6. Nigeria. 242,431,832 ; 7. Brazil. 213,562,666 ; 8. Bangladesh. 177,818,044 ; 9. Russia. 143,394,458 ...",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 2,
+            "title": "Nigeria Population (2026)",
+            "url": "https://www.worldometers.info/world-population/nigeria-population/",
+            "snippet": "The current population of Nigeria is 244,367,073 as of Monday, December 7, 2026, based on Worldometer's elaboration of the latest United Nations data1. Nigeria ...",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 3,
+            "title": "Brazil Population (2026)",
+            "url": "https://www.worldometers.info/world-population/brazil-population/",
+            "snippet": "The current population of Brazil is 213,974,746 as of Tuesday, December 8, 2026, based on Worldometer's elaboration of the latest United Nations data1. · Brazil ...",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 4,
+            "title": "World Population Clock: 8.3 Billion People (LIVE, 2026)",
+            "url": "https://www.worldometers.info/world-population/",
+            "snippet": "2. China. 1,411,465,626. 3. U.S.A.. 349,955,574. 4. Indonesia. 288,967,490. 5. Pakistan. 261,016,311. 6. Nigeria. 244,685,913. 7. Brazil. 213,989,579. 8.",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 5,
+            "title": "Most Populous Countries in the World (2026)",
+            "url": "https://www.worldometers.info/population/most-populous-countries/",
+            "snippet": "Most Populous Countries in the World (2026) ; 6. Nigeria. 242,431,832, +2.06%, 2.9% ; 7. Brazil. 213,562,666, +0.35%, 2.6%.",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 6,
+            "title": "Countries of the World",
+            "url": "https://www.worldometers.info/countries/",
+            "snippet": "Brazil · British Virgin IslandsBritish Overseas Territory · Brunei · Bulgaria ... Nigeria · NiueSelf-governing state in free association with New Zealand.",
+            "date": null
+          },
+          {
+            "query": "site:worldometers.info world population Nigeria Brazil 2026 242 213",
+            "rank": 7,
+            "title": "Population",
+            "url": "https://www.worldometers.info/population/",
+            "snippet": "Population Projections (future) World population from 2026 to 2100, with annual growth rate, yearly change, population density, and urban population. All ...",
+            "date": null
+          }
+        ],
+        "notes": "The 2026 population table gives comparable estimates for both countries, while the country pages provide current December estimates.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Nigeria Brazil population comparison 2025 UN population estimates\"}",
+            "result_preview": "[R1] Population: how does Brazil compare to Nigeria? | versus.com\n     Population 210.15 million Brazil 200.96 million Nigeria Populous cities or countries usually offer better employment opportunitie"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.worldometers.info world population Nigeria Brazil 2026 242 213\"}",
+            "result_preview": "[R7] Countries in the world by population (2026) | worldometers.info\n     Countries in the world by population (2026) ; 6. Nigeria. 242,431,832 ; 7. Brazil. 213,562,666 ; 8. Bangladesh. 177,818,044 ; "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "title": "Population by Country (2026) - Worldometer",
+            "text": "This list includes both the 195 countries and 44 of the 48 other entities, such as overseas territories and special administrative regions. Data based on the latest United Nations Population Division estimates.\nClick a name for current estimates (live population clock), historical data, and projected figures.\nSee also: World Population\n| # | Country or other entity | Population 2026 | Yearly Change | Net Change | Density (P/km²) | Land Area (km²) | Migrants (net) | Fert. Rate | Median Age | Urban Pop % | World Share | \n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 |  | 1,476,625,576 | +0.87% | 12,760,051 | 497 | 2,973,193 | −440,456 | 1.93 | 29.2 | 36.0%[1] | 17.8% | \n| 2 |  | 1,412,914,089 | −0.22% | −3,182,005 | 151 | 9,326,410 | −232,107 | 1.03 | 40.6 | 66.8% | 17.0% | \n| 3 |  | 349,035,494 | +0.51% | 1,759,686 | 38 | 9,147,420 | 1,177,848 | 1.62 | 38.7 | 80.3%[2] | 4.2% | \n| 4 |  | 287,886,782 | +0.76% | 2,165,546 | 159 | 1,811,569 | −39,472 | 2.08 | 30.7 | 60.0% | 3.5% | \n| 5 |  | 259,299,792 | +1.60% | 4,080,238 | 303 | 856,692 | −1,144,738 | 3.44 | 20.8 | 39.9% | 3.1% | \n| 6 |  | 242,431,832 | +2.06% | 4,904,050 | 266 | 910,768 | −2,810 | 4.20 | 18.3 | 64.6% | 2.9% | \n| 7 |  | 213,562,666 | +0.35% | 750,261 | 26 | 8,358,140 | −205,642 | 1.59 | 35.2 | 88.5% | 2.6% | \n| 8 |  | 177,818,044 | +1.21% | 2,131,144 | 1,366 | 130,170 | −371,398 | 2.09 | 26.3 | 33.8% | 2.1% | \n| 9 |  | 143,394,458 | −0.42% | −602,935 | 9 | 16,377,742 | 324,924 | 1.47 | 40.7 | 75.4%[3] | 1.7% | \n| 10 |  | 138,902,185 | +2.53% | 3,430,134 | 127 | 1,096,570 | 27,298 | 3.72 | 19.3 | 24.6% | 1.7% | \n| 11 |  | 132,997,658 | +0.80% | 1,050,758 | 68 | 1,943,945 | −109,844 | 1.85 | 30.0 | 80.3% | 1.6% | \n| 12 |  | 122,427,731 | −0.55% | −675,748 | 336 | 364,485 | 128,619 | 1.23 | 50.2 | 92.4%[4] | 1.5% | \n| 13 |  | 120,101,175 | +1.47% | 1,735,181 | 121 | 995,450 | −52,287 | 2.68 | 24.7 | 43.0% | 1.4% | \n| 14 |  | 117,724,472 | +0.80% | 937,510 | 395 | 298,170 | −144,275 | 1.86 | 26.6 | 56.1% | 1.4% | \n| 15 |  | 116,452,162 | +3.21% | 3,619,689 | 51 | 2,267,048 | −28,843 | 5.80 | 15.9 | 45.5% | 1.4% | \n| 16 |  | 102,177,431 | +0.57% | 578,904 | 330 | 310,070 | −51,045 | 1.86 | 33.9 | 39.2% | 1.2% | \n| 17 |  | 93,168,497 | +0.81% | 750,816 | 61 | 1,531,595 | 66,848 | 1.66 | 34.5 | 77.7% | 1.1% | \n| 18 |  | 87,926,082 | +0.27% | 240,656 | 114 | 769,632 | −217,896 | 1.62 | 33.9 | 89.6% | 1.1% | \n| 19 |  | 83,644,258 | −0.51% | −430,817 | 240 | 348,672 | 158,442 | 1.46 | 45.7 | 82.3%[5] | 1.0% | \n| 20 |  | 72,563,780 | +2.86% | 2,017,915 | 82 | 885,800 | −25,275 | 4.41 | 17.6 | 37.6% | 0.87% | \n| 21 |  | 71,559,614 | −0.08% | −60,249 | 140 | 510,890 | 29,200 | 1.19 | 41.0 | 63.7% | 0.86% | \n| 22 |  | 69,931,528 | +0.55% | 380,196 | 289 | 241,930 | 364,099 | 1.53 | 40.2 | 83.4% | 0.84% | \n| 23 |  | 66,746,401 | +0.14% | 95,597 | 121 | 549,970 | 88,533 | 1.64 | 42.5 | 78.9% | 0.80% | \n| 24 |  | 65,453,084 | +1.09% | 705,765 | 54 | 1,214,470 | 131,684 | 2.17 | 28.9 | 64.0% | 0.79% | \n| 25 |  | 58,926,166 | −0.37% | −220,094 | 200 | 294,140 | 58,272 | 1.22 | 48.6 | 69.8% | 0.71% | \n| 26 |  | 58,636,412 | +1.92% | 1,103,920 | 103 | 569,140 | −34,838 | 3.07 | 20.3 | 32.6%[6] | 0.71% | \n| 27 |  | 55,184,819 | +0.61% | 334,171 | 84 | 653,508 | −40,682 | 2.06 | 30.4 | 30.7% | 0.66% | \n| 28 |  | 53,936,226 | +0.96% | 510,591 | 52 | 1,038,700 | 115,815 | 1.60 | 33.0 | 79.1% | 0.65% | \n| 29 |  | 53,282,719 | +3.14% | 1,620,571 | 31 | 1,731,671 | 252,038 | 4.13 | 18.8 | 35.0%[7] | 0.64% | \n| 30 |  | 52,761,470 | +2.68% | 1,376,576 | 268 | 197,100 | −121,799 | 3.97 | 17.1 | 32.6%[8] | 0.64% | \n| 31 |  | 51,600,388 | −0.13% | −66,641 | 532 | 96,920 | 62,644 | 0.76 | 46.2 | 81.2% | 0.62% | \n| 32 |  | 48,028,334 | +1.25% | 593,022 | 20 | 2,381,740 | −28,841 | 2.62 | 28.8 | 76.4% | 0.58% | \n| 33 |  | 48,007,437 | +2.10% | 986,663 | 110 | 437,367 | −13,102 | 3.13 | 21.1 | 70.0% | 0.58% | \n| 34 |  | 47,850,793 | −0.08% | −39,165 | 96 | 498,980 | 85,305 | 1.24 | 46.3 | 80.7%[9] | 0.58% | \n| 35 |  | 46,003,734 | +0.33% | 152,356 | 17 | 2,736,690 | 2,316 | 1.51 | 33.3 | 92.4% | 0.55% | \n| 36 |  | 45,047,068 | +2.74% | 1,202,956 | 69 | 652,230 | −53,884 | 4.56 | 17.4 | 26.2% | 0.54% | \n| 37 |  | 42,961,653 | +2.84% | 1,187,775 | 81 | 527,968 | −22,178 | 4.33 | 18.5 | 37.2% | 0.52% | \n| 38 |  | 40,467,728 | +0.85% | 341,005 | 4 | 9,093,507 | 291,403 | 1.33 | 40.8 | 83.1%[10] | 0.49% | \n| 39 |  | 40,215,180 | +3.01% | 1,175,141 | 32 | 1,246,700 | −4,270 | 4.89 | 16.7 | 72.3% | 0.48% | \n| 40 |  | 39,535,848 | +1.43% | 555,472 | 68 | 579,330 | −6,229 | 1.00 | 41.8 | 69.7% | 0.48% | \n| 41 |  | 38,762,441 | +0.86% | 331,671 | 87 | 446,300 | −60,886 | 2.16 | 30.1 | 63.5% | 0.47% | \n| 42 |  | 37,843,188 | −0.78% | −297,722 | 124 | 304,255 | −7,971 | 1.31 | 43.0 | 60.2% | 0.46% | \n| 43 |  | 37,724,223 | +1.81% | 670,795 | 89 | 425,400 | −4,517 | 3.40 | 27.0 | 51.1% | 0.45% | \n| 44 |  | 36,639,850 | +2.83% | 1,008,197 | 47 | 786,380 | −55,988 | 4.54 | 16.6 | 38.0% | 0.44% | \n| 45 |  | 36,385,115 | +1.13% | 407,277 | 111 | 328,657 | 159,001 | 1.52 | 31.4 | 77.9%[11] | 0.44% | \n| 46 |  | 35,697,557 | +1.81% | 633,285 | 157 | 227,533 | −24,195 | 3.26 | 21.6 | 59.5% | 0.43% | \n| 47 |  | 35,165,787 | +1.73% | 599,459 | 16 | 2,149,690 | 108,660 | 2.27 | 29.7 | 84.8%[12] | 0.42% | \n| 48 |  | 34,922,148 | +1.00% | 345,483 | 27 | 1,279,996 | 6,707 | 1.93 | 30.5 | 86.0% | 0.42% | \n| 49 |  | 33,522,052 | +2.39% | 781,374 | 58 | 581,540 | −2,665 | 3.78 | 19.4 | 33.4%[13] | 0.40% | \n| 50 |  | 33,494,346 | +2.39% | 782,799 | 105 | 318,003 | 6,535 | 4.10 | 18.5 | 55.1%[14] | 0.40% | \n| 51 |  | 30,640,817 | +2.55% | 761,480 | 65 | 472,710 | −18,922 | 4.12 | 18.2 | 55.9%[15] | 0.37% | \n| 52 |  | 29,629,410 | +0.04% | 11,292 | 207 | 143,351 | −292,014 | 1.92 | 25.7 | 67.2%[16] | 0.36% | \n| 53 |  | 28,814,878 | +3.21% | 897,047 | 23 | 1,266,700 | −10,620 | 5.64 | 15.7 | 18.7%[17] | 0.35% | \n| 54 |  | 28,633,711 | +0.41% | 116,815 | 32 | 882,050 | −92,869 | 2.04 | ",
+            "chars": 32816,
+            "truncated": true,
+            "seconds": 0.46
+          },
+          {
+            "url": "https://www.worldometers.info/world-population/nigeria-population/",
+            "title": "Nigeria Population (2026) - Worldometer",
+            "text": "| Year | Population | Yearly % Change | Yearly Change | Migrants (net) | Median Age | Fertility Rate | Density (P/km²) | Urban Pop % | Urban Population | Country's Share of World Pop | World Population | Nigeria Global Rank | \n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2026 | 242,431,832 | +2.06% | 4,904,050 | −2,810 | 18.3 | 4.20 | 266 | 64.6% | 156,548,433 | 2.9% | 8,300,678,396 | 6 | \n| 2025 | 237,527,782 | +2.08% | 4,848,304 | −15,258 | 18.1 | 4.30 | 261 | 63.8% | 151,484,336 | 2.9% | 8,231,613,070 | 6 | \n| 2024 | 232,679,478 | +2.10% | 4,796,533 | −35,202 | 17.9 | 4.38 | 255 | 63.0% | 146,531,222 | 2.9% | 8,161,972,572 | 6 | \n| 2023 | 227,882,945 | +2.12% | 4,732,049 | −57,936 | 17.8 | 4.48 | 250 | 62.2% | 141,685,483 | 2.8% | 8,091,734,930 | 6 | \n| 2022 | 223,150,896 | +2.11% | 4,621,610 | −51,680 | 17.6 | 4.55 | 245 | 61.4% | 136,953,875 | 2.8% | 8,021,407,192 | 6 | \n| 2021 | 218,529,286 | +2.12% | 4,533,105 | −86,115 | 17.4 | 4.64 | 240 | 60.6% | 132,362,871 | 2.7% | 7,954,448,392 | 6 | \n| 2020 | 213,996,181 | +2.33% | 4,664,861 | −14,497 | 17.2 | 4.70 | 235 | 59.8% | 127,896,884 | 2.7% | 7,887,001,292 | 6 | \n| 2015 | 190,671,878 | +2.73% | 4,805,798 | −116,162 | 16.7 | 5.50 | 209 | 55.7% | 106,266,334 | 2.6% | 7,470,491,872 | 7 | \n| 2010 | 166,642,886 | +2.82% | 4,325,126 | 47,966 | 16.7 | 5.95 | 183 | 51.7% | 86,117,409 | 2.4% | 7,021,732,148 | 7 | \n| 2005 | 145,017,254 | +2.79% | 3,726,952 | −17,146 | 16.8 | 6.06 | 159 | 47.6% | 68,978,387 | 2.2% | 6,586,970,132 | 7 | \n| 2000 | 126,382,494 | +2.66% | 3,112,613 | 74,535 | 16.8 | 6.12 | 139 | 43.3% | 54,696,454 | 2.0% | 6,171,702,994 | 10 | \n| 1995 | 110,819,428 | +2.67% | 2,739,701 | 73,243 | 16.5 | 6.27 | 122 | 39.1% | 43,370,746 | 1.9% | 5,758,878,982 | 10 | \n| 1990 | 97,120,925 | +2.73% | 2,444,590 | 135,959 | 16.2 | 6.46 | 107 | 35.2% | 34,173,569 | 1.8% | 5,327,803,110 | 10 | \n| 1985 | 84,897,973 | +2.85% | 2,226,666 | 61,514 | 16.2 | 6.62 | 93 | 31.3% | 26,552,745 | 1.7% | 4,868,943,466 | 10 | \n| 1980 | 73,764,641 | +3.07% | 2,070,765 | 198,672 | 16.7 | 6.85 | 81 | 27.4% | 20,222,112 | 1.7% | 4,447,606,236 | 11 | \n| 1975 | 63,410,815 | +2.56% | 1,503,395 | 75,603 | 17.3 | 6.77 | 70 | 23.7% | 15,025,776 | 1.6% | 4,070,735,278 | 11 | \n| 1970 | 55,893,838 | +2.22% | 1,161,415 | 7,953 | 17.9 | 6.47 | 61 | 20.2% | 11,298,993 | 1.5% | 3,694,683,794 | 11 | \n| 1965 | 50,086,764 | +2.14% | 1,006,596 | 32,988 | 18.3 | 6.37 | 55 | 17.1% | 8,547,949 | 1.5% | 3,334,533,703 | 13 | \n| 1960 | 45,053,782 | +1.94% | 823,630 | 12,131 | 18.3 | 6.36 | 49 | 14.2% | 6,412,057 | 1.5% | 3,015,470,894 | 14 | \n| 1955 | 40,935,634 | +1.89% | 730,525 | −12,617 | 18.2 | 6.40 | 45 | 11.7% | 4,800,011 | 1.5% | 2,740,213,792 | 13 | \nSource: Worldometer (www.Worldometers.info)\nElaboration of data by United Nations, Department of Economic and Social Affairs, Population Division. World Population Prospects: The 2024 Revision . (Medium-fertility variant).\n| Year | Population | Yearly % Change | Yearly Change | Migrants (net) | Median Age | Fertility Rate | Density (P/km²) | Urban Pop % | Urban Population | Country's Share of World Pop | World Population | Nigeria Global Rank | \n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2030 | 262,380,970 | +2.01% | 4,970,638 | 24,085 | 19.3 | 3.82 | 288 | 67.8% | 177,784,972 | 3.1% | 8,569,124,911 | 6 | \n| 2035 | 287,685,763 | +1.86% | 5,060,959 | 35,506 | 20.5 | 3.41 | 316 | 71.7% | 206,305,555 | 3.2% | 8,885,210,181 | 6 | \n| 2040 | 312,710,416 | +1.68% | 5,004,931 | 41,202 | 21.7 | 3.10 | 343 | 75.6% | 236,515,963 | 3.4% | 9,177,190,203 | 5 | \n| 2045 | 336,662,502 | +1.49% | 4,790,417 | 44,157 | 22.7 | 2.85 | 370 | 79.5% | 267,720,515 | 3.6% | 9,439,639,668 | 5 | \n| 2050 | 359,185,556 | +1.30% | 4,504,611 | 56,965 | 23.9 | 2.66 | 394 | 83.4% | 299,462,953 | 3.7% | 9,664,378,587 | 5 | \n(life expectancy at birth, both sexes)\n(infant deaths per 1,000 live births)\n(per 1,000 live births)\nThe 70 largest of 457 urban areas, ranked by the UN's population estimates for 2026.\n| Rank | Urban Area | Population | \n|---|---|---|\n| 1 | Lagos | 12,956,639 | \n| 2 | Onitsha | 5,761,718 | \n| 3 | Kano | 4,906,917 | \n| 4 | Owerri | 3,948,567 | \n| 5 | Ibadan | 3,763,675 | \n| 6 | Port Harcourt | 2,381,838 | \n| 7 | Kaduna | 1,913,187 | \n| 8 | Benin City | 1,867,783 | \n| 9 | Warri | 1,648,293 | \n| 10 | Uyo | 1,605,851 | \n| 11 | Aba | 1,454,673 | \n| 12 | Abuja | 1,415,674 | \n| 13 | Aboh | 1,415,244 | \n| 14 | Ilorin | 1,296,282 | \n| 15 | Maiduguri | 1,238,515 | \n| 16 | Enugu | 1,128,316 | \n| 17 | Otite | 1,036,360 | \n| 18 | Ikorodu | 937,902 | \n| 19 | Jos | 933,946 | \n| 20 | Sokoto | 916,261 | \n| 21 | Nsukka | 868,575 | \n| 22 | Umuahia | 867,801 | \n| 23 | Abeokuta | 816,943 | \n| 24 | Oyo | 810,884 | \n| 25 | Yola | 767,850 | \n| 26 | Zaria | 731,211 | \n| 27 | Akure | 711,200 | \n| 28 | Calabar | 683,791 | \n| 29 | Bauchi | 651,371 | \n| 30 | Lokoja | 645,088 | \n| 31 | Ogale | 611,083 | \n| 32 | Ado Ekiti | 606,273 | \n| 33 | Katsina | 601,516 | \n| 34 | Yenagoa | 601,408 | \n| 35 | Madalla | 598,426 | \n| 36 | Ondo | 573,455 | \n| 37 | Minna | 536,819 | \n| 38 | Ijebu-Ode | 514,403 | \n| 39 | Ife | 500,035 | \n| 40 | Oshogbo | 484,649 | \n| 41 | Gusau | 480,671 | \n| 42 | Ilesa | 459,708 | \n| 43 | Ogbomosho | 454,325 | \n| 44 | Titi | 444,595 | \n| 45 | Oron | 443,761 | \n| 46 | Ikot Ekpene | 437,028 | \n| 47 | Dere | 436,730 | \n| 48 | Bida | 432,221 | \n| 49 | Makurdi | 412,522 | \n| 50 | Abakaliki | 411,968 | \n| 51 | Asaba | 411,118 | \n| 52 | Saki | 410,053 | \n| 53 | Potiskum | 402,684 | \n| 54 | Iseyin | 399,720 | \n| 55 | KUNDULUN | 384,549 | \n| 56 | Abonnema | 383,237 | \n| 57 | Gamboru | 382,020 | \n| 58 | Oyigbo | 379,682 | \n| 59 | Daura | 375,957 | \n| 60 | Gboko | 372,198 | \n| 61 | Bonny | 344,395 | \n| 62 | Ikere-Ekiti | 343,802 | \n| 63 | Gwagwalada | 342,767 | \n| 64 | Erin-osun | 339,454 | \n| 65 | Ikare | 336,381 | \n| 66 | Sapele | 321,524 | \n| 67 | Ughelli | 315,905 | \n| 68 | Ado | 310,243 | \n| 69 | Bugama | 307,097 | \n| 70 | Owo | 305,8",
+            "chars": 9143,
+            "truncated": true,
+            "seconds": 0.21
+          },
+          {
+            "url": "https://www.worldometers.info/world-population/brazil-population/",
+            "title": "Brazil Population (2026) - Worldometer",
+            "text": "| Year | Population | Yearly % Change | Yearly Change | Migrants (net) | Median Age | Fertility Rate | Density (P/km²) | Urban Pop % | Urban Population | Country's Share of World Pop | World Population | Brazil Global Rank | \n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2026 | 213,562,666 | +0.35% | 750,261 | −205,642 | 35.2 | 1.59 | 26 | 88.5% | 188,920,662 | 2.6% | 8,300,678,396 | 7 | \n| 2025 | 212,812,405 | +0.38% | 813,831 | −217,283 | 34.8 | 1.60 | 25 | 88.2% | 187,652,232 | 2.6% | 8,231,613,070 | 7 | \n| 2024 | 211,998,574 | +0.41% | 857,845 | −225,510 | 34.4 | 1.61 | 25 | 87.9% | 186,337,959 | 2.6% | 8,161,972,572 | 7 | \n| 2023 | 211,140,729 | +0.40% | 834,314 | −240,059 | 33.9 | 1.62 | 25 | 87.6% | 184,993,000 | 2.6% | 8,091,734,930 | 7 | \n| 2022 | 210,306,415 | +0.36% | 756,121 | −253,639 | 33.5 | 1.63 | 25 | 87.3% | 183,701,720 | 2.6% | 8,021,407,192 | 7 | \n| 2021 | 209,550,294 | +0.43% | 889,452 | −208,581 | 33.1 | 1.64 | 25 | 87.1% | 182,593,908 | 2.6% | 7,954,448,392 | 7 | \n| 2020 | 208,660,842 | +0.68% | 1,397,062 | −78,437 | 32.7 | 1.65 | 25 | 86.9% | 181,349,681 | 2.6% | 7,887,001,292 | 7 | \n| 2015 | 201,675,532 | +0.81% | 1,594,720 | −173,611 | 30.5 | 1.78 | 24 | 85.7% | 172,822,963 | 2.7% | 7,470,491,872 | 6 | \n| 2010 | 193,701,930 | +0.96% | 1,802,766 | −261,539 | 28.2 | 1.79 | 23 | 84.3% | 163,375,658 | 2.8% | 7,021,732,148 | 6 | \n| 2005 | 184,688,101 | +1.20% | 2,133,964 | −88,868 | 26.0 | 1.94 | 22 | 83.0% | 153,261,352 | 2.8% | 6,586,970,132 | 5 | \n| 2000 | 174,018,282 | +1.47% | 2,456,642 | −45,800 | 24.2 | 2.25 | 21 | 81.1% | 141,213,115 | 2.8% | 6,171,702,994 | 5 | \n| 1995 | 161,735,074 | +1.63% | 2,518,370 | −69,963 | 22.7 | 2.57 | 19 | 77.7% | 125,691,604 | 2.8% | 5,758,878,982 | 5 | \n| 1990 | 149,143,223 | +1.93% | 2,725,525 | −30,555 | 21.4 | 2.90 | 18 | 74.9% | 111,663,383 | 2.8% | 5,327,803,110 | 5 | \n| 1985 | 135,515,596 | +2.26% | 2,861,627 | −60,879 | 20.2 | 3.48 | 16 | 71.6% | 97,023,758 | 2.8% | 4,868,943,466 | 6 | \n| 1980 | 121,207,460 | +2.41% | 2,717,579 | −38,918 | 19.2 | 4.04 | 15 | 67.4% | 81,715,697 | 2.7% | 4,447,606,236 | 6 | \n| 1975 | 107,619,565 | +2.44% | 2,448,783 | −25,499 | 18.2 | 4.42 | 13 | 60.3% | 64,923,925 | 2.6% | 4,070,735,278 | 7 | \n| 1970 | 95,375,651 | +2.62% | 2,311,614 | −18,779 | 17.3 | 4.93 | 11 | 53.2% | 50,723,926 | 2.6% | 3,694,683,794 | 7 | \n| 1965 | 83,817,583 | +2.98% | 2,285,891 | −8,824 | 16.7 | 5.68 | 10 | 48.7% | 40,789,764 | 2.5% | 3,334,533,703 | 7 | \n| 1960 | 72,388,126 | +3.11% | 2,057,348 | 4,066 | 16.9 | 6.05 | 9 | 44.7% | 32,343,711 | 2.4% | 3,015,470,894 | 8 | \n| 1955 | 62,101,388 | +3.06% | 1,738,567 | 12,501 | 17.3 | 6.08 | 7 | 40.6% | 25,190,161 | 2.3% | 2,740,213,792 | 8 | \nSource: Worldometer (www.Worldometers.info)\nElaboration of data by United Nations, Department of Economic and Social Affairs, Population Division. World Population Prospects: The 2024 Revision . (Medium-fertility variant).\n| Year | Population | Yearly % Change | Yearly Change | Migrants (net) | Median Age | Fertility Rate | Density (P/km²) | Urban Pop % | Urban Population | Country's Share of World Pop | World Population | Brazil Global Rank | \n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2030 | 216,074,411 | +0.30% | 652,401 | −146,325 | 36.9 | 1.58 | 26 | 89.6% | 193,687,864 | 2.5% | 8,569,124,911 | 7 | \n| 2035 | 218,199,707 | +0.20% | 425,059 | −85,233 | 38.9 | 1.57 | 26 | 90.3% | 197,110,484 | 2.5% | 8,885,210,181 | 7 | \n| 2040 | 219,237,084 | +0.09% | 207,475 | −30,634 | 40.8 | 1.57 | 26 | 90.8% | 199,154,111 | 2.4% | 9,177,190,203 | 7 | \n| 2045 | 219,026,196 | −0.02% | −42,178 | −32,815 | 42.5 | 1.57 | 26 | 91.2% | 199,663,388 | 2.3% | 9,439,639,668 | 7 | \n| 2050 | 217,489,300 | −0.14% | −307,379 | −29,987 | 43.9 | 1.56 | 26 | 91.3% | 198,530,222 | 2.3% | 9,664,378,587 | 9 | \n(life expectancy at birth, both sexes)\n(infant deaths per 1,000 live births)\n(per 1,000 live births)\nThe 70 largest of 310 cities, ranked by unofficial population estimates for July 1, 2025 (by Brazilian Institute of Geography and Statistics).\n| Rank | City | Population | \n|---|---|---|\n| 1 | São Paulo | 11,887,070 | \n| 2 | Rio de Janeiro | 6,730,660 | \n| 3 | Brasília | 2,891,270 | \n| 4 | Fortaleza | 2,578,480 | \n| 5 | Salvador | 2,564,200 | \n| 6 | Belo Horizonte | 2,415,870 | \n| 7 | Manaus | 2,281,390 | \n| 8 | Curitiba | 1,830,800 | \n| 9 | Recife | 1,588,380 | \n| 10 | Goiânia | 1,500,980 | \n| 11 | Belém | 1,390,060 | \n| 12 | Porto Alegre | 1,386,280 | \n| 13 | Guarulhos | 1,348,450 | \n| 14 | Campinas | 1,181,600 | \n| 15 | São Luís | 1,080,990 | \n| 16 | Maceió | 994,620 | \n| 17 | São Gonçalo | 959,920 | \n| 18 | Campo Grande | 947,950 | \n| 19 | João Pessoa | 897,050 | \n| 20 | Duque de Caxias | 864,130 | \n| 21 | Teresina | 858,710 | \n| 22 | Nova Iguaçu | 839,730 | \n| 23 | São Bernardo do Campo | 837,250 | \n| 24 | Natal | 784,250 | \n| 25 | Santo André | 779,370 | \n| 26 | Osasco | 759,520 | \n| 27 | Sorocaba | 756,660 | \n| 28 | Uberlândia | 749,560 | \n| 29 | Ribeirão Preto | 728,910 | \n| 30 | São José dos Campos | 716,360 | \n| 31 | Jaboatão dos Guararapes | 679,350 | \n| 32 | Cuiabá | 675,880 | \n| 33 | Contagem | 650,830 | \n| 34 | Joinville | 644,020 | \n| 35 | Aracaju | 630,920 | \n| 36 | Feira de Santana | 614,380 | \n| 37 | Florianópolis | 584,880 | \n| 38 | Serra | 577,060 | \n| 39 | Juiz de Fora | 558,130 | \n| 40 | Londrina | 556,660 | \n| 41 | Aparecida de Goiânia | 555,370 | \n| 42 | Belford Roxo | 518,380 | \n| 43 | Niterói | 516,790 | \n| 44 | Ananindeua | 507,650 | \n| 45 | São José do Rio Preto | 500,030 | \n| 46 | Vila Velha | 496,420 | \n| 47 | Boa Vista | 472,190 | \n| 48 | São João de Meriti | 466,500 | \n| 49 | Macapá | 460,370 | \n| 50 | Caxias do Sul | 458,680 | \n| 51 | Campos dos Goytacazes | 453,090 | \n| 52 | Jundiaí | 448,510 | \n| 53 | Porto Velho | 442,960 | \n| 54 | Mogi das Cruzes | 434,090 | \n| 55 | Betim | 429,450 | \n| 56 | Santos | 429,230 | \n| 57 | Mauá | 427,690 | \n| 58 | Piracicaba | 425,800 | \n| 59 | Campina Grande | 423,720 ",
+            "chars": 9471,
+            "truncated": true,
+            "seconds": 0.14
+          },
+          {
+            "url": "https://adr.unaids.org/dataset/nigeria-country-estimates-2025?activity_id=1c3a80a3-d984-4adc-a724-40612b49f449",
+            "title": "Nigeria HIV Estimates 2025 - AIDS Data Repository",
+            "text": "Nigeria HIV Estimates 2025\nData and Resources\n- \n  \n    \n      Geographic DataGeoJSON\n      \n    \n    \n    \n    View Error Report Last modified: 2 years ago\n- \n  \n    \n      ANC DataCSV\n      \n    \n    \n    \n    View Error Report ANCdata_Naomi_030425 file shared on April 4, 2025 Last modified: 2 years ago\n- \n  \n    \n      ART DataCSV\n      \n    \n    \n    \n    View Error Report Last modified: 2 years ago\n- \n  \n    \n      Survey DataCSV\n      \n    \n    \n    \n    View Error Report Last modified: 2 years ago\n- \n  \n    \n      Population DataCSV\n      \n    \n    \n    \n    View Error Report Last modified: 2 years ago\n- \n  \n    \n      Shiny 90 Survey DataCSV\n      \n    \n    \n    \n    View Error Report Last modified: 2 years ago\n- \n  \n    \n      Shiny90 HIV Testing DataZIP\n      \n    \n    \n  \n  \n  \n    Last modified: 2 years ago\n- \n  \n    \n      Naomi Output ZIPZIP\n      \n    \n    \n  \n  \n    Naomi output uploaded from Naomi web app Area scope - NGA Area level - 2... Last modified: 1 year ago\n- \n  \n    \n      Naomi Results and Summary ReportHTML\n      \n    \n    \n  \n  \n    Naomi summary report uploaded from Naomi web app Area scope - NGA Area level... Last modified: 1 year ago\n- \n  \n    \n      Naomi Comparison ReportHTML\n      \n    \n    \n  \n  \n    Naomi comparison report uploaded from Naomi web app Area scope - NGA Area... Last modified: 1 year ago\n- \n  \n    \n      2025_03_nigeria_area_id_dhisCSV\n      \n    \n    \n  \n  \n    2025 03 Cross walk table: Matches DHIS ID to Naomi ID Do not delete Last modified: 2 years ago\n- \n  \n    \n      Spectrum FilePJNZ\n      \n    \n    \n  \n  \n    Nigeria_2025_06_02 Following on the correspondence from 2 June, we have... Last modified: 1 year ago\nAdditional Info\n| Field | Value | \n|---|---|\n| Location | Nigeria | \n| Contact Name | Naomi team | \n| Contact Email | Naomi team | \n| Year | 2024 | \n| Data Type | HIV Estimates 2025 | \n| Uploaded By | Tomasz Sabala (tomek) |",
+            "chars": 1917,
+            "truncated": false,
+            "seconds": 3.66
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://versus.com/en/brazil-vs-nigeria/population",
+            "error": "HTTP 202",
+            "seconds": 0.04
+          },
+          {
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/ab8aa4fa-5111-4f9a-84e9-fbc4d9b72077",
+            "error": "HTTP 202",
+            "seconds": 0.27
+          },
+          {
+            "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/a0d60664-9027-4fd6-8623-5df55e013d0b",
+            "error": "HTTP 202",
+            "seconds": 0.23
+          },
+          {
+            "url": "https://data.humdata.org/dataset/unhcr-population-data-for-slb/resource/b4aa6c3a-a218-4cf0-b8eb-e2b8fa006fbe",
+            "error": "HTTP 202",
+            "seconds": 0.27
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "Nigeria has the larger population: about 242.4 million versus Brazil’s 213.6 million in 2026, a difference of roughly 28.9 million people [2][3].",
+        "citations": [
+          {
+            "source": 2,
+            "url": "https://www.worldometers.info/world-population/nigeria-population/",
+            "quote": "| 2026 | 242,431,832 |",
+            "verified": true
+          },
+          {
+            "source": 3,
+            "url": "https://www.worldometers.info/world-population/brazil-population/",
+            "quote": "| 2026 | 213,562,666 |",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "sufficient",
+        "missing": "",
+        "suggested_queries": [],
+        "reason": "The cited 2026 population figures support that Nigeria is larger, and their difference is approximately 28.9 million.",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 8.3,
+          "llm_calls": 3,
+          "input_tokens": 10287,
+          "output_tokens": 101,
+          "searches": 2,
+          "cost_usd": 0.006803
+        },
+        "fetch": {
+          "seconds": 3.7,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 4.5,
+          "llm_calls": 1,
+          "input_tokens": 14835,
+          "output_tokens": 101,
+          "searches": 0,
+          "cost_usd": 0.03068
+        },
+        "critic": {
+          "seconds": 2.2,
+          "llm_calls": 1,
+          "input_tokens": 493,
+          "output_tokens": 48,
+          "searches": 0,
+          "cost_usd": 0.001466
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Nigeria has the larger population: about 242.4 million versus Brazil’s 213.6 million in 2026, a difference of roughly 28.9 million people [2][3].",
+    "citations": [
+      {
+        "source": 2,
+        "url": "https://www.worldometers.info/world-population/nigeria-population/",
+        "quote": "| 2026 | 242,431,832 |",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://www.worldometers.info/world-population/brazil-population/",
+        "quote": "| 2026 | 213,562,666 |",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.worldometers.info/world-population/population-by-country/",
+    "https://www.worldometers.info/world-population/nigeria-population/",
+    "https://www.worldometers.info/world-population/brazil-population/",
+    "https://adr.unaids.org/dataset/nigeria-country-estimates-2025?activity_id=1c3a80a3-d984-4adc-a724-40612b49f449"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 25615,
+    "cached_input_tokens": 8832,
+    "output_tokens": 250,
+    "llm_calls": 5,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 4,
+    "cost_usd": 0.038949,
+    "summary": "~$0.03895 (25,615 in / 250 out tokens, 5 LLM calls, 2 searches, 4 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 8.3,
+    "fetch": 3.7,
+    "answer": 4.5,
+    "critic": 2.2,
+    "total": 18.6
+  },
+  "stages": {
+    "search": {
+      "seconds": 8.3,
+      "llm_calls": 3,
+      "input_tokens": 10287,
+      "output_tokens": 101,
+      "searches": 2,
+      "cost_usd": 0.006803
+    },
+    "fetch": {
+      "seconds": 3.7,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 4.5,
+      "llm_calls": 1,
+      "input_tokens": 14835,
+      "output_tokens": 101,
+      "searches": 0,
+      "cost_usd": 0.03068
+    },
+    "critic": {
+      "seconds": 2.2,
+      "llm_calls": 1,
+      "input_tokens": 493,
+      "output_tokens": 48,
+      "searches": 0,
+      "cost_usd": 0.001466
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Nigeria Brazil population comparison 2025 UN population estimates",
+      "site:worldometers.info world population Nigeria Brazil 2026 242 213"
+    ],
+    "urls_fetched": [
+      "https://www.worldometers.info/world-population/population-by-country/",
+      "https://www.worldometers.info/world-population/nigeria-population/",
+      "https://www.worldometers.info/world-population/brazil-population/",
+      "https://adr.unaids.org/dataset/nigeria-country-estimates-2025?activity_id=1c3a80a3-d984-4adc-a724-40612b49f449"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://versus.com/en/brazil-vs-nigeria/population",
+        "error": "HTTP 202"
+      },
+      {
+        "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/ab8aa4fa-5111-4f9a-84e9-fbc4d9b72077",
+        "error": "HTTP 202"
+      },
+      {
+        "url": "https://data.humdata.org/dataset/worldpop-population-counts-for-nigeria/resource/a0d60664-9027-4fd6-8623-5df55e013d0b",
+        "error": "HTTP 202"
+      },
+      {
+        "url": "https://data.humdata.org/dataset/unhcr-population-data-for-slb/resource/b4aa6c3a-a218-4cf0-b8eb-e2b8fa006fbe",
+        "error": "HTTP 202"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [
+      "sufficient"
+    ],
+    "answer": "Nigeria has the larger population: about 242.4 million versus Brazil’s 213.6 million in 2026, a difference of roughly 28.9 million people [2][3].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.038949,
+    "total_seconds": 18.6
+  }
+}

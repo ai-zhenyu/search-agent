@@ -18,6 +18,7 @@ python config.py           # checks that the keys are loaded
 python -m web.app          # web interface: open http://127.0.0.1:8000 (shows every agent's work live)
 python cli.py "question"   # terminal interface
 python -m eval.run_eval    # run the evaluation questions, then: python -m eval.score <batch_id>
+python -m eval.run_eval --max-rounds 1   # same, with the critic turned off (for comparison)
 ```
 
 See `WRITEUP.md` for the project report (updated every session) and `DECISIONS.md` for the design log.

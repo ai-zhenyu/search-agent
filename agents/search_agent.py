@@ -49,13 +49,20 @@ def fix_operators(query: str) -> str:
     return re.sub(r"(?<![\w.])site\.(?=[\w-]+\.[a-z]{2,})", "site:", query)
 
 
-def run_search_agent(question: str, budget: Budget, on_event: Callable[[dict], None] | None = None) -> SearchAgentOutput:
-    """on_event (optional) is called with a dict for each search, so an interface can show progress live."""
+def run_search_agent(
+    question: str,
+    budget: Budget,
+    on_event: Callable[[dict], None] | None = None,
+    feedback: str | None = None,
+    exclude_urls: set[str] | None = None,
+) -> SearchAgentOutput:
+    """on_event (optional) is called with a dict for each search, so an interface can show progress live.
+    feedback / exclude_urls are used in a second round: what the critic found missing, and URLs already tried."""
     emit = on_event or (lambda event: None)
     queries: list[str] = []
     all_results: list[SearchResult] = []
     by_id: dict[str, SearchResult] = {}     # "R1" -> result (only results shown to the model)
-    seen_urls: set[str] = set()
+    seen_urls: set[str] = set(exclude_urls or ())
 
     def web_search(query: str) -> str:
         query = fix_operators(query)
@@ -97,7 +104,8 @@ def run_search_agent(question: str, budget: Budget, on_event: Callable[[dict], N
         max_queries=config.MAX_QUERIES_PER_ROUND,
         max_candidates=config.MAX_CANDIDATES,
     )
-    result = run_agent(prompt, question, [tool], budget, require_tool_first=True)
+    user_message = question if not feedback else f"{question}\n\n{feedback}"
+    result = run_agent(prompt, user_message, [tool], budget, require_tool_first=True)
 
     selected, notes = _parse_selection(result.final_text, by_id)
     used_fallback = not selected

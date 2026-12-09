@@ -1,0 +1,555 @@
+{
+  "run_id": "20261209-154009-fba9c1",
+  "started_at": "2026-12-09T15:40:09",
+  "question": "In what year did Albert Einstein win his second Nobel Prize?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q13"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Albert Einstein second Nobel Prize year Nobel Prize official",
+          "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+          "Albert Einstein \"second Nobel Prize\" year"
+        ],
+        "candidates": [
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 2,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 Born: 14 March 1879, Ulm, Germany Died: Albert Einstein received his Nobel Prize one year later, in 1922.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "Albert Einstein received his Nobel Prize one year later, in 1922. During the selection process in 1921, the Nobel Committee for Physics decided that none of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 6,
+            "title": "The Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/physics-prize-2/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921 - Albert Einstein - ComPADRE",
+            "url": "https://www.compadre.org/relativity/items/detail.cfm?ID=1647",
+            "snippet": "This page includes a short biography of Albert Einstein as part of the citation and record of his Nobel Prize. Included are links to his ...",
+            "date": "Jul 6, 2004"
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 3,
+            "title": "Albert Einstein is Awarded the Nobel Prize in Physics",
+            "url": "https://dh-wordpress.ramapo.edu/discovering1920s/blog/2026/02/18/albert-einstein-is-awarded-the-nobel-prize-in-physics/",
+            "snippet": "Albert Einstein is Awarded the Nobel Prize in Physics February 18, 2026 1922, Einstein was nominated by multiple fellow scientists every year ...",
+            "date": "Feb 18, 2026"
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 5,
+            "title": "(PDF) Unknown Einstein - Nobel Prize winner after 63 nominations",
+            "url": "https://www.researchgate.net/publication/292789836_Unknown_Einstein_-_Nobel_Prize_winner_after_63_nominations",
+            "snippet": "Einstein- Nobel Laureate after 63 Nominations Since quite a long time, the picture of Albert Einstein has become a symbol of knowledge, of magically ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 6,
+            "title": "Albert Einstein",
+            "url": "https://www.kva.se/en/prize-laureate/albert-einstein-2/",
+            "snippet": "Nobel Prize - Physics 1921. Citation for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 7,
+            "title": "The Nobel Prize in Physics 1921 - Albert Einstein - ComPADRE",
+            "url": "https://www.compadre.org/Portal/items/detail.cfm?ID=1647",
+            "snippet": "This page includes a short biography of Albert Einstein as part of the citation and record of his Nobel Prize. Also included are links to ...",
+            "date": "Jul 6, 2004"
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921 - Albert Einstein - ComPADRE",
+            "url": "https://www.compadre.org/relativity/items/detail.cfm?ID=1647",
+            "snippet": "This page includes a short biography of Albert Einstein as part of the citation and record of his Nobel Prize. Included are links to his ...",
+            "date": "Jul 6, 2004"
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 2,
+            "title": "Did Albert Einstein win The Nobel Prize in Physics 1921 with someone else's ...",
+            "url": "https://www.quora.com/Did-Albert-Einstein-win-The-Nobel-Prize-in-Physics-1921-with-someone-elses-formula",
+            "snippet": "Did Albert Einstein win The Nobel Prize in Physics 1921 with someone else's formula?",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 3,
+            "title": "Albert Einstein is Awarded the Nobel Prize in Physics",
+            "url": "https://dh-wordpress.ramapo.edu/discovering1920s/blog/2026/02/18/albert-einstein-is-awarded-the-nobel-prize-in-physics/",
+            "snippet": "Albert Einstein is Awarded the Nobel Prize in Physics February 18, 2026 1922, Einstein was nominated by multiple fellow scientists every year ...",
+            "date": "Feb 18, 2026"
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 4,
+            "title": "Which year Einstein was given the Nobel Prize?",
+            "url": "https://www.facebook.com/groups/1471778389717118/posts/1545349049026718/",
+            "snippet": "In 1922 Albert Einstein was awarded the 1921 Nobel Prize in Physics, Two years later, in 1921, he was indeed awarded the Nobel Prize in Physics.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 5,
+            "title": "(PDF) Unknown Einstein - Nobel Prize winner after 63 nominations",
+            "url": "https://www.researchgate.net/publication/292789836_Unknown_Einstein_-_Nobel_Prize_winner_after_63_nominations",
+            "snippet": "Einstein- Nobel Laureate after 63 Nominations Since quite a long time, the picture of Albert Einstein has become a symbol of knowledge, of magically ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 6,
+            "title": "Albert Einstein",
+            "url": "https://www.kva.se/en/prize-laureate/albert-einstein-2/",
+            "snippet": "Nobel Prize - Physics 1921. Citation for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 7,
+            "title": "The Nobel Prize in Physics 1921 - Albert Einstein - ComPADRE",
+            "url": "https://www.compadre.org/Portal/items/detail.cfm?ID=1647",
+            "snippet": "This page includes a short biography of Albert Einstein as part of the citation and record of his Nobel Prize. Also included are links to ...",
+            "date": "Jul 6, 2004"
+          },
+          {
+            "query": "Albert Einstein second Nobel Prize year Nobel Prize official",
+            "rank": 8,
+            "title": "What did Albert Einstein's Nobel Prize in 1921 recognize?",
+            "url": "https://www.facebook.com/groups/588190258462639/posts/2208499093098406/",
+            "snippet": "In 1921, he received the Nobel Prize in Physics — for his explanation of the photoelectric effect, not for relativity. In 1933, he left Germany ...",
+            "date": "8 days ago"
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "Albert Einstein received his Nobel Prize one year later, in 1922. During the selection process in 1921, the Nobel Committee for Physics decided that none of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 2,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 Born: 14 March 1879, Ulm, Germany Died: Albert Einstein received his Nobel Prize one year later, in 1922.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 3,
+            "title": "Albert Einstein – Nominations",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+            "snippet": "Discover who nominated this laureate for the Nobel Prize, Physics 1921, by Carl Charlier Physics 1921, Physics 1921, by Arthur Eddington Physics 1921, Albert ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 4,
+            "title": "Nobel Prize in Physics 1921 - Presentation Speech",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/ceremony-speech/",
+            "snippet": "Then Einstein came forward with his work on specific heat and the photoelectric effect. This latter had been discovered by the famous physicist Hertz in 1887.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 5,
+            "title": "Nomination Physics 1920 14-0",
+            "url": "https://www.nobelprize.org/nomination/archive/show.php?id=4699",
+            "snippet": "Country: NETHERLANDS (NL) ; Awarded the Nobel Prize in Physics 1902 ; Comments: Einstein received the 1921 prize in physics in 1922.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 6,
+            "title": "The Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/physics-prize-2/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 7,
+            "title": "NobelPrize.org — All Nobel Prizes in Physics",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/all/",
+            "snippet": "1921 Albert Einstein “for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect”",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+            "rank": 8,
+            "title": "Nomination Physics 1921 9-0",
+            "url": "https://www.nobelprize.org/nomination/archive/show.php?id=3010",
+            "snippet": "First choice: A. Einstein. Second choice: J. Perrin. Einstein received the 1921 prize in physics in 1922.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 1,
+            "title": "Why Einstein never received a Nobel prize for relativity | Physics",
+            "url": "https://www.theguardian.com/science/across-the-universe/2012/oct/08/einstein-nobel-prize-relativity",
+            "snippet": "Albert Einstein: he was an introvert. ... Could it have been that the committee was leaving the door open for a second Nobel prize in the future, ...",
+            "date": "Oct 8, 2012"
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 2,
+            "title": "Why didn't Einstein win a second Nobel Prize, for relativity?",
+            "url": "https://hsm.stackexchange.com/questions/6106/why-didnt-einstein-win-a-second-nobel-prize-for-relativity",
+            "snippet": "Einstein's failure to win a Nobel until 1921, and that prize's not being awarded for his work on relativity, is generally ascribed to these factors: ...",
+            "date": "Jun 3, 2017"
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 3,
+            "title": "The difficult task to award Einstein a Nobel Prize",
+            "url": "https://www.ilnuovosaggiatore.sif.it/article/257",
+            "snippet": "And there were no formal objections to such a chain of events, Marie Curie had a decade earlier received her second Nobel Prize. And Einstein if any could ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 4,
+            "title": "Albert Einstein was awarded the 1921 Nobel Prize in Physics for his ...",
+            "url": "https://www.facebook.com/nobelprize/videos/albert-einstein/334932547789246/",
+            "snippet": "Albert Einstein was awarded the 1921 ... He was definitely entitled to have been awarded the second Nobel prize for the General relativity.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 5,
+            "title": "Nobel Prize in Physics | Physics | Research Starters | EBSCOhost",
+            "url": "https://www.ebsco.com/research-starters/physics/nobel-prize-physics/",
+            "snippet": "... Albert Einstein and Marie Curie. ... (Curie also became the first person to win a second Nobel Prize in 2011, when she received the chemistry award.).",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 6,
+            "title": "What did Einstein win the Nobel Prize in Physics for, and in what year?",
+            "url": "https://www.quora.com/What-did-Einstein-win-the-Nobel-Prize-in-Physics-for-and-in-what-year",
+            "snippet": "What did Einstein win the Nobel Prize in Physics for, and in what year?",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 7,
+            "title": "Albert Einstein, one of the world's most renowned scientists",
+            "url": "https://rinconeducativo.org/en/recursos-educativos/albert-einstein-one-of-the-worlds-most-renowned-scientists/",
+            "snippet": "... second Nobel Prize for the Theory of General Relativity. Of course, by the time Einstein was already a famous physicist (around 1907), he no longer had ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein \"second Nobel Prize\" year",
+            "rank": 8,
+            "title": "Why did Einstein win the Nobel Prize in 1921?",
+            "url": "https://www.facebook.com/groups/38680135622/posts/10176022721840623/",
+            "snippet": "",
+            "date": null
+          }
+        ],
+        "notes": "Official Nobel Prize records identify Einstein’s sole award as the 1921 Physics Prize, received in 1922, addressing the question’s mistaken premise.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Albert Einstein second Nobel Prize year Nobel Prize official\"}",
+            "result_preview": "[R1] The Nobel Prize in Physics 1921 - Albert Einstein - ComPADRE | compadre.org (Jul 6, 2004)\n     This page includes a short biography of Albert Einstein as part of the citation and record of his No"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel\"}",
+            "result_preview": "[R6] The Nobel Prize in Physics 1921 | nobelprize.org\n     Albert Einstein received his Nobel Prize one year later, in 1922. During the selection process in 1921, the Nobel Committee for Physics decid"
+          },
+          {
+            "step": 3,
+            "tool": "web_search",
+            "args": "{\"query\":\"Albert Einstein \\\"second Nobel Prize\\\" year\"}",
+            "result_preview": "[R14] Why Einstein never received a Nobel prize for relativity | Physics | theguardian.com (Oct 8, 2012)\n     Albert Einstein: he was an introvert. ... Could it have been that the committee was leavin"
+          },
+          {
+            "step": 4,
+            "tool": "web_search",
+            "args": "{\"selected\":[\"R6\",\"R7\"],\"notes\":\"The official Nobel Prize pages clarify Einstein received the 1921 award in 1922, and authoritative record his sole Nobel award, resolving the likely wording ambiguity.\"}",
+            "result_preview": "ERROR: TypeError: run_search_agent.<locals>.web_search() got an unexpected keyword argument 'selected'"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Albert Einstein\nFacts\n\t\t\t\tAlbert Einstein\nNobel Prize in Physics 1921\t\t\t\nBorn: 14 March 1879, Ulm, Germany\nDied: 18 April 1955, Princeton, NJ, USA\nAffiliation at the time of the award: Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik, Berlin, Germany\nPrize motivation: “for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect”\nAlbert Einstein received his Nobel Prize one year later, in 1922.\nPrize share: 1/1\nLife\nAlbert Einstein grew up in Munich, where his father founded an electrical engineering company. After studying at the ETH university in Zurich, Einstein worked at the patent office in Bern, during which time he produced several pioneering works in the field of physics. He was later employed at universities in Bern, Zurich, and Prague, and from 1914, in Berlin. After the Nazis seized power in Germany, Einstein immigrated to the US, where he worked at the Institute for Advanced Study in Princeton, New Jersey. Einstein married twice and had three children by his first marriage.\nWork\nIf metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron.",
+            "chars": 1621,
+            "truncated": false,
+            "seconds": 0.39
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Nobel Prize in Physics 1921\n\t\t\t\t\t\nThe Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\"\nAlbert Einstein received his Nobel Prize one year later, in 1922. During the selection process in 1921, the Nobel Committee for Physics decided that none of the year's nominations met the criteria as outlined in the will of Alfred Nobel. According to the Nobel Foundation's statutes, the Nobel Prize can in such a case be reserved until the following year, and this statute was then applied. Albert Einstein therefore received his Nobel Prize for 1921 one year later, in 1922.\nExplore prizes and laureates\n\t\t\t\tLook for popular awards and laureates in different fields, and discover the history of the Nobel Prize.",
+            "chars": 825,
+            "truncated": false,
+            "seconds": 0.31
+          },
+          {
+            "url": "https://www.nobelprize.org/physics-prize-2/",
+            "title": "Physics Prize",
+            "text": "Awarded the first Nobel Prize in Physics, Wilhelm Röntgen discovered X-radiation. This X-ray tube became a frequently used instrument in medicine after this discovery.\n“The said interest shall be divided into five equal parts, which shall be apportioned as follows: /- – -/ one part to the person who shall have made the most important discovery or invention within the field of physics …” (Excerpt from the will of Alfred Nobel)\nPhysics was the prize area which Alfred Nobel mentioned first in his will from 1895. At the end of the nineteenth century, many people considered physics as the foremost of the sciences, and perhaps Nobel saw it this way as well. His own research was also closely tied to physics.\nFrancis Halzen realised that ice at the South Pole could be used to track particles known as neutrinos. His vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors. Using IceCube, researchers can capture neutrinos from extremely energy-rich processes in the distant universe.\nThe Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.”\nFrancis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive particles called neutrinos. The result was the IceCube Neutrino Observatory, which can track neutrinos that originate in the distant cosmos.\n“Francis Halzen has led an international team of researchers and engineers who have provided us with a fantastic instrument. His tenacity and scientific vision has paved the way for a new kind of astronomy.”\nMark Pearce, Chair of the Nobel Committee for Physics\nHave you heard about the IceCube Neutrino Observatory?\nThe Nobel Prize categories are physics, chemistry, physiology or medicine, literature and peace and were laid out in the will of Alfred Nobel. Find out more in the FAQ.\nNobel Prize in Physics 1901 in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him.\n“I want to take this space to tell any budding scientist that, however bleak the future may seem due to illness or other problems, one cannot say you will not be successful.” Kosterlitz was diagnosed with MS in 1978.\nJ. Michael Kosterlitz, Nobel Prize in Physics 2016\nDiscover how the 2014 physics laureates tamed the unruly semiconductor gallium nitride, paving the way for blue LEDs. This efficient, versatile light source has been a boon to areas without electricity grids.\nThe blue LED: an energy- efficient, environmentally-friendly light source\nRead what caused the Royal Swedish Academy of Sciences to exclaim, “Here, at last!” The Higgs particle completed the Standard Model of particle physics which describes building blocks of the universe.\nPortrait of Peter Higgs, during a visit to CERN in 2008\nThe very first Nobel Prize in Physics was awarded to Wilhelm Röntgen for his discovery of X-rays. They are still used to diagnose bone fractures, locate embedded bullets and more.\nThe charge-coupled device invented by Willard Boyle and George Smith was a breakthrough for digital camera technology, and continues to play a crucial role for scientific imaging.\nGroup of cameras on tripod during photographing urban skyline at twlight. View from Elephant Mountain in Taipei.\nCredit: Jaromir/Getty Images\nSign up for the monthly newsletter\nJoin thousands of global subscribers enjoying the free monthly Nobel Prize highlights, trivia and up-to-date information.\nYour email address\nCheck this box if you are a robot.\nI consent to my email address being used in accordance with the privacy policy.",
+            "chars": 3867,
+            "truncated": false,
+            "seconds": 0.75
+          },
+          {
+            "url": "https://www.compadre.org/relativity/items/detail.cfm?ID=1647",
+            "title": "The Nobel Prize in Physics 1921",
+            "text": "Website Detail Page\n| \n \t\t\t\t\t\twritten by\n \t\t\t\t\t\t\t\tthe Nobel Foundation \n \t\t\t\t\tThis page includes a short biography of Albert Einstein as part of the citation and record of his Nobel Prize. Included are links to his Nobel Lecture and the presentation of his prize. \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tRecord Link\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t <a href=\"https://www.compadre.org/relativity/items/detail.cfm?ID=1647\">Nobel Foundation. The Nobel Prize in Physics 1921 - Albert Einstein. 2004.</a> \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tAIP Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t Nobel Foundation,   (2004), WWW Document, (https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/). \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tAJP/PRST-PER\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t Nobel Foundation, The Nobel Prize in Physics 1921 - Albert Einstein (2004), <https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/>. \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tAPA Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t Nobel Foundation. (2004). The Nobel Prize in Physics 1921 - Albert Einstein. Retrieved December 9, 2026, from https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/ \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tChicago Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t Nobel Foundation. The Nobel Prize in Physics 1921 - Albert Einstein. 2004. https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/ (accessed 9 December 2026). \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tMLA Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t Nobel Foundation. The Nobel Prize in Physics 1921 - Albert Einstein. 2004. 9 Dec. 2026 <https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/>. \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tBibTeX Export Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t @misc{\n \t\t\t\t\t\t\t\tAuthor = \"Nobel Foundation\",\n \t\t\t\t\t\tTitle = {The Nobel Prize in Physics 1921 - Albert Einstein},\n \t\t\t\t\tVolume = {2026},\n \t\t\t\t\tNumber = {9 December 2026},\n \t\t\t\tYear = {2004}\n \t\t\t} \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tRefer Export Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t %Q Nobel Foundation %T The Nobel Prize in Physics 1921 - Albert Einstein %D 2004 %U https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/ %O text/html \n \t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t\t\tEndNote Export Format\n \t\t\t\t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t\t %0 Electronic Source %A Nobel Foundation, %D 2004 %T The Nobel Prize in Physics 1921 - Albert Einstein %V 2026 %N 9 December 2026 %9 text/html %U https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/ Disclaimer: ComPADRE offers citation styles as a guide only. We cannot offer interpretations about citations as this is an automated procedure. Please refer to the style manuals in the Citation Source Information area for clarifications. \n \t\t\t\t\t\t\t\t\t\t\t\tCitation Source Information The AIP Style presented is based on information from the AIP Style Manual. The APA Style presented is based on information from APA Style.org: Electronic References. The Chicago Style presented is based on information from Examples of Chicago-Style Documentation. The MLA Style presented is based on information from the MLA FAQ. This resource is stored in a shared folder. You must login to access shared folders. | Supplements Contribute Similar Materials Albert Einstein as a Philosopher of Science Through Einstein's Eyes Online - Visualizing Special Relativity Featured By \n \t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\tPhysics Front Jul 1 - Nov 2, 2009 | \n| Subjects | Levels | Resource Types | \n|---|---|---|\n| General Physics \n \t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t- History \n \t\t\t\t\t\t\t\t\t Relativity \n \t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t- Miscellaneous \n \t\t\t\t\t\t\t\t\t | - Informal Education - High School - Lower Undergraduate - Middle School | \n \t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t- Event = Award/Recognition/Scholarship \n \t\t\t\t\t\t\t\t\t\t\n \t\t\t\t\t\t\t\t\t\t\t- Reference Material = Nonfiction Reference | \n| Intended Users | Formats | Ratings | \n|---|---|---|\n| - Learners - Educators | - text/html |  |",
+            "chars": 4120,
+            "truncated": false,
+            "seconds": 0.54
+          },
+          {
+            "url": "https://dh-wordpress.ramapo.edu/discovering1920s/blog/2026/02/18/albert-einstein-is-awarded-the-nobel-prize-in-physics/",
+            "title": "Albert Einstein is Awarded the Nobel Prize in Physics",
+            "text": "Overview\nAlbert Einstein’s reception of the 1921 Nobel Prize in Physics marked a major turning point for the field of theoretical physics, and in society’s broader struggle to accept increasingly complex scientific discoveries. This event also corresponds with a point in time when Einstein’s reputation in the media was finally being backed by the approval of an organization with global prestige. Thus the impact of the prize upon his fame highlights how science’s place in the public sphere was evolving dramatically during the interwar period. The decade of the 1920s is generally known as a time when traditional outlooks grappled with developments in culture and technology, and Einstein’s experiences with fame and recognition reflect an analogous conflict. From the perspective of the Nobel Committee, which had dismissed his name in the nominations for over a decade, this story reveals the challenge of maintaining authority over the entire academic field, in an age where headlines were gravitating towards entertainment above all else. Immersed in his own personal struggle to justify his controversial theories to both public and private audiences alike, Albert Einstein’s reception of the Nobel Prize in Physics sheds light on the trials and tribulations that come with being the modern world’s first celebrity scientist.\nBeginning in the first few years of the 20th century, Albert Einstein made a name for himself as a thinker who would not be bound by classical schools of thought, or by the discouragement of mainstream academic institutions. In 1905, while working as a patent clerk in Switzerland, he published a paper on the photoelectric effect, which would become his gateway into relevance in the scientific community, and ultimately the justification for his reception of the Nobel Prize.1 This paper built upon the work of Einstein’s contemporaries, but added new theories to the mix that would eventually pave the way for technological developments ranging from X-rays to digital camera sensors. His studying of the photoelectric effect was directly cited by the Royal Swedish Academy of Sciences in the awarding of the Nobel Prize not only because it was an exceptionally topical discovery given the expansion of electricity and electrical machinery around the turn of the century, but also because it was far less controversial than his most notable work: the theory of general relativity.2\nGeneral relativity, which was first published in May of 1916, stands on par with scientific discoveries such as the debunking of a geocentric understanding of the solar system, or the first analysis of DNA in terms of how much it uprooted scientists’ comprehension of the world. Einstein had proposed such a fundamental shift in perspective that many other physicists were forced to conclude that either much of their own work was irrelevant, or that Einstein himself was merely an extraordinarily imaginative lunatic. Given the resulting uproar from the scientific community, the theory of general relativity posed a tremendous problem to the Nobel Committee and other well-established academic institutions, and to the general public as a whole.\nIn the world of the early 1920s, physics was not seen as a malleable field to be drastically and sporadically reshaped by the ideas of one lone thinker, it was part of a stable canon of academia, which was only to be gradually developed over time by approved experts. When observations of a solar eclipse in 1919 ultimately proved Einstein’s theories to be accurate, hordes of prestigious scientists were shockingly forced to reevaluate their authority, and the press brought the spectacle to the masses. In the proverbial “blink” of a solar eye, audiences all over the world were reading about how the theories of a largely unknown theoretical physicist had left Western civilization’s most trusted minds in disarray and confusion.\nNewspapers were utterly incapable of explaining the machinations of the theory to their readers, yet felt so pressured to assert that humanity’s scientific knowledge had not collapsed completely. One subheading from Pennsylvania even reads, “Men of Science More or Less Agog… Stars Not Where They Seemed or Were Calculated to Be, but Nobody Need Worry.”3 General relativity’s dramatic confirmation and incalculable impact upon intellectual communities created a swirl of public awareness around the name Albert Einstein, which would cement him as one of the only celebrity scientists of the time, and draw increased pressure for a Nobel Prize. However, the committee at the Royal Swedish Academy of Sciences remained wary about recognizing someone who had so consistently failed to play by the rules of academic progress.\nBetween 1910 and his eventual reception of the Nobel Prize for 1921, Einstein was nominated by multiple fellow scientists every year except for 1911 and 1915, with many nominations mentioning both his pragmatic work on the photoelectric effect and his theoretical work on relativity. Although public audiences and leaders of mainstream academic institutions were skeptical of general relativity and the evidence of the 1919 eclipse, individuals who had experience proposing seemingly outlandish concepts in scientific fields often rallied behind Einstein, and celebrated the undeniable brilliance of his ideas. By the beginning of the 1920s, many such scientists were even writing letters to the Nobel Committee in support of Einstein’s contributions to the field of physics. While some argued that his earlier work alone should justify a Nobel Prize regardless of whether or not general relativity had been reliably proven, others went as far as to argue that even his more recent, radical work had already been essentially proven, and should thus be recognized as a revolutionary scientific achievement. In support of Einstein for the 1920 Nobel Prize, the prominent Danish physicist Niels Bohr stated that Einstein’s work, and specifically relativity were, “…advances of dec",
+            "chars": 16968,
+            "truncated": true,
+            "seconds": 0.77
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.researchgate.net/publication/292789836_Unknown_Einstein_-_Nobel_Prize_winner_after_63_nominations",
+            "error": "HTTP 403",
+            "seconds": 0.08
+          }
+        ],
+        "unused": [
+          "https://www.kva.se/en/prize-laureate/albert-einstein-2/",
+          "https://www.compadre.org/Portal/items/detail.cfm?ID=1647"
+        ]
+      },
+      "answer": {
+        "text": "The sources do not say that Einstein won a second Nobel Prize; they describe only his Physics Nobel for 1921, received in 1922 [1].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "quote": "Albert Einstein received his Nobel Prize one year later, in 1922.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": true,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 13.5,
+          "llm_calls": 5,
+          "input_tokens": 9149,
+          "output_tokens": 195,
+          "searches": 3,
+          "cost_usd": 0.014979
+        },
+        "fetch": {
+          "seconds": 1.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 2.6,
+          "llm_calls": 1,
+          "input_tokens": 3875,
+          "output_tokens": 77,
+          "searches": 0,
+          "cost_usd": 0.00852
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The sources do not say that Einstein won a second Nobel Prize; they describe only his Physics Nobel for 1921, received in 1922 [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+        "quote": "Albert Einstein received his Nobel Prize one year later, in 1922.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "https://www.nobelprize.org/prizes/physics/1921/summary/",
+    "https://www.nobelprize.org/physics-prize-2/",
+    "https://www.compadre.org/relativity/items/detail.cfm?ID=1647",
+    "https://dh-wordpress.ramapo.edu/discovering1920s/blog/2026/02/18/albert-einstein-is-awarded-the-nobel-prize-in-physics/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 13024,
+    "cached_input_tokens": 4352,
+    "output_tokens": 272,
+    "llm_calls": 6,
+    "unpriced_llm_calls": 0,
+    "searches": 3,
+    "pages_fetched": 5,
+    "cost_usd": 0.023499,
+    "summary": "~$0.02350 (13,024 in / 272 out tokens, 6 LLM calls, 3 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 13.5,
+    "fetch": 1.0,
+    "answer": 2.6,
+    "total": 17.1
+  },
+  "stages": {
+    "search": {
+      "seconds": 13.5,
+      "llm_calls": 5,
+      "input_tokens": 9149,
+      "output_tokens": 195,
+      "searches": 3,
+      "cost_usd": 0.014979
+    },
+    "fetch": {
+      "seconds": 1.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 2.6,
+      "llm_calls": 1,
+      "input_tokens": 3875,
+      "output_tokens": 77,
+      "searches": 0,
+      "cost_usd": 0.00852
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Albert Einstein second Nobel Prize year Nobel Prize official",
+      "site:nobelprize.org Albert Einstein Nobel Prize 1921 awarded 1922 second Nobel",
+      "Albert Einstein \"second Nobel Prize\" year"
+    ],
+    "urls_fetched": [
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "https://www.nobelprize.org/prizes/physics/1921/summary/",
+      "https://www.nobelprize.org/physics-prize-2/",
+      "https://www.compadre.org/relativity/items/detail.cfm?ID=1647",
+      "https://dh-wordpress.ramapo.edu/discovering1920s/blog/2026/02/18/albert-einstein-is-awarded-the-nobel-prize-in-physics/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.researchgate.net/publication/292789836_Unknown_Einstein_-_Nobel_Prize_winner_after_63_nominations",
+        "error": "HTTP 403"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "The sources do not say that Einstein won a second Nobel Prize; they describe only his Physics Nobel for 1921, received in 1922 [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.023499,
+    "total_seconds": 17.1
+  }
+}

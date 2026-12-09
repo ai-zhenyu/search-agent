@@ -56,8 +56,9 @@ class Budget:
         self.searches += 1
 
     def add_fetch(self) -> None:
-        if self.pages_fetched >= config.MAX_PAGES_FETCHED:
-            raise BudgetExceeded(f"page limit reached ({config.MAX_PAGES_FETCHED})")
+        limit = config.MAX_PAGES_FETCHED * config.MAX_ROUNDS
+        if self.pages_fetched >= limit:
+            raise BudgetExceeded(f"page limit reached ({limit})")
         self.pages_fetched += 1
 
     def cost_usd(self) -> float:

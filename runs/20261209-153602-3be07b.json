@@ -1,0 +1,651 @@
+{
+  "run_id": "20261209-153602-3be07b",
+  "started_at": "2026-12-09T15:36:02",
+  "question": "Which film won Best Picture at the 2026 Academy Awards?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "test": "A"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site:oscars.org 2026 Oscars best picture winner"
+        ],
+        "candidates": [
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 2,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 3,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 4,
+            "title": "98th Oscars and Academy Key Dates",
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "snippet": "Best Picture and RAISE form, Wednesday, September 10, 2025. Submission deadline for International Feature Film, Wednesday, October 1, 2025. Student Academy ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 5,
+            "title": "The 30th Academy Awards | 1958",
+            "url": "https://www.oscars.org/oscars/ceremonies/1958",
+            "snippet": "Best Picture. The Bridge on the River Kwai. Sam Spiegel ; Best Directing. The Bridge on the River Kwai. David Lean, presented by Sophia Loren ; Foreign Language ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 6,
+            "title": "ACADEMY REVEALS 2026 STUDENT ACADEMY AWARD ...",
+            "url": "https://press.oscars.org/news/academy-reveals-2026-student-academy-awardr-winners",
+            "snippet": "LOS ANGELES, CA – The Academy of Motion Picture Arts and Sciences has voted 16 students as winners of the 53rd Student Academy Awards® ...",
+            "date": "Aug 5, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 7,
+            "title": "Home - Academy Awards Search | Academy of Motion Picture Arts ...",
+            "url": "https://awardsdatabase.oscars.org/",
+            "snippet": "The Academy Awards Database contains the official record of past Academy Award winners and nominees. The data is complete through the 2025 (98th) Academy Awards ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 8,
+            "title": "The 12th Academy Awards | 1940",
+            "url": "https://www.oscars.org/oscars/ceremonies/1940",
+            "snippet": "SHARE ; Winner. The Ugly Duckling. Walt Disney, Producer ; Nominees. Detouring America. Warner Bros. ; Nominees. Peace on Earth. Metro-Goldwyn-Mayer ; Nominees. The ...",
+            "date": null
+          }
+        ],
+        "selected_count": 1,
+        "all_results": [
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 2,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 3,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 4,
+            "title": "98th Oscars and Academy Key Dates",
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "snippet": "Best Picture and RAISE form, Wednesday, September 10, 2025. Submission deadline for International Feature Film, Wednesday, October 1, 2025. Student Academy ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 5,
+            "title": "The 30th Academy Awards | 1958",
+            "url": "https://www.oscars.org/oscars/ceremonies/1958",
+            "snippet": "Best Picture. The Bridge on the River Kwai. Sam Spiegel ; Best Directing. The Bridge on the River Kwai. David Lean, presented by Sophia Loren ; Foreign Language ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 6,
+            "title": "ACADEMY REVEALS 2026 STUDENT ACADEMY AWARD ...",
+            "url": "https://press.oscars.org/news/academy-reveals-2026-student-academy-awardr-winners",
+            "snippet": "LOS ANGELES, CA – The Academy of Motion Picture Arts and Sciences has voted 16 students as winners of the 53rd Student Academy Awards® ...",
+            "date": "Aug 5, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 7,
+            "title": "Home - Academy Awards Search | Academy of Motion Picture Arts ...",
+            "url": "https://awardsdatabase.oscars.org/",
+            "snippet": "The Academy Awards Database contains the official record of past Academy Award winners and nominees. The data is complete through the 2025 (98th) Academy Awards ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner",
+            "rank": 8,
+            "title": "The 12th Academy Awards | 1940",
+            "url": "https://www.oscars.org/oscars/ceremonies/1940",
+            "snippet": "SHARE ; Winner. The Ugly Duckling. Walt Disney, Producer ; Nominees. Detouring America. Warner Bros. ; Nominees. Peace on Earth. Metro-Goldwyn-Mayer ; Nominees. The ...",
+            "date": null
+          }
+        ],
+        "notes": "The Academy’s official 2026 ceremony page directly identifies the Best Picture winner.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.oscars.org 2026 Oscars best picture winner\"}",
+            "result_preview": "[R1] The 98th Academy Awards | 2026 | oscars.org (Mar 15, 2026)\n     Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [],
+        "failures": [
+          {
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.oscars.org/",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.oscars.org/oscars",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.oscars.org/oscars/ceremonies/1958",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://press.oscars.org/news/academy-reveals-2026-student-academy-awardr-winners",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://awardsdatabase.oscars.org/",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.oscars.org/oscars/ceremonies/1940",
+            "error": "HTTP 403 (simulated)",
+            "seconds": 0.1
+          }
+        ],
+        "unused": []
+      },
+      "answer": null,
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 48.5,
+          "llm_calls": 2,
+          "input_tokens": 9397,
+          "output_tokens": 74,
+          "searches": 1,
+          "cost_usd": 0.012508
+        },
+        "fetch": {
+          "seconds": 0.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        }
+      }
+    },
+    {
+      "number": 2,
+      "search": {
+        "queries": [
+          "2026 Oscars Best Picture winner March 2026 Reuters AP"
+        ],
+        "candidates": [
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 3,
+            "title": "Complete list of 2026 Academy Awards winners",
+            "url": "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+            "snippet": "Complete list of 2026 Academy Awards winners ; Best picture. “One Battle After Another” ; Best Actor. Michael B. Jordan, “Sinners” ; Best Actress.",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 2,
+            "title": "Oscars 2026 highlights: 'One Battle After Another' wins big with six awards",
+            "url": "https://apnews.com/live/oscars-2026-updates",
+            "snippet": "The 2026 Oscars saw “One Battle After Another” win best picture. Michael B. Jordan of \"Sinners\" and Jessie Buckley of \"Hamnet\" won best ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 4,
+            "title": "'One Battle After Another' takes best picture at the Oscars",
+            "url": "https://www.reuters.com/business/media-telecom/oscars-top-prize-up-grabs-unease-hangs-over-hollywood-2026-03-15/",
+            "snippet": "LOS ANGELES, March 15 (Reuters) - The darkly comic thriller “One Battle After Another” won best picture at the Academy Awards, ...",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 1,
+            "title": "Oscars 2026 winners list: 'Sinners' and 'One Battle After Another' sweep",
+            "url": "https://www.reuters.com/lifestyle/oscars-2026-winners-list-sinners-one-battle-after-another-sweep-2026-03-16/",
+            "snippet": "\"One Battle After Another\" led with six ​awards, \"Sinners\" followed with four and \"Frankenstein\" won three. BEST PICTURE. The Misinformation ...",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 5,
+            "title": "Best candid photos from the Oscars - March 16, 2026 | رويترز",
+            "url": "https://www.reuters.com/ar/pictures/33U337CHMBL43N4TFAAXAHZXSM-2026-03-16/",
+            "snippet": "Best candid photos from the Oscars. Behind the scenes at the 98th Academy Awards in Hollywood.",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 6,
+            "title": "Oscars 2026: See top photos from the show and winners",
+            "url": "https://apnews.com/photo-gallery/oscars-2026-photos-show-winners-b7a282bb3ae1f156d0f6adc298336636",
+            "snippet": "Sara Murphy, left, winner of the award for best picture for \"One Battle. Sara Murphy, left, winner of the award for best picture for “One ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 7,
+            "title": "Licensable picture: 2026 in Reuters Pictures",
+            "url": "https://www.reutersconnect.com/item/2026-in-reuters-pictures/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01SUFJDMkY1S0FHR01GWQ?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY1S0FHR01GWQ&position=1",
+            "snippet": "Jessie Buckley, winner of the Oscar for Best Actress for \"Hamnet\" poses next to presenter Mikey Madison in the Oscars photo room at the 98th ...",
+            "date": "Nov 18, 2026"
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 1,
+            "title": "Oscars 2026 winners list: 'Sinners' and 'One Battle After Another' sweep",
+            "url": "https://www.reuters.com/lifestyle/oscars-2026-winners-list-sinners-one-battle-after-another-sweep-2026-03-16/",
+            "snippet": "\"One Battle After Another\" led with six ​awards, \"Sinners\" followed with four and \"Frankenstein\" won three. BEST PICTURE. The Misinformation ...",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 2,
+            "title": "Oscars 2026 highlights: 'One Battle After Another' wins big with six awards",
+            "url": "https://apnews.com/live/oscars-2026-updates",
+            "snippet": "The 2026 Oscars saw “One Battle After Another” win best picture. Michael B. Jordan of \"Sinners\" and Jessie Buckley of \"Hamnet\" won best ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 3,
+            "title": "Complete list of 2026 Academy Awards winners",
+            "url": "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+            "snippet": "Complete list of 2026 Academy Awards winners ; Best picture. “One Battle After Another” ; Best Actor. Michael B. Jordan, “Sinners” ; Best Actress.",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 4,
+            "title": "'One Battle After Another' takes best picture at the Oscars",
+            "url": "https://www.reuters.com/business/media-telecom/oscars-top-prize-up-grabs-unease-hangs-over-hollywood-2026-03-15/",
+            "snippet": "LOS ANGELES, March 15 (Reuters) - The darkly comic thriller “One Battle After Another” won best picture at the Academy Awards, ...",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 5,
+            "title": "Best candid photos from the Oscars - March 16, 2026 | رويترز",
+            "url": "https://www.reuters.com/ar/pictures/33U337CHMBL43N4TFAAXAHZXSM-2026-03-16/",
+            "snippet": "Best candid photos from the Oscars. Behind the scenes at the 98th Academy Awards in Hollywood.",
+            "date": "Mar 16, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 6,
+            "title": "Oscars 2026: See top photos from the show and winners",
+            "url": "https://apnews.com/photo-gallery/oscars-2026-photos-show-winners-b7a282bb3ae1f156d0f6adc298336636",
+            "snippet": "Sara Murphy, left, winner of the award for best picture for \"One Battle. Sara Murphy, left, winner of the award for best picture for “One ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 7,
+            "title": "Licensable picture: 2026 in Reuters Pictures",
+            "url": "https://www.reutersconnect.com/item/2026-in-reuters-pictures/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01SUFJDMkY1S0FHR01GWQ?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY1S0FHR01GWQ&position=1",
+            "snippet": "Jessie Buckley, winner of the Oscar for Best Actress for \"Hamnet\" poses next to presenter Mikey Madison in the Oscars photo room at the 98th ...",
+            "date": "Nov 18, 2026"
+          },
+          {
+            "query": "2026 Oscars Best Picture winner March 2026 Reuters AP",
+            "rank": 8,
+            "title": "'One Battle After Another' takes best picture prize at the Oscars",
+            "url": "https://www.facebook.com/globalbankingandfinancereview/posts/one-battle-after-another-takes-best-picture-prize-at-the-oscars-by-lisa-richwine/1398822392262366/",
+            "snippet": "The film One Battle After Another took home the top honor for Best Picture at the Academy Awards 2026 ceremony. The victory highlighted the ...",
+            "date": null
+          }
+        ],
+        "notes": "AP and Reuters coverage directly identify “One Battle After Another” as the 2026 Best Picture winner.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2026 Oscars Best Picture winner March 2026 Reuters AP\"}",
+            "result_preview": "[R1] Oscars 2026 winners list: 'Sinners' and 'One Battle After Another' sweep | reuters.com (Mar 16, 2026)\n     \"One Battle After Another\" led with six ​awards, \"Sinners\" followed with four and \"Frank"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+            "title": "Complete list of 2026 Academy Awards winners",
+            "text": "Complete list of 2026 Academy Awards winners\nComplete list of 2026 Academy Awards winners\nLOS ANGELES (AP) — “One Battle After Another” won several awards at Sunday’s Oscars, including best picture, director and the first-ever casting award.\n“Sinners” star Michael B. Jordan, won best actor, earning his first Oscar. Jessie Buckley won best actress for her role in “Hamnet.”\nAmy Madigan took home the first award of the night. She won best supporting actress for “Weapons.” She was the first winner announced at the 98th Academy Awards on Sunday night hosted by Conan O’Brien.\nRyan Coogler won best original screenplay for “Sinners,” which entered the night with a record-breaking 16 nominations.\nHere is an list of winners.\nBest picture\n“One Battle After Another”\nBest Actor\nMichael B. Jordan, “Sinners”\nBest Actress\nJessie Buckley, “Hamnet”\nBest Supporting Actress\nAmy Madigan, “Weapons”\nBest Supporting Actor\nSean Penn, “One Battle After Another”\nDirector\nPaul Thomas Anderson, “One Battle After Another”\nOriginal Song\n“Golden” from “KPop Demon Hunters,” EJAE, Mark Sonnenblick, Joong Gyu Kwak, Yu Han Lee, Hee Dong Nam, Jeong Hoon Seon and Teddy Park\nOriginal Score\n“Sinners,” Ludwig Göransson.\nAnimated Film\n“KPop Demon Hunters”\nInternational Film\n“Sentimental Value,” Norway\nDocumentary Feature\n“Mr. Nobody Against Putin”\nCasting\nCassandra Kulukundis, “One Battle After Another”\nBest Sound\nGareth John, Al Nelson, Gwendolyn Yates Whittle, Gary A. Rizzo and Juan Peralta, “F1”\nCinematography\nAutumn Durald Arkapaw, “Sinners”\nOriginal Screenplay\n“Sinners,” Ryan Coogler\nAdapted Screenplay\n“One Battle After Another,” Paul Thomas Anderson\nLive Action Short Film\n(tie) “The Singers” and “Two People Exchanging Saliva”\nAnimated Short Film\n“The Girl Who Cried Pearls”\nDocumentary Short Film\n“All the Empty Rooms”\nVisual Effects\nJoe Letteri, Richard Baneham, Eric Saindon and Daniel Barrett, “Avatar: Fire and Ash”\nProduction Design\nTamara Deverell and Shane Vieau, “Frankenstein”\nFilm Editing\nAndy Jurgensen, “One Battle After Another”\nMakeup and Hairstyling\nMike Hill, Jordan Samuel, Cliona Furey, “Frankenstein”\nCostume Design\nKate Hawley, “Frankenstein”\n——\nFor more coverage of this year’s Oscars, visit: https://apnews.com/hub/academy-awards",
+            "chars": 2245,
+            "truncated": false,
+            "seconds": 1.84
+          },
+          {
+            "url": "https://apnews.com/live/oscars-2026-updates",
+            "title": "Oscars 2026 highlights: 'One Battle After Another' wins big with six awards",
+            "text": "Oscars 2026 highlights: ‘One Battle After Another’ wins big with six awards\nToday’s live coverage has ended, but there’s still plenty to catch up on. Read what you missed below, and find more Oscars coverage at apnews.com\nThe wait in Hollywood is over: The 98th Academy Awards saw “One Battle After Another” win big with six awards, including best picture, director, supporting actor and casting.\n“Sinners” followed with four awards, including best actor for leading man Michael B. Jordan. Jessie Buckley took home best actress for “Hamnet.”\nComedian Conan O’Brien returned for a second year to host the ceremony, held at the Dolby Theatre in Los Angeles.\nStick around for the AP’s live post-Oscar updates and backstage breakdowns below.\nTonight’s big winners:\n- Best picture: ‘One Battle After Another’\n- Best actress: Jessie Buckley, ‘Hamnet’\n- Best actor: Michael B. Jordan, ‘Sinners’\n- Best director: Paul Thomas Anderson, ‘One Battle After Another’\n- Best supporting actor: Sean Penn, ‘One Battle After Another’\n- Best supporting actress: Amy Madigan, ‘Weapons’\n- Best animated feature: ‘Kpop Demon Hunters’\n- Best casting: Cassandra Kulukundis, ‘One Battle After Another’\n- Best live action short (tie): ‘The Singers’ and ‘Two People Exchanging Saliva’\n- Best documentary feature: ‘Mr. Nobody Against Putin’\n- Best original score: Ludwig Göransson, ‘Sinners’\n- Best international feature: ‘Sentimental Value,’ Norway\nSo long, Vanity Fair party\nThe Vanity Fair party, the Oscars’ most storied post-ceremony soiree, is getting a new level of exclusive with tonight’s 32nd edition. The revamped party under new editor Mark Guiducci, relocated to the newly remodeled Los Angeles County Museum of Art, is no longer allowing reporters from outside outlets inside. That means The Associated Press won’t be there for the first time in many years. Here are some memorable moments from parties past from the reporter who observed them.\n- Last year, I sidled up alongside the curious combo of Timothée Chalamet and tennis legend John McEnroe. Chalamet had just lost best actor for “A Complete Unknown.” As the two men hugged, Chalamet told the people around them, “For my next project, he was a big inspiration. I play a very intense table tennis player.”\n- In 2022, Will Smith danced with his family to his own music after winning his Oscar, and slapping Chris Rock. I had to stay close to Smith to observe what he did and said, and you can’t just stand there in the middle of a dance floor. So I had to dance. Quite a bit. While quietly jotting down notes.\n- In 2018, Frances McDormand stood to eat an In-N-Out Burger, but she was getting mobbed by famous fans. She had just won her second best actress Oscar, which was sitting next to her on a table. Some just wanted to congratulate her, others had heard the trophy had been briefly stolen earlier in the evening and wanted to know happened. Amid the crowd, I ended up pressed up against Jon Hamm. For quite a while. My nose was in his neck. He smelled amazing. (Later that night, McDormand finished half a cigarette and left it in an ashtray near me. I hadn’t smoked in years at that point, but how could I resist grabbing it and finishing an Oscar-blessed butt?)\n- I walked past Faye Dunaway on the night in 2017 that she had, through no fault of her own, wrongly announced “La La Land” as the winner of best picture instead of the correct “Moonlight.” I gave her a sympathetic smile. She shrugged with a whaddya-gonna-do? face.\nPTA on the racial politics of ‘One Battle After Another’\nAfter his big wins of the night, Paul Thomas Anderson came to the press room to speak with reporters about his wins for best picture, director and adapted screenplay.\nHe answered three questions — the maximum the Academy had been allowing for winners consistently throughout the night — but the last question zeroed in on criticism of “One Battle After Another.” Some of the film’s detractors have found fault with the portrayal of the Black women characters, particularly Teyana Taylor’s Perfidia.\nAnderson said the character is “flawed,” and that he and the filmmakers wanted to capture the nuance of her life.\n“It’s complicated,” he said. “We always knew that we were trying to make something complicated.”\nThe point of Perfidia’s arc is to set up the story of her daughter, Willa, played by Chase Infiniti.\n“What happens when your parents, who are damaged, and handed quite a difficult history to you, how do you manage that? That’s our story,” he said.\nAfter the interview room, the engraving station\nPTA and Jessie Buckley share a hug while waiting for engravings and MBJ draws a crowd inside.\nFirst Oscar, first tooth\nBest actress winner Jessie Buckley elaborated on her thoughts on the “crazy alchemy” of winning the award on the U.K. and Ireland-version of Mother’s Day when speaking to reporters in the press room. She plays a grieving mother in the historical fiction drama “Hamnet.”\nIn addition to being Oscars Sunday, the day also marked Buckley’s first Mother’s Day as a mom, and Buckley said her daughter, who is eight months old, got her first tooth this week. It’s a big milestone, but perhaps not quite as big as her mom snagging her first Oscar.\nYour leading actors, in one photo\nJessie Buckley on being first Irish winner of best actress\n“It feels like some kind of crazy alchemy that all these things are colliding,” she said of the historic win backstage, plus the collision with Mother’s Day in the U.K and Ireland.\nMichael B. Jordan gets standing O from reporters, expresses gratitude\nWhen best actor winner Michael B. Jordan came backstage, he had to wait about a full minute for many in the crowd of reporters to stop cheering and sit down before he could answer any questions.\nThe “Sinners” star who played twin brothers in the genre-bending vampire epic said his win feels “timely.”\n“I’m here because of the people who came before me,” he said.\n“I’ve been extremely blessed in my life,” he continued. “There’s a lot of people who’ve se",
+            "chars": 23741,
+            "truncated": true,
+            "seconds": 1.8
+          },
+          {
+            "url": "https://apnews.com/photo-gallery/oscars-2026-photos-show-winners-b7a282bb3ae1f156d0f6adc298336636",
+            "title": "See photos of standout moments from the Oscars show",
+            "text": "The Associated Press is an independent global news organization dedicated to factual reporting. Founded in 1846, AP today remains the most trusted source of fast, accurate, unbiased news in all formats and the essential provider of the technology and services vital to the news business. More than half the world’s population sees AP journalism every day.\nThis is a photo gallery curated by AP photo editors.\nJose Antonio Garcia, from left, Florencia Martin, Leonardo DiCaprio, Cassandra Kulukundis, Regina Hall, Shayna McHale, Teyana Taylor, Michael Bauman, Paul Thomas Anderson, Anthony Carlino, Will Weike, Sara Murphy, Chase Infiniti, Christopher Scarabosio, and Andy Jurgensen accept the award for best picture award for “One Battle After Another” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nPaul Thomas Anderson accepts the award for directing for “One Battle After Another” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nLeonardo DiCaprio, left, and Michael B. Jordan in the audience during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nMichael B. Jordan, winner of the award for best actor in a leading role for “Sinners,” attends the Governors Ball after the Oscars on Sunday, March 15, 2026, in Los Angeles. (AP Photo/John Locher)\nJoong Gyu Kwak, from left, EJAE, and Mark Sonnenblick, winners of the award for music (original song) for “Golden” from “K-pop Demon Hunters,” pose in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nJessie Buckley, winner of the award for actress in a leading role for “Hamnet,” poses in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nJessie Buckley wins the award for actress in a leading role for “Hamnet” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nSara Murphy, from left, Paul Thomas Anderson, Chase Infiniti, and Teyana Taylor win the award for best picture for “One Battle After Another” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nMichael B. Jordan, left, and Autumn Durald Arkapaw, winner of the award for cinematography for “Sinners,” pose in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nSean Penn wins the award for best performance by an actor in a supporting role for “One Battle After Another” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nMichael B. Jordan accepts the award for actor in a leading role for “Sinners” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. Adrien Brody looks on from right.(AP Photo/Chris Pizzello)\nAnne Hathaway presents the award for best costume design to Kate Hawley for “Frankenstein” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nAmy Madigan, winner of the award for actress in a supporting role for “Weapons,” poses in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nDancers perform during a tribute to “Sinners” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nChristone “Kingfish” Ingram, from left, Shaboozey, Miles Caton, Misty Copeland, Brittany Howard, and Raphael Saadiq perform a tribute to “Sinners” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nRyan Coogler accepts the award for writing (original screenplay) for “Sinners” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. Robert Downey Jr., second right, and Chris Evans looks on from right.(AP Photo/Chris Pizzello)\nAutumn Durald Arkapaw, winner of the award for cinematography for “Sinners,” poses in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nCORRECTS SPELLING OF MICHELE- Billy Crystal presents a tribute about Rob Reiner and Michele Singer Reiner during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nCassandra Kulukundis, winner of the award for casting for “One Battle After Another,” attends the Governors Ball after the Oscars on Sunday, March 15, 2026, in Los Angeles. (AP Photo/John Locher)\nKylie Jenner, left, and Timothee Chalamet appear in the audience before the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nRadovan Sibrt, from left, Alzbeta Karaskova, David Borenstein, and Pavel Talankin, winners of the award for documentary feature film for “Mr. Nobody Against Putin,” pose in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nAutumn Durald Arkapaw accepts the award for cinematography for “Sinners” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. Demi Moore looks on from right. (AP Photo/Chris Pizzello)\nRei Ami, from left, EJAE, and Audrey Nuna perform ‘Golden’ from “K-Pop Demon Hunters” during the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (AP Photo/Chris Pizzello)\nMaggie Kang, from left, Chris Appelhans, and Michelle L.M. Wong, winners of the award for animated feature film for “K-pop Demon Hunters,” pose in the press room at the Oscars on Sunday, March 15, 2026, at the Dolby Theatre in Los Angeles. (Photo by Jordan Strauss/Invision/AP)\nRobert Downey Jr., right, congratulates Ryan Coogler for winning the award for writing (or",
+            "chars": 8427,
+            "truncated": true,
+            "seconds": 1.92
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.reuters.com/business/media-telecom/oscars-top-prize-up-grabs-unease-hangs-over-hollywood-2026-03-15/",
+            "error": "HTTP 401",
+            "seconds": 0.12
+          },
+          {
+            "url": "https://www.reuters.com/lifestyle/oscars-2026-winners-list-sinners-one-battle-after-another-sweep-2026-03-16/",
+            "error": "HTTP 401",
+            "seconds": 0.12
+          },
+          {
+            "url": "https://www.reuters.com/ar/pictures/33U337CHMBL43N4TFAAXAHZXSM-2026-03-16/",
+            "error": "HTTP 401",
+            "seconds": 0.13
+          },
+          {
+            "url": "https://www.reutersconnect.com/item/2026-in-reuters-pictures/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01SUFJDMkY1S0FHR01GWQ?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY1S0FHR01GWQ&position=1",
+            "error": "HTTP 401",
+            "seconds": 0.09
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "“One Battle After Another” won Best Picture at the 2026 Academy Awards [1].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+            "quote": "“One Battle After Another” won several awards at Sunday’s Oscars, including best picture, director and the first-ever casting award.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 6.3,
+          "llm_calls": 2,
+          "input_tokens": 5399,
+          "output_tokens": 93,
+          "searches": 1,
+          "cost_usd": 0.012728
+        },
+        "fetch": {
+          "seconds": 1.9,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 2.6,
+          "llm_calls": 1,
+          "input_tokens": 3857,
+          "output_tokens": 75,
+          "searches": 0,
+          "cost_usd": 0.008464
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "“One Battle After Another” won Best Picture at the 2026 Academy Awards [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+        "quote": "“One Battle After Another” won several awards at Sunday’s Oscars, including best picture, director and the first-ever casting award.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+    "https://apnews.com/live/oscars-2026-updates",
+    "https://apnews.com/photo-gallery/oscars-2026-photos-show-winners-b7a282bb3ae1f156d0f6adc298336636"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 18653,
+    "cached_input_tokens": 4224,
+    "output_tokens": 242,
+    "llm_calls": 5,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 3,
+    "cost_usd": 0.0337,
+    "summary": "~$0.03370 (18,653 in / 242 out tokens, 5 LLM calls, 2 searches, 3 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 54.8,
+    "fetch": 1.9,
+    "answer": 2.6,
+    "total": 59.3
+  },
+  "stages": {
+    "search": {
+      "seconds": 54.8,
+      "llm_calls": 4,
+      "input_tokens": 14796,
+      "output_tokens": 167,
+      "searches": 2,
+      "cost_usd": 0.025236
+    },
+    "fetch": {
+      "seconds": 1.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 2.6,
+      "llm_calls": 1,
+      "input_tokens": 3857,
+      "output_tokens": 75,
+      "searches": 0,
+      "cost_usd": 0.008464
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site:oscars.org 2026 Oscars best picture winner",
+      "2026 Oscars Best Picture winner March 2026 Reuters AP"
+    ],
+    "urls_fetched": [
+      "https://apnews.com/article/2026-oscars-winners-list-5d9f5670eda0440276377a5f6c8b60b9",
+      "https://apnews.com/live/oscars-2026-updates",
+      "https://apnews.com/photo-gallery/oscars-2026-photos-show-winners-b7a282bb3ae1f156d0f6adc298336636"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.oscars.org/oscars/ceremonies/2026",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.oscars.org/",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.oscars.org/oscars",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.oscars.org/oscars/ceremonies/1958",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://press.oscars.org/news/academy-reveals-2026-student-academy-awardr-winners",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://awardsdatabase.oscars.org/",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.oscars.org/oscars/ceremonies/1940",
+        "error": "HTTP 403 (simulated)"
+      },
+      {
+        "url": "https://www.reuters.com/business/media-telecom/oscars-top-prize-up-grabs-unease-hangs-over-hollywood-2026-03-15/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/lifestyle/oscars-2026-winners-list-sinners-one-battle-after-another-sweep-2026-03-16/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reuters.com/ar/pictures/33U337CHMBL43N4TFAAXAHZXSM-2026-03-16/",
+        "error": "HTTP 401"
+      },
+      {
+        "url": "https://www.reutersconnect.com/item/2026-in-reuters-pictures/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01SUFJDMkY1S0FHR01GWQ?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkY1S0FHR01GWQ&position=1",
+        "error": "HTTP 401"
+      }
+    ],
+    "rounds": 2,
+    "critic_verdicts": [],
+    "answer": "“One Battle After Another” won Best Picture at the 2026 Academy Awards [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.0337,
+    "total_seconds": 59.3
+  }
+}

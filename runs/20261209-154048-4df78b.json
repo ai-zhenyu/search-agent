@@ -1,0 +1,818 @@
+{
+  "run_id": "20261209-154048-4df78b",
+  "started_at": "2026-12-09T15:40:48",
+  "question": "Who won the 2026 FIFA World Cup final, and what was the score?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-154048",
+    "qid": "q02"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "2026 FIFA World Cup final winner score date final match result"
+        ],
+        "candidates": [
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 1,
+            "title": "FIFA World Cup 2026 - Live Scores & Match Results",
+            "url": "https://www.tsn.ca/soccer/fifa-world-cup/scores/",
+            "snippet": "FIFA World Cup Scores. Choose a team. All Teams, Argentina, Spain. FT-AET. Final. Spain. ESP. 2-1-01; Argentina. ARG. 3-0-00. Must See: Top 5 Goals from ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 6,
+            "title": "World Cup 2026 Results & Final Scores - OddsCalendar",
+            "url": "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+            "snippet": "The last listed result is Spain 1-0 Argentina on 19 July 2026, with Spain taking the win. Each result links into the match page for lineups, ...",
+            "date": "Aug 8, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 7,
+            "title": "World Cup 2026 Fixtures & Results - Football Scores",
+            "url": "https://www.tntsports.co.uk/football/world-cup/2026/calendar-results.shtml",
+            "snippet": "Find the latest World Cup 2026 scores and fixtures here. TNT Sports brings you live match updates and real-time World Cup 2026 results. previous winners. Find ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 3,
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "snippet": "Messi scored twice and the team won 2–0. Argentina finished atop the group with nine points after a 3–1 win against World Cup debutants Jordan on June 27 in ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 5,
+            "title": "Who Won the Last World Cup?",
+            "url": "https://blog.wego.com/who-won-the-last-world-cup/",
+            "snippet": "How Argentina have started their 2026 title defence ... Argentina opened with a 3-0 win over Algeria on 16 June in Kansas City. Messi scored all ...",
+            "date": "Jun 17, 2026"
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 1,
+            "title": "FIFA World Cup 2026 - Live Scores & Match Results",
+            "url": "https://www.tsn.ca/soccer/fifa-world-cup/scores/",
+            "snippet": "FIFA World Cup Scores. Choose a team. All Teams, Argentina, Spain. FT-AET. Final. Spain. ESP. 2-1-01; Argentina. ARG. 3-0-00. Must See: Top 5 Goals from ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 2,
+            "title": "2026 FIFA World Cup Full Time Results",
+            "url": "https://www.facebook.com/groups/557760688437161/posts/1994907488055800/",
+            "snippet": "Round of 16 Results 🇫🇷 France 1–0 Paraguay 🇲🇦 Morocco 3–0 Canada 🇳🇴 Norway 2–1 Brazil 🏴 England 3–2 Mexico 🇪🇸 Spain 1–0 Portugal 🇧🇪 Belgium 4–1 ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 3,
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "snippet": "Messi scored twice and the team won 2–0. Argentina finished atop the group with nine points after a 3–1 win against World Cup debutants Jordan on June 27 in ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 4,
+            "title": "FIFA World Cup 2026 Results June 19 2026",
+            "url": "https://www.facebook.com/fb-answers/fifa-world-cup-2026-results-june-19-2026/",
+            "snippet": "On Friday June 19, 2026, Brazil beating Haiti 3-0, Morocco edging Scotland 1-0, the USA defeating Australia 2-0, and Paraguay topping Turkey 1-0.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 5,
+            "title": "Who Won the Last World Cup?",
+            "url": "https://blog.wego.com/who-won-the-last-world-cup/",
+            "snippet": "How Argentina have started their 2026 title defence ... Argentina opened with a 3-0 win over Algeria on 16 June in Kansas City. Messi scored all ...",
+            "date": "Jun 17, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 6,
+            "title": "World Cup 2026 Results & Final Scores - OddsCalendar",
+            "url": "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+            "snippet": "The last listed result is Spain 1-0 Argentina on 19 July 2026, with Spain taking the win. Each result links into the match page for lineups, ...",
+            "date": "Aug 8, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 7,
+            "title": "World Cup 2026 Fixtures & Results - Football Scores",
+            "url": "https://www.tntsports.co.uk/football/world-cup/2026/calendar-results.shtml",
+            "snippet": "Find the latest World Cup 2026 scores and fixtures here. TNT Sports brings you live match updates and real-time World Cup 2026 results. previous winners. Find ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score date final match result",
+            "rank": 8,
+            "title": "2026 World Cup Final Match",
+            "url": "https://www.facebook.com/fb-answers/2026-world-cup-final-match/",
+            "snippet": "Spain beat defending champions Argentina 1-0 after extra time in a reported final, with Ferran Torres scoring the winner.",
+            "date": null
+          }
+        ],
+        "notes": "These results report 2026 final scores, with TSN and OddsCalendar indicating Spain won; the tournament dates are in the future relative to today, so these listings may be speculative or erroneous.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2026 FIFA World Cup final winner score date final match result\"}",
+            "result_preview": "[R1] FIFA World Cup 2026 - Live Scores & Match Results | tsn.ca\n     FIFA World Cup Scores. Choose a team. All Teams, Argentina, Spain. FT-AET. Final. Spain. ESP. 2-1-01; Argentina. ARG. 3-0-00. Must "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.tsn.ca/soccer/fifa-world-cup/scores/",
+            "title": "FIFA World Cup 2026 - Live Scores & Match Results - TSN",
+            "text": "Skip to main content\nSections\nSections\nNHL\nNFL\nNBA\nWorld Juniors\nNCAA\nCFL\nMLB\nScores\nWatch\nSubscribe\nScores\nLive\nSign In\nSearch\nSign In\nLive\nSearch\nSearch\nSubscribe\nWatch\nListen\nBetting\nBardown\nScores\nShow NHL sub sections\nNHL\nNHL\nVideo\nScores\nSchedule\nPlayoff Bracket\nDraft Lottery Simulator\nStandings\nLeaders\nStatistics\nTeams\nTradecentre\nFutures\nTrade Tracker\nDraftcentre\nSigning Tracker\nShow NBA sub sections\nNBA\nNBA\nVideo\nScores\nSchedule\nStandings\nLeaders\nStatistics\nFutures\nTeams\nShow CFL sub sections\nCFL\nCFL\nVideo\nScores\nSchedule\nStandings\nLeaders\nStatistics\nFutures\nTeams\nDraft\nCFL on TSN\nShow MLB sub sections\nMLB\nMLB\nVideo\nScores\nSchedule\nStandings\nLeaders\nStatistics\nInjuries\nFutures\nTeams\nTrade Tracker\nFree Agent Tracker\nMLB on TSN\nShow F1 sub sections\nF1\nF1\nVideo\nResults\nSchedule\nRaceCentre\nF1 on TSN\nStandings\nShow Golf sub sections\nGolf\nGolf\nVideo\nGolf on TSN\nMultiplex\nPGA TOUR\nGolfcentre\nLPGA\nChampions\nEuropean Tour\nKorn Ferry Tour\nRyder Cup\nPresidents Cup\nGolf Gear\nShow NFL sub sections\nNFL\nNFL\nVideo\nScores\nSchedule\nStandings\nLeaders\nStatistics\nFutures\nTeams\nDraft\nInjuries\nNFL on TSN\nShow WNBA sub sections\nWNBA\nWNBA\nVideo\nScores\nSchedule\nStandings\nStatistics\nWNBA on TSN\nShow Curling sub sections\nCurling\nCurling\nVideo\nBrier\nScotties\nShow Soccer sub sections\nSoccer\nSoccer\nVideo\nMLS\nEPL\nBundesliga\nLa Liga\nSerie A\nLigue 1\nChampions League\nNSL\nCopa America\nEuro\nShow Tennis sub sections\nTennis\nTennis\nVideo\nBracket\nMultiplex\nATP\nWTA\nShow NCAA sub sections\nNCAA\nNCAA\nVideo\nNCAA Football\nNCAA Basketball\nNCAA Football on TSN\nNCAA Hockey\nShow Olympics sub sections\nOlympics\nOlympics\nMilano Cortina 2026 on TSN Schedule\nWinter Olympics Medal Table\nMens Hockey Scores & Standings\nWomens Hockey Scores & Standings\nShow Motorsports sub sections\nMotorsports\nMotorsports\nVideo\nNASCAR\nIndyCar\nMultiplex\nShow Hockey Canada sub sections\nHockey Canada\nHockey Canada\nVideo\nIIHF Mens Worlds\nIIHF Womens Worlds\nCanadian Hockey on TSN\nShow World Juniors sub sections\nWorld Juniors\nWorld Juniors\nVideo\nScores\nSchedule\nStandings\nStatistics\nShow PWHL sub sections\nPWHL\nPWHL\nVideo\nSchedule\nStandings\nShow NLL sub sections\nNLL\nNLL\nNLL on TSN\nVideo\nSchedule\nStandings\nShow CHL sub sections\nCHL\nCHL\nVideo\nMemorial Cup Schedule\nMemorial Cup Standings\nOHL\nWHL\nQMJHL\nShow AHL sub sections\nAHL\nAHL\nSchedule\nStandings\nShow Other Sports sub sections\nOther Sports\nOther Sports\nMMA\nRugby\nU Sports\nEsports\nLacrosse\nWrestling\nSkiing\nHorse Racing\nBoxing\nFigure Skating\nCycling\nGOAT of GOATs\nSC with Jay Onrait\nOverDrive\nThat's Hockey\nWomen in Sport\nBlack Excellence\nIndigenous People in Sport\nHelp\nBell Media Terms & Conditions\nOpens in new window\nFIFA World Cup\nVideo\nSchedule\nScores\nWC Bracket\nFIFA World Cup on TSN Broadcast Schedule\nStandings\nStatistics\nFutures\nTeams\nQualifying\nUEFA Scores\nUEFA Standings\nCONCACAF Scores\nCONCACAF Standings\nCONMEBOL Scores\nCONMEBOL Standings\nADVERTISEMENT",
+            "chars": 2882,
+            "truncated": false,
+            "seconds": 1.27
+          },
+          {
+            "url": "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+            "title": "World Cup 2026 Results & Final Scores | OddsCalendar",
+            "text": "World Cup 2026Results\nInternational\nLoading results…\nWorld Cup 2026 results\nFinal scores, completed matches, and match links.\nLast updated:\nWorld Cup 2026 results archive the completed FIFA World Cup finals with final scores, all match results, completed scorelines, match dates and links into each match page. There are 20 completed matches available here. This World Cup results archive keeps the final scores together for historical lookup.\nWorld Cup 2026 results are organized around final World Cup scores, all match results, completed scorelines and match dates from the finished tournament. This archive keeps each final score and match link together after the finals have been completed.\nFinal World Cup scores from the completed tournament include Spain 1-0 Argentina on 19 July 2026, France 4-6 England on 18 July 2026, England 1-2 Argentina on 15 July 2026, France 0-2 Spain on 14 July 2026, and Argentina 3-1 Switzerland on 12 July 2026. The last listed result is Spain 1-0 Argentina on 19 July 2026, with Spain taking the win. Each result links into the match page for lineups, stats, timelines, and the detail behind the score.\nThe completed World Cup matches shown here cover fixtures from 3 July 2026 to 19 July 2026 across 20 teams. This finished-tournament archive keeps final scores, all results, scorelines and match links together after every listed game has been played.\nAcross these completed matches, teams have scored 61 goals, with 8 home wins, 10 away wins, and 2 draws. The highest-scoring listed match is France 4-6 England on 18 July 2026, with 10 total goals.",
+            "chars": 1590,
+            "truncated": false,
+            "seconds": 1.66
+          },
+          {
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "text": "2026 FIFA World Cup final\nThe 2026 FIFA World Cup final will be the final match of the 2026 World Cup, the 23rd edition of FIFA's competition for men's national soccer teams. The match is scheduled to be played on July 19, 2026, and contested by European champions Spain, and South American and defending world champions Argentina. The final will be hosted at MetLife Stadium in East Rutherford, New Jersey, near New York City in the United States. The match will feature the first halftime show in a World Cup final.\nBackground\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe 2026 FIFA World Cup is the 23rd edition of the World Cup, the premier soccer competition for men's national teams organized by FIFA. It is being hosted from June 11 to July 19 in Canada, Mexico, and the United States with 48 participating teams, the largest field in the tournament's history.[᱑][᱒] The three host nations automatically qualified, and 206 teams competed for the remaining 45 slots through qualification tournaments organized by the six continental confederations between September 2023 and March 2026.[᱓][᱔] In the tournament proper, the teams were divided into twelve groups of four each with each team playing each other one in a round-robin format. The top two teams from each group, along with the eight highest-ranked teams who finished third in their groups, advanced to the knockout stage, where all matches were single-elimination.[᱕][᱖]\nSpain have won the title once before in their only appearance as finalists, defeating the Netherlands in the 2010 final in Johannesburg, South Africa.[᱗] They enter the final on a streak of 37 matches without a defeat in regulation time—tied with Italy for the longest in the history of men's international soccer—and won the 2024 European Championship.[᱘] Argentina are the defending champions from the 2022 World Cup in Qatar. Tt was their third title, after previous victories in 1978 and 1986; Argentina has also finished as runners-up three times, in 1930, 1990 and 2014.[᱙] The team are also the reigning Copa América champions, having won their 16th title in 2024.[᱑᱐] Spain and Argentina have played each other fourteen times since 1952, with both teams winning six matches. They have met once at the World Cup, in the group stage of the 1966 FIFA World Cup, which Argentina won 2–1. Their most recent meeting was a friendly match in Madrid on March 27, 2018, which Spain won 6–1.[᱑᱑]\nThe 2026 final will be the first in World Cup history to feature two reigning continental champions and will feature the top two teams in the FIFA World Ranking.[᱑᱒] As continental champions, Spain and Argentina were expected to meet at the 2026 Finalissima in Qatar until the match was canceled due to the Iran war and an inability to agree on a new venue.[᱑᱓][᱑᱔] The 2026 final is also the second to be between two countries that are predominanetly Spanish-speaking, after Uruguay and Argentina contested the inaugural 1930 final.[᱑᱕] The match ball is the Adidas Trionda Final, a variant of the tournament's ball that was also used in the semifinals and third-place match. It was announced on July 6, 2026, and shares the same technical specifications as the normal Trionda but has a special design with a gold, black, and red color scheme.[᱑᱖][᱑᱗]\nVenue\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe host of the final was announced in February 2024 as MetLife Stadium, temporarily known as New York New Jersey Stadium,[᱑᱘][᱑᱙] in East Rutherford, New Jersey, 5 miles (8.0 km) west of New York City.[᱒᱐][᱒᱑] The announcement was originally anticipated for late 2023, but was delayed amid planning difficulties.[᱒᱒] MetLife Stadium, previously known as New Meadowlands Stadium until 2011, opened in 2010 and has a listed capacity of 82,500 seats.[᱒᱓][᱒᱔] It has primarily been used by the New York Giants and New York Jets of the National Football League (NFL) and had previously hosted Super Bowl XLVIII in 2014,[᱒᱔] the Copa América Centenario final in 2016,[᱒᱕] and 2025 FIFA Club World Cup final.[᱒᱖] The stadium also hosted seven other matches, including five group stage matches, a round of 32 match, and a round of 16 match.[᱒᱗]\nIn January 2024, the New Jersey Sports and Exposition Authority announced plans to widen the MetLife Stadium field to FIFA's standard size by removing 1,740 seats in the corners.[᱒᱘] Construction began the following month and was divided into two phases, completed in May 2024 and May 2025 during the NFL offseason;[᱒᱙] several sections of removable bleacher seating were then installed for NFL games.[᱓᱐][᱓᱑] In May 2026, a temporary Bermuda grass surface, sourced from North Carolina, was laid over the stadium's normal artificial turf for use during the tournament.[᱓᱒] It was later criticized by players and media as being too dry or having visible worn patches.[᱓᱓][᱓᱔]\nDuring the tournament, the Meadowlands Rail Line, a shuttle train with no regular service,[᱓᱕] and a new $35 million busway were planned to be used to transport attendees from the nearest transit hub at Secaucus Junction.[᱒᱑][᱓᱖] In April 2026, NJ Transit, the operator of the Meadowlands Rail Line, announced its intention to issue $150 tickets for the train service, with dedicated queues at New York Penn Station, and $80 fares for express buses. These costs, higher than normal $12.90 train fare for MetLife Stadium services, were announced to offset the $48 million cost of providing event service and security that was not subsidized by FIFA and other grants.[᱓᱗][᱓᱘] In May 2026, NJ Transit announced that sponsorships and other funds raised would allow train fares to be cut to $105 and later $98.[᱓᱙][᱔᱐]\nHost selection\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe United 2026 bid—composed of the United States, Mexico, and Canada—was chosen to host the 2026 World Cup by FIFA during the 68th FIFA Congress on June 13, 2018. The bid planned to use 16 host cities spread across the three countries, with all matches from the quarterfinals onward played in the United States.[᱔᱑][᱔᱒] The venue for t",
+            "chars": 32827,
+            "truncated": true,
+            "seconds": 1.89
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.tntsports.co.uk/football/world-cup/2026/calendar-results.shtml",
+            "error": "HTTP 403",
+            "seconds": 0.06
+          },
+          {
+            "url": "https://blog.wego.com/who-won-the-last-world-cup/",
+            "error": "HTTP 520",
+            "seconds": 0.28
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "Spain won the final, defeating Argentina 1–0 [2].",
+        "citations": [
+          {
+            "source": 2,
+            "url": "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+            "quote": "The last listed result is Spain 1-0 Argentina on 19 July 2026, with Spain taking the win.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "insufficient",
+        "missing": "Confirmation that Spain–Argentina was the 2026 World Cup final and that its official result was 1–0; the cited quote only describes the site's last listed result.",
+        "suggested_queries": [
+          "site.fifa.com 2026 World Cup final result winner score"
+        ],
+        "reason": "The sole cited quote does not establish that the listed match was the final, so it does not fully support the answer's key claim.",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 5.7,
+          "llm_calls": 2,
+          "input_tokens": 1000,
+          "output_tokens": 88,
+          "searches": 1,
+          "cost_usd": 0.00388
+        },
+        "fetch": {
+          "seconds": 1.9,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 2.0,
+          "llm_calls": 1,
+          "input_tokens": 3400,
+          "output_tokens": 69,
+          "searches": 0,
+          "cost_usd": 0.00749
+        },
+        "critic": {
+          "seconds": 5.8,
+          "llm_calls": 1,
+          "input_tokens": 4854,
+          "output_tokens": 149,
+          "searches": 0,
+          "cost_usd": 0.011198
+        }
+      }
+    },
+    {
+      "number": 2,
+      "search": {
+        "queries": [
+          "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+          "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+          "2026 FIFA World Cup final Spain Argentina result 1-0 match report"
+        ],
+        "candidates": [
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 2,
+            "title": "Spain 1-0 Argentina | World Cup 2026 report and highlights",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "snippet": "Spain have become world champions for the second time in their history, Luis de la Fuente's men beating Argentina 1-0 in Sunday's FIFA World Cup ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 4,
+            "title": "Spain complete unprecedented global double as new milestones on ...",
+            "url": "https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+            "snippet": "The FIFA World Cup 2026™ reached a historic conclusion as Spain defeated Argentina 1-0 after extra time in New York New Jersey to lift the most ...",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 1,
+            "title": "Spain 1-0 Argentina (Jul 19, 2026) Final Score",
+            "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+            "snippet": "IT'S FULL TIME HERE AT NEW YORK NEW JERSEY STADIUM AND SPAIN ARE CROWNED WORLD CUP CHAMPIONS AFTER A 1-0 WIN OVER ARGENTINA IN THE 2026 FINAL!",
+            "date": null
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 6,
+            "title": "Spain is the 2026 World Cup champion, defeating Argentina for its 2nd title",
+            "url": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship",
+            "snippet": "EAST RUTHERFORD, N.J. — Spain has won the FIFA World Cup with a 1-0 extra-time win over Argentina, bringing to a close North America's first ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 3,
+            "title": "Spain defeat Argentina to win World Cup title",
+            "url": "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+            "snippet": "Spain are 2026 FIFA World Cup champions, dethroning Argentina, 1-0, in extra time in Sunday's final at New York/New Jersey Stadium.",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 8,
+            "title": "Spain reign supreme in FIFA World Cup 2026 with extra-time goal from Ferran Torres giving them a 1-0 victory over Lionel Messi's Argentina in final: As it happened! - Olympics.com",
+            "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-final-score-lineups-live-updates",
+            "snippet": "Spain reign supreme in FIFA World Cup 2026 with extra-time goal from Ferran Torres giving them a 1-0 victory over Lionel Messi's Argentina in ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 4,
+            "title": "Spain wins 2026 FIFA World Cup with grueling 1-0 victory over Argentina",
+            "url": "https://sports.yahoo.com/articles/2026-fifa-world-cup-final-162917614.html",
+            "snippet": "Spain wins 2026 FIFA World Cup with grueling 1-0 victory over Argentina ... It took 106 minutes for Ferran Torres to score the first and only goal ...",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 5,
+            "title": "Ferran Torres scores in extra time vs. Argentina to win Spain World Cup",
+            "url": "https://www.espn.com/soccer/report/_/gameId/760517",
+            "snippet": "Super sub Ferran Torres fired Spain to their second men's World Cup triumph as what may be Lionel Messi's last dance ended in 10-man ...",
+            "date": "Jul 19, 2026"
+          }
+        ],
+        "selected_count": 6,
+        "all_results": [
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 1,
+            "title": "Spain 1-0 Argentina (Jul 19, 2026) Final Score",
+            "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+            "snippet": "IT'S FULL TIME HERE AT NEW YORK NEW JERSEY STADIUM AND SPAIN ARE CROWNED WORLD CUP CHAMPIONS AFTER A 1-0 WIN OVER ARGENTINA IN THE 2026 FINAL!",
+            "date": null
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 2,
+            "title": "Spain 1-0 Argentina | World Cup 2026 report and highlights",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "snippet": "Spain have become world champions for the second time in their history, Luis de la Fuente's men beating Argentina 1-0 in Sunday's FIFA World Cup ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 3,
+            "title": "Spain defeat Argentina to win World Cup title",
+            "url": "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+            "snippet": "Spain are 2026 FIFA World Cup champions, dethroning Argentina, 1-0, in extra time in Sunday's final at New York/New Jersey Stadium.",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 4,
+            "title": "Spain wins 2026 FIFA World Cup with grueling 1-0 victory over Argentina",
+            "url": "https://sports.yahoo.com/articles/2026-fifa-world-cup-final-162917614.html",
+            "snippet": "Spain wins 2026 FIFA World Cup with grueling 1-0 victory over Argentina ... It took 106 minutes for Ferran Torres to score the first and only goal ...",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 5,
+            "title": "Ferran Torres scores in extra time vs. Argentina to win Spain World Cup",
+            "url": "https://www.espn.com/soccer/report/_/gameId/760517",
+            "snippet": "Super sub Ferran Torres fired Spain to their second men's World Cup triumph as what may be Lionel Messi's last dance ended in 10-man ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 6,
+            "title": "Spain is the 2026 World Cup champion, defeating Argentina for its 2nd title",
+            "url": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship",
+            "snippet": "EAST RUTHERFORD, N.J. — Spain has won the FIFA World Cup with a 1-0 extra-time win over Argentina, bringing to a close North America's first ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 7,
+            "title": "Spain vs Argentina Highlights  2026 FIFA World Cup™ | Final",
+            "url": "https://www.foxsports.com/watch/fmc-67e7kyzw2b6ebtqg",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+            "rank": 8,
+            "title": "Spain reign supreme in FIFA World Cup 2026 with extra-time goal from Ferran Torres giving them a 1-0 victory over Lionel Messi's Argentina in final: As it happened! - Olympics.com",
+            "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-final-score-lineups-live-updates",
+            "snippet": "Spain reign supreme in FIFA World Cup 2026 with extra-time goal from Ferran Torres giving them a 1-0 victory over Lionel Messi's Argentina in ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 1,
+            "title": "FIFA World Cup 2026™ Final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final",
+            "snippet": "Relive some of the best photos from Spain's dramatic FIFA World Cup final victory over Argentina. Read more · SpotlightThe World Cup 2026 final in photos.",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 2,
+            "title": "Spain 1-0 Argentina | World Cup 2026 report and highlights",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "snippet": "Spain v Argentina | Final | FIFA World Cup 2026™ | HighlightsSpain v ... Spain 1-0 ArgentinaSpain 1-0 Argentina. Spain goal: Torres (106).",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 3,
+            "title": "Spain v Argentina in stats | FIFA World Cup 2026 final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-statistics",
+            "snippet": "Lionel Messi and Lamine Yamal feature as we outline the statistics behind Spain and Argentina's respective paths to the FIFA World Cup 2026™ ...",
+            "date": "Jul 18, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 4,
+            "title": "Spain complete unprecedented global double as new milestones on ...",
+            "url": "https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+            "snippet": "The FIFA World Cup 2026™ reached a historic conclusion as Spain defeated Argentina 1-0 after extra time in New York New Jersey to lift the most ...",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 5,
+            "title": "FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+            "snippet": "Find out the route Spain took before winning the FIFA World Cup final against Argentina on 19 July, 2026.Find out the route Spain took before winning the FIFA ...",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 6,
+            "title": "Spain v Argentina: history and head-to-record between the two World Cup ...",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-history-head-to-head",
+            "snippet": "A look at the head-to-head record of Spain and Argentina as the two sides prepare to meet in the FIFA World Cup 2026 final. ... Spain 1-0 ...",
+            "date": "Jul 15, 2026"
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 7,
+            "title": "Spain | Squad, Fixtures & News | FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/teams/spain/fixtures",
+            "snippet": "Final · New York/New Jersey Stadium. 19/07/2026. Spain. Argentina · 1 ; Semi-final · Dallas Stadium. 14/07/2026. France. Spain · 0 ; Quarter-final · Los Angeles ...",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+            "rank": 8,
+            "title": "Spain World Cup history, records and 2026 results",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-team-profile-history",
+            "snippet": "The Azzurri prevailed 1-0 and went on to be crowned world champions. ... Spain v Argentina | Final | FIFA World Cup 2026™ | HighlightsSpain v ...",
+            "date": "Jul 16, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 1,
+            "title": "Spain's persistence pays off to win 2026 World Cup as Messi, Argentina exit quietly",
+            "url": "https://www.espn.ph/football/story/_/id/49402253/world-cup-spain-win-lionel-messi-argentina-reaction-analysis-ferran-torres",
+            "snippet": "Ferran Torres' goal early in the second period of extra time was enough as Spain secured their second World Cup with a 1-0 win at New York/New ...",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 2,
+            "title": "Argentina ultimately fell to Spain 1-0. MORE BELOW ⬇️",
+            "url": "https://www.facebook.com/Fox4DFW/posts/argentina-ultimately-fell-to-spain-1-0-more-below-%EF%B8%8F/1500566392119418/",
+            "snippet": "Argentina ultimately fell to Spain 1-0. MORE BELOW ⬇️",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 3,
+            "title": "Spain wins the World Cup by beating Argentina 1-0 on Ferran Torres' goal in extra time",
+            "url": "https://www.facebook.com/14news/posts/world-cup-final-spain-wins-the-world-cup-by-beating-argentina-1-0-on-ferran-torr/1374620898138904/",
+            "snippet": "Spain defeated Argentina 1–0 after extra time in the final, with Ferran Torres scoring the winning goal in the 106th minute! ⚽ FIFA ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 4,
+            "title": "Spain conquered Argentina 1-0 in extra minutes in World Cup final",
+            "url": "https://sports.yahoo.com/articles/spain-conquered-argentina-1-0-034024743.html",
+            "snippet": "Spain is now the new FIFA World Cup champion after defeating reigning champion Argentina 1-0. Spain's goal came from forward Ferran Torres' in ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 5,
+            "title": "Spain 1-0 Argentina: 2026 FIFA World Cup Final Drama After Extra Time | Mags Tribune ...",
+            "url": "https://www.facebook.com/magstribunemediaplatform/videos/as-spain-defeated-argentina-1-0-after-extra-time-to-win-the-2026-fifa-world-cup/1066999389123507/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 6,
+            "title": "How a young and cohesive Spain took down Lionel Messi's Argentina",
+            "url": "https://www.aljazeera.com/sports/2026/7/20/how-a-young-and-cohesive-spain-took-down-lionel-messis-argentina",
+            "snippet": "Argentina 1-0 in extra time to win 2026 World Cup Ferran Torres scores the only goal of the game as Spain win their second World Cup.",
+            "date": "Jul 20, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final Spain Argentina result 1-0 match report",
+            "rank": 7,
+            "title": "WORLD CUP FINAL: Spain wins the World Cup by beating Argentina 1-0 on Ferran Torres' goal in extra time.",
+            "url": "https://www.facebook.com/ky3news/posts/world-cup-final-spain-wins-the-world-cup-by-beating-argentina-1-0-on-ferran-torr/1566354545540219/",
+            "snippet": "Ferran Torres scored the decisive extra-time goal as Spain defeated Argentina 1-0 in the World Cup final Sunday, securing the nation's second ...",
+            "date": null
+          }
+        ],
+        "notes": "FIFA's match report and official recap explicitly confirm that Spain defeated Argentina 1–0 after extra time in the 2026 World Cup final, with independent match reports corroborating the result.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"Spain Argentina 1-0 2026 FIFA World Cup final official result\"}",
+            "result_preview": "[R1] Spain 1-0 Argentina (Jul 19, 2026) Final Score | espn.com\n     IT'S FULL TIME HERE AT NEW YORK NEW JERSEY STADIUM AND SPAIN ARE CROWNED WORLD CUP CHAMPIONS AFTER A 1-0 WIN OVER ARGENTINA IN THE 2"
+          },
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"site:fifa.com \\\"Spain\\\" \\\"Argentina\\\" \\\"2026\\\" final World Cup 1-0\"}",
+            "result_preview": "[R9] FIFA World Cup 2026™ Final | fifa.com\n     Relive some of the best photos from Spain's dramatic FIFA World Cup final victory over Argentina. Read more · SpotlightThe World Cup 2026 final in photo"
+          },
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"2026 FIFA World Cup final Spain Argentina result 1-0 match report\"}",
+            "result_preview": "[R16] Spain's persistence pays off to win 2026 World Cup as Messi, Argentina exit quietly | espn.ph (Jul 20, 2026)\n     Ferran Torres' goal early in the second period of extra time was enough as Spain"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+            "title": "Spain complete unprecedented global double as new milestones on the pitch define historic FIFA World Cup 2026™ finale",
+            "text": "- Spain become the first nation to simultaneously hold FIFA’s flagship men’s and women’s world titles\n- Luis de la Fuente becomes the oldest coach to win the FIFA World Cup™; Lionel Messi extends his all-time appearance record to 34 FIFA World Cup™ matches\n- Unai Simón records seven clean sheets, the most by a goalkeeper in a single FIFA World Cup™\nThe FIFA World Cup 2026™ reached a historic conclusion as Spain defeated Argentina 1-0 after extra time in New York New Jersey to lift the most coveted prize in world football and bring down the curtain on the biggest and most inclusive edition of the tournament ever staged.\nThe final delivered another unforgettable chapter in FIFA World Cup™ history, with the showpiece match requiring extra time for the fifth time in the last six editions.\nSpain’s victory secured their second FIFA World Cup™ title, following their triumph in 2010, and once again it was achieved through a 1-0 victory after extra time.\nThe tournament concluded after 104 matches featuring 1,039 players from 48 nations, with 308 goals scored at an average of 2.96 per game. Across six weeks of competition, fans witnessed extraordinary sporting drama, record attendances and remarkable individual and team achievements that reflected the global scale and quality of the FIFA World Cup 2026.\n“The FIFA World Cup 2026 will be remembered not only for its scale, but also for the physical intensity of the game, an increased worldwide competitive balance and top performances of some the world's biggest stars throughout the tournament,” said FIFA Chief of Global Football Development, Arsène Wenger.\n“With Spain crowned world champions and football’s greatest celebration now complete, the FIFA World Cup 2026 closes as a landmark edition that showcased the game’s global growth and enduring ability to inspire billions of girls and boys across every continent.”\nSpain’s triumph was built on one of the strongest defensive performances ever seen at a FIFA World Cup. La Roja conceded just one goal across eight matches, the fewest ever by a World Cup-winning team, while goalkeeper Unai Simón recorded seven clean sheets – the most by any goalkeeper in a single edition of the tournament.\nThe European champions also established a series of remarkable milestones. Having previously lifted the FIFA Women’s World Cup™ in 2023, Spain became the first nation to simultaneously hold FIFA’s flagship men’s and women’s world titles. Their total of 14 goals represented their highest-ever tally at a FIFA World Cup, while victory extended their unbeaten run in regular time to 38 matches.\nHead coach Luis de la Fuente also entered the history books, becoming the oldest coach ever to win the FIFA World Cup at 65 years and 28 days, surpassing the previous record held by Vicente del Bosque.\nSpain’s youthful generation continued to capture global attention. Nineteen-year-olds Lamine Yamal and Pau Cubarsí became only the fourth and fifth teenagers ever to appear in a FIFA World Cup final and joined an exclusive group whose members all ended their final appearance as champions: 17-year-old Pelé for Brazil in 1958, 18-year-old Giuseppe Bergomi for Italy in 1982 and 19-year-old Kylian Mbappé for France in 2018. With eight appearances each during the tournament, both Spanish players also set a new record for the most FIFA World Cup matches played before the age of 20.\nDespite defeat, Argentina once again demonstrated their enduring excellence on football’s greatest stage. The defending champions arrived in the final unbeaten in their previous 13 FIFA World Cup matches and added further chapters to an already remarkable international legacy.\nLionel Messi continued to rewrite football history by extending his all-time FIFA World Cup appearance record to 34 matches. At 39 years and 25 days old, he became the second-oldest player ever to appear in a FIFA World Cup final and the oldest outfield player in the match’s history. Team-mate Nicolás Otamendi, aged 38 years and 157 days on the day of the final match, also entered the record books as one of the oldest players ever to feature in the showpiece match.",
+            "chars": 4135,
+            "truncated": false,
+            "seconds": 1.86
+          },
+          {
+            "url": "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship",
+            "title": "Spain is the 2026 World Cup champion, defeating Argentina for its 2nd title",
+            "text": "Spain is the 2026 World Cup champion, defeating Argentina for its 2nd title\nSpain edges out Argentina to become the 2026 World Cup champion\nEAST RUTHERFORD, N.J. — Spain has won the FIFA World Cup with a 1-0 extra-time win over Argentina, bringing to a close North America's first time hosting the men's tournament in over three decades.\nIt is the Spanish men's team's second World Cup title, after winning their first in 2010. And for this squad, the win marked the 38th consecutive match without a loss, a run that includes their trophy in the 2024 European Championship.\nThey are the most dominant defensive team to win a World Cup; no champion before them had ever conceded only one goal en route to a title. And this Spain team did so with an extra game, as the new, expanded format of the tournament required its champion to play eight matches, a record.\nSpain's run to the title came through a wall of top-ten opponents: first a 1-0 win over No. 5 Portugal, then a 2-1 quarterfinal win over No. 9 Belgium, then a 2-0 win in the semifinal over No. 3 France, whose attack had looked unstoppable until then. Argentina had been the world's No. 1 team; with the win, Spain has moved into the top spot.\n\"I am very happy, I'm ecstatic. I'm flabbergasted. I can't believe it,\" said Spanish defender Pedro Porro. \"A few days are going to have to go by until I will be able to believe it.\"\nOn Sunday, Argentina's magic ran out as it attempted to become just the third country to win back-to-back men's World Cup titles. \"It really hurts in our soul not being able to take the trophy with us,\" said Argentina coach Lionel Scaloni after the match.\nSpain dominated possession all game, and its defense shut out Argentina almost completely — Argentina recorded zero shots and only two touches in Spain's box through halftime of extra time. Yet for the 90 minutes of regulation, Argentina's defense held firm, with Spain's crosses and attempts broken up by an Argentine shin or cleat or head, and goalkeeper Emiliano Martínez seemingly always in position to stop any shots that got through. (Martínez finished the game with 11 saves, the most ever recorded in a men's World Cup final.)\nThen, in stoppage time came the pivotal moment, when a tackle by Argentine midfielder Enzo Fernández on Spain's young star Pau Cubarsí flipped the young defender into the air and hard onto the ground. That earned Fernández his second yellow card of the game, after he received his first for dissent when he publicly disagreed with the referee.\nThe two yellows combined for a red card, sending Fernández off the field and forcing Argentina to play the 30 minutes of extra time with only ten men.\nAfter recording nearly a dozen shots on target, Spain finally broke through when forward Nico Williams took a cross into the box off his head, sending it back into the empty space in front of his teammate Ferran Torres, who knocked it in for the game's only goal.\nIn the end, Argentina superstar Lionel Messi could not do enough to push his team to victory.\nAt 39 years old, Messi's performance in this World Cup had been nothing short of unbelievable: His eight goals and four assists — including assists on both crucial late-game goals in the heart-stopping semifinal against England — was second only to France's Kylian Mbappé in the race for the Golden Boot award. (Mbappé scored twice in Saturday's bronze medal loss to England and finished the World Cup with 10 goals. He is now the all-time World Cup scoring leader with 22 goals)\nAsked before the game whether Sunday's final would be Messi's last time wearing the Argentina shirt, coach Lionel Scaloni smiled and shrugged. \"I wouldn't know what to tell you. I don't know, because he never stops surprising us,\" he said.\nWith the victory, Spain's football program extended its global dominance. The Spanish women are ranked number 1 and are the defending Women's World Cup champions. This is the first time a country has held both titles simultaneously.\nThe final day of a summer of World Cup fever in North America, the last of 104 matches in total, was a hot and sunny July day in East Rutherford, New Jersey, just outside New York City. On Sunday morning, fans — some in Messi jerseys and others draped in Spain flags — stood in line for bagels, sang on the subway and trains to the stadium, and packed into bars and watch parties, including a crowd of about 50,000 in Central Park.\nAt MetLife Stadium, where the get-in price for the game had reached five figures in the days leading up to the final, a crowd of 80,663 piled into the stands to watch the final. And they were treated to a World Cup first: a halftime show that lasted around 12 minutes, featuring Shakira, Burna Boy, BTS, Justin Bieber and Madonna.\nThe halftime show was a nod to American audiences and halftime spectacles like the Super Bowl, but it was controversial to many soccer fans: traditionally, halftime is 15 minutes. This one — between setup and music performances — lasted around 25 minutes. Sports fans have complained that it slows down the natural rhythm of the game; the more severe traditionalists say it's part of the trend to Americanize the game (along with hydration breaks, which effectively create four quarters, similarly to an NFL or NBA game.)\nNPR's Jasmine Garsd and Russell Lewis contributed reporting",
+            "chars": 5328,
+            "truncated": false,
+            "seconds": 0.38
+          },
+          {
+            "url": "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+            "title": "Spain defeat Argentina to win World Cup title | MLSSoccer.com",
+            "text": "Spain are 2026 FIFA World Cup champions, dethroning Argentina, 1-0, in extra time in Sunday's final at New York/New Jersey Stadium.\nLionel Messi and Argentina were vying to become just the third nation to win back-to-back World Cup titles, but instead it was Spain lifting their second overall trophy and first since 2010.\nFerran Torres scored the decisive goal in the 106th minute, taking a headed layoff from Nico Williams and blasting it past Argentina goalkeeper Emiliano Martinéz from just outside the six-yard box.\nIt was Spain's 20th shot, to Argentina's zero at that point.\nMartinéz was a brick wall for Argentina, diving to his left to parry away a Lamine Yamal free kick in the final seconds of second-half stoppage time for one of his 11 saves on the game.\nFive minutes earlier, Argentina were reduced to 10 men when Enzo Fernández was sent off for his second bookable offense.\nStill, Argentina nearly leveled late in extra time, but couldn't capitalize on a pair of Messi corner kicks, with Giuliano Simeone firing over the crossbar in stoppage time.\nGoals\n- 106' - ESP - Ferran Torres | WATCH\nThree Things\n- THE BIG PICTURE: Argentina's magical World Cup run, which saw La Albiceleste pull off memorable knockout round wins against Cape Verde, Egypt, Switzerland, and England, ended one win short. Despite Martinéz's heroics in net, Spain were deserving champions.\n- MOMENT OF THE MATCH: Just when you started thinking the World Cup would be decided on penalties again, Ferran Torres scored the goal La Roja fans will remember for a lifetime.\n- MAN OF THE MATCH: Had Argentina won it, Martinéz with his 11 saves would have deserved the honors. But it goes to the man who put himself in Spain's history books.",
+            "chars": 1721,
+            "truncated": false,
+            "seconds": 0.45
+          },
+          {
+            "url": "https://sports.yahoo.com/articles/2026-fifa-world-cup-final-162917614.html",
+            "title": "Spain wins 2026 FIFA World Cup with grueling 1-0 victory over Argentina",
+            "text": "It took 106 minutes for Ferran Torres to score the first and only goal in the 2026 FIFA World Cup final at MetLife Stadium in New Jersey, giving Spain the 1-0 win over Argentina in the deciding match.\nSpain dominated the match, outshooting Argentina 20-3, but couldn't manage a goal in regulation. Argentina played all of extra time down a man after Enzo Fernández picked up his second yellow card of the match in the third minute of stoppage time at the end of the second half.\nIn the opening moment of the second 15-minute period of extra time, Torres pounced on a bouncing ball in the box and used his left foot to bury a shot just under the crossbar and into the back of the net. Torres, who came on as a substitute in the 62nd minute, smashed the ball past Argentina goalkeeper Emiliano Martínez for his first goal of the World Cup.\n\"It was a goal scored by 47 million people,\" Torres said, referring to Spain's population.\nFernández was carded for a reckless play that sent Spain defender Pau Cubarsi cartwheeling into the air, and the card came out immediately.\nAnother foul about two minutes after play resumed gave Lamine Yamal a chance to win it from about 22 yards out on a free kick. Yamal's strike was curling toward the right post, and Martinez dove to knock it away for his 10th save of the afternoon. He would end the game with 12 saves — the most ever in a World Cup final.\nHe leaped to his feet, punching the air and imploring the crowd to get loud. Not long after that came the whistle, sending the game to extra time. Spain took 15 shots in regulation, Argentina none. Spain took nine corners, Argentina one. And somehow, 90-plus minutes of that sort of dominance weren't enough. With its victory, Spain became the first nation to simultaneously hold the World Cup crowns in both men's and women's soccer.\nSpain allowed only one goal in eight matches at the tournament, setting a World Cup record for fewest goals allowed by a champion.\nLa Roja is now unbeaten in its last 38 matches — 29 wins, nine draws — and is now the outright holder of the longest such streak by any European team ever. Italy went 37 matches (28 wins, nine draws) from October 2018 through September 2021, before Spain ended that streak.\nAnd for the last two-plus years, nobody has beaten Spain. Not even Lionel Messi. An Argentina team that was the king of the late-game rally in this tournament had no answer this time.\nMessi took a corner kick with about four minutes left before the final whistle, and the ball took a fortunate skip toward reserve Giuliano Simeone, who sent it high and over the crossbar, holding his head in disbelief afterward.\nThe win made Spain coach Luis de la Fuente, at 65, the oldest coach ever to lead a team to the World Cup title. \"We are world champions,\" de la Fuente said. \"It was together we reached this stage.\"\nThere was some pushing and shoving after the final whistle, including Argentina's Leandro Paredes appearing to grab a Spanish player by the throat. But the fighting was quickly cleaned up, and Spain commenced its celebration as most Argentine players sat on the turf in disbelief. Cooler heads prevailed, and Spain's players lined up minutes later to form an honor guard of sorts for Argentina's squad to walk through on its way to the stage for the runner-up medals.\nWith 48 nations from across the globe competing this year, it was the largest FIFA World Cup in history. The men's final capped a 39-day whirlwind that saw more than six million fans attend matches in three different host countries, including, for the first time in decades, the United States.\nThe final took place as skies began to clear over the Northeast, after several hazy days of wildfire smoke that traveled southward from Canada. World Cup officials said they had been closely monitoring conditions ahead of the final.\nArgentina was the defending champion and had been angling to become the first country to secure two consecutive World Cup titles since Brazil's back-to-back victories during the tournaments in 1958 and 1962. But Spain, which was slightly favored to take home the title this year, would not be denied its second World Cup title.\nSunday's match came 60 years after teams representing the two finalists met during the 1966 World Cup, when Argentina defeated Spain in a 2-1 match during the tournament's group stage.\nThis was only the second time Spain has competed in the final, with the first being the 2010 World Cup in South Africa, which was also the country's inaugural World Cup win. Argentina had reached the finals seven times, previously winning three of them.\nA who's who of attendees\nAs players and crowds geared up for the final, there was a pre-match closing ceremony held at 1:30, featuring musical guests Post Malone and Robbie Williams, with Jennifer Hudson performing the national anthem. Actor Tom Cruise also appeared at the ceremony, while Madonna, Shakira, Justin Bieber, BTS, the Muppets and others performed during the 11-minute halftime show.\nGlobal figures including President Trump, Spain's Royal Family and Canadian Prime Minister Mark Carney were in the stands, along with celebrities like Matt Damon, Carlos Alcaraz and Mick Jagger.\nMr. Trump arrived at the stadium shortly before 2:30 p.m., after a flyover in the helicopter Marine One. He was then spotted in his box with First Lady Melania Trump, FIFA president Gianni Infantino, Secretary of State Marco Rubio and Secretary of State Sean Duffy. He was also joined by Mexican President Claudia Sheinbaum, who Mr. Trump invited amid trade tensions between the two nations.\nNew York Gov. Kathy Hochul told \"Face the Nation with Margaret Brennan\" on Sunday that she was confident in the security measures in place for the tournament, in light of its list of prominent guests.\n\"We have been preparing for this for, literally, over a year,\" said Hochul, noting that federal, state and local law enforcement has coordinated closely on more than \"1,000 exercises, table-topping all the scena",
+            "chars": 6282,
+            "truncated": true,
+            "seconds": 0.29
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.84
+          },
+          {
+            "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+            "error": "HTTP 202",
+            "seconds": 0.1
+          },
+          {
+            "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-final-score-lineups-live-updates",
+            "error": "timeout",
+            "seconds": 15.05
+          },
+          {
+            "url": "https://www.espn.com/soccer/report/_/gameId/760517",
+            "error": "HTTP 202",
+            "seconds": 0.1
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "Spain won the 2026 FIFA World Cup final, beating Argentina 1-0 after extra time [6]. The sources differ on the match’s status: source [3] describes the final as still upcoming, while source [6] reports the completed result [3][6].",
+        "citations": [
+          {
+            "source": 6,
+            "url": "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+            "quote": "Spain are 2026 FIFA World Cup champions, dethroning Argentina, 1-0, in extra time in Sunday's final at New York/New Jersey Stadium.",
+            "verified": true
+          },
+          {
+            "source": 3,
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "quote": "The 2026 FIFA World Cup final will be the final match of the 2026 World Cup, the 23rd edition of FIFA's competition for men's national soccer teams.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 10.9,
+          "llm_calls": 2,
+          "input_tokens": 6263,
+          "output_tokens": 179,
+          "searches": 3,
+          "cost_usd": 0.00929
+        },
+        "fetch": {
+          "seconds": 15.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 6.9,
+          "llm_calls": 1,
+          "input_tokens": 11639,
+          "output_tokens": 232,
+          "searches": 0,
+          "cost_usd": 0.017572
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Spain won the 2026 FIFA World Cup final, beating Argentina 1-0 after extra time [6]. The sources differ on the match’s status: source [3] describes the final as still upcoming, while source [6] reports the completed result [3][6].",
+    "citations": [
+      {
+        "source": 6,
+        "url": "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+        "quote": "Spain are 2026 FIFA World Cup champions, dethroning Argentina, 1-0, in extra time in Sunday's final at New York/New Jersey Stadium.",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+        "quote": "The 2026 FIFA World Cup final will be the final match of the 2026 World Cup, the 23rd edition of FIFA's competition for men's national soccer teams.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.tsn.ca/soccer/fifa-world-cup/scores/",
+    "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+    "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+    "https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+    "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship",
+    "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+    "https://sports.yahoo.com/articles/2026-fifa-world-cup-final-162917614.html"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 27156,
+    "cached_input_tokens": 8448,
+    "output_tokens": 717,
+    "llm_calls": 7,
+    "unpriced_llm_calls": 0,
+    "searches": 4,
+    "pages_fetched": 7,
+    "cost_usd": 0.049431,
+    "summary": "~$0.04943 (27,156 in / 717 out tokens, 7 LLM calls, 4 searches, 7 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 16.6,
+    "fetch": 16.9,
+    "answer": 8.9,
+    "critic": 5.8,
+    "total": 48.3
+  },
+  "stages": {
+    "search": {
+      "seconds": 16.6,
+      "llm_calls": 4,
+      "input_tokens": 7263,
+      "output_tokens": 267,
+      "searches": 4,
+      "cost_usd": 0.01317
+    },
+    "fetch": {
+      "seconds": 16.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 8.9,
+      "llm_calls": 2,
+      "input_tokens": 15039,
+      "output_tokens": 301,
+      "searches": 0,
+      "cost_usd": 0.025062
+    },
+    "critic": {
+      "seconds": 5.8,
+      "llm_calls": 1,
+      "input_tokens": 4854,
+      "output_tokens": 149,
+      "searches": 0,
+      "cost_usd": 0.011198
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "2026 FIFA World Cup final winner score date final match result",
+      "Spain Argentina 1-0 2026 FIFA World Cup final official result",
+      "site:fifa.com \"Spain\" \"Argentina\" \"2026\" final World Cup 1-0",
+      "2026 FIFA World Cup final Spain Argentina result 1-0 match report"
+    ],
+    "urls_fetched": [
+      "https://www.tsn.ca/soccer/fifa-world-cup/scores/",
+      "https://www.oddscalendar.com/football/international/world-cup-2026-finals/results",
+      "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026",
+      "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship",
+      "https://www.mlssoccer.com/competitions/fifa-world-cup/news/spain-defeat-argentina-to-win-world-cup-title",
+      "https://sports.yahoo.com/articles/2026-fifa-world-cup-final-162917614.html"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.tntsports.co.uk/football/world-cup/2026/calendar-results.shtml",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://blog.wego.com/who-won-the-last-world-cup/",
+        "error": "HTTP 520"
+      },
+      {
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.espn.com/soccer/match/_/gameId/760517/argentina-spain",
+        "error": "HTTP 202"
+      },
+      {
+        "url": "https://www.olympics.com/en/news/fifa-world-cup-2026-spain-argentina-final-score-lineups-live-updates",
+        "error": "timeout"
+      },
+      {
+        "url": "https://www.espn.com/soccer/report/_/gameId/760517",
+        "error": "HTTP 202"
+      }
+    ],
+    "rounds": 2,
+    "critic_verdicts": [
+      "insufficient"
+    ],
+    "answer": "Spain won the 2026 FIFA World Cup final, beating Argentina 1-0 after extra time [6]. The sources differ on the match’s status: source [3] describes the final as still upcoming, while source [6] reports the completed result [3][6].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.049431,
+    "total_seconds": 48.3
+  }
+}

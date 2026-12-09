@@ -1,0 +1,407 @@
+{
+  "run_id": "20261209-153958-9a2c83",
+  "started_at": "2026-12-09T15:39:58",
+  "question": "Who won the 2026 Nobel Prize in Physics, and for what?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q11"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics"
+        ],
+        "candidates": [
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 1,
+            "title": "Press release: Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "snippet": "Francis Halzen, born 1944 in Tienen, Belgium. PhD 1969 from KU Leuven, Belgium. Professor at University of Wisconsin–Madison, USA. Prize amount: ...",
+            "date": "Oct 6, 2026"
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 2,
+            "title": "Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "snippet": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen \"for decisive contributions to the IceCube Neutrino Observatory and the discovery of ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 4,
+            "title": "Nobel Prize in Physics 2026 - Popular information",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
+            "snippet": "Francis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 3,
+            "title": "Nobel Prize in Physics 2026 - Prize announcement",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/prize-announcement/",
+            "snippet": "Announcement of the 2026 Nobel Prize in Physics by professor Ellen Moons, Secretary General of the Royal Swedish Academy of Sciences, on 6 October 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 5,
+            "title": "The Nobel Prize in Physics – NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 6,
+            "title": "All Nobel Prizes 2026",
+            "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+            "snippet": "Karl Deisseroth, Peter Hegemann and Georg Nagel have been awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries leading to optogenetics, which ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 7,
+            "title": "Prize announcement dates",
+            "url": "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+            "snippet": "The 2026 Nobel Prize announcements took place on 5–12 October. You can read about the 2026 Nobel Prizes here. Nobel Prize in Physiology or Medicine 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 8,
+            "title": "The 2026 physics prize – Elusive particles from space",
+            "url": "https://www.nobelprize.org/educational/nobel-prize-lessons/text-for-students-physics-2026/",
+            "snippet": "Francis Halzen, the 2026 physics laureate, was recognised for heading the development of IceCube and for discoveries made using the observatory. It has been ...",
+            "date": null
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 1,
+            "title": "Press release: Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "snippet": "Francis Halzen, born 1944 in Tienen, Belgium. PhD 1969 from KU Leuven, Belgium. Professor at University of Wisconsin–Madison, USA. Prize amount: ...",
+            "date": "Oct 6, 2026"
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 2,
+            "title": "Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "snippet": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen \"for decisive contributions to the IceCube Neutrino Observatory and the discovery of ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 3,
+            "title": "Nobel Prize in Physics 2026 - Prize announcement",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/prize-announcement/",
+            "snippet": "Announcement of the 2026 Nobel Prize in Physics by professor Ellen Moons, Secretary General of the Royal Swedish Academy of Sciences, on 6 October 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 4,
+            "title": "Nobel Prize in Physics 2026 - Popular information",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
+            "snippet": "Francis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 5,
+            "title": "The Nobel Prize in Physics – NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 6,
+            "title": "All Nobel Prizes 2026",
+            "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+            "snippet": "Karl Deisseroth, Peter Hegemann and Georg Nagel have been awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries leading to optogenetics, which ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 7,
+            "title": "Prize announcement dates",
+            "url": "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+            "snippet": "The 2026 Nobel Prize announcements took place on 5–12 October. You can read about the 2026 Nobel Prizes here. Nobel Prize in Physiology or Medicine 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics",
+            "rank": 8,
+            "title": "The 2026 physics prize – Elusive particles from space",
+            "url": "https://www.nobelprize.org/educational/nobel-prize-lessons/text-for-students-physics-2026/",
+            "snippet": "Francis Halzen, the 2026 physics laureate, was recognised for heading the development of IceCube and for discoveries made using the observatory. It has been ...",
+            "date": null
+          }
+        ],
+        "notes": "These official Nobel Prize pages directly identify the 2026 Physics laureate and explain the reason for the award.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics\"}",
+            "result_preview": "[R1] Press release: Nobel Prize in Physics 2026 | nobelprize.org (Oct 6, 2026)\n     Francis Halzen, born 1944 in Tienen, Belgium. PhD 1969 from KU Leuven, Belgium. Professor at University of Wisconsin"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "title": "Nobel Prize in Physics 2026",
+            "text": "Press release\nEnglish\nEnglish (pdf)\nSwedish\nSwedish (pdf)\n6 October 2026\nThe Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to\nFrancis Halzen\nUniversity of Wisconsin–Madison, USA\n“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”\nElusive particles from the universe captured at the South Pole\nFrancis Halzen realised that ice at the South Pole could be used to track particles known as neutrinos. His vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors. Using IceCube, researchers can capture neutrinos from extremely energy-rich processes in the distant universe.\nNeutrinos are everywhere, but they do not make themselves known. They pass all the way through the Earth and through our bodies without us noticing. Very rarely, a single neutrino will interact with an atomic nucleus, which makes it possible for someone with the right equipment to discover them.\nScientists have long known that the cosmos contains natural particle accelerators, which fire out particles with energies up to a million times more than can be achieved in laboratories on Earth. Much about these sources is mysterious: what are they, where are they, and what are the main processes inside them?\nNeutrinos with extremely high energies are created in the same environments as other types of particles. However, unlike other particles, neutrinos reach us without changing direction or losing energy. This means they can provide information that is not available in any other way.\nFrancis Halzen first presented his vision for capturing neutrinos at the South Pole in 1988. When a neutrino collides with an atomic nucleus, it produces a flash of light that can be tracked by sensors in the clear glacial ice. The South Pole’s ice has many advantages, as it is free from various types of interference and the area is geologically stable, with no earthquakes. Halzen and his idea soon gained the support of other researchers and, just a few years later, preliminary testing was conducted on sensors in ice.\nCosmic neutrinos with extremely high energies are very rare, so an enormous volume of ice is needed to observe an adequate number of collisions. IceCube covers an entire cubic kilometre and was finished in 2011. Researchers soon discovered the first high-energy neutrinos and, a few years later, could publish their discovery of neutrinos that must originate far outside our solar system. The search for the universe’s neutrino sources could begin in earnest.\n“Francis Halzen has led an international team of researchers and engineers who have provided us with a fantastic instrument. His tenacity and scientific vision has paved the way for a new kind of astronomy,” says Mark Pearce, Chair of the Nobel Committee for Physics.\nThe neutrino interactions that are continuously collected by IceCube will provide researchers with novel knowledge about the violent settings in which high-energy neutrinos can be created – and could even reveal previously unknown cosmic phenomena.\nIllustrations\nThe illustrations are free to use for non-commercial purposes. Attribute © Johan Jarnestad/The Royal Swedish Academy of Sciences\nIllustration: Nobel Prize in Physics 2026 (jpg)\nIllustration: An observatory in the ice (jpg)\nIllustration: Messengers from space (jpg)\nRead more about this year’s prize\nPopular science background: Ice at the South Pole reveals cosmic particle accelerators (pdf)\nScientific background to the Nobel Prize in Physics 2026 (pdf)\nFrancis Halzen, born 1944 in Tienen, Belgium. PhD 1969 from KU Leuven, Belgium. Professor at University of Wisconsin–Madison, USA.\nPrize amount: 12 million Swedish kronor.\nFurther information: www.kva.se and www.nobelprize.org\nPress contact: Eva Nevelius, Press Secretary, +46 70 878 67 63, [email protected]\nExperts: Ulf Danielsson, +46 70 314 10 86, [email protected] and Mark Pearce, +46 70 166 74 86, [email protected], members of the Nobel Committee for Physics.\nThe Royal Swedish Academy of Sciences, founded in 1739, is an independent organisation whose overall objective is to promote the sciences and strengthen their influence in society. The Academy takes special responsibility for the natural sciences and mathematics, but endeavours to promote the exchange of ideas between various disciplines.\nNobel Prize® is a registered trademark of the Nobel Foundation.\nWatch the 2026 Nobel Prize Concert, the Nobel Prize lectures, Nobel Week Dialogue, the prize award ceremonies in Oslo and Stockholm and Nobel Peace Prize Forum here at nobelprize.org.",
+            "chars": 4706,
+            "truncated": false,
+            "seconds": 0.13
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "title": "Nobel Prize in Physics 2026",
+            "text": "To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access that is used exclusively for statistical purposes.\n\t\t\t\t\tThe technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+            "chars": 1431,
+            "truncated": false,
+            "seconds": 0.28
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
+            "title": "2026 physics prize - popular science background",
+            "text": "Popular information\nPopular science background: Ice at the South Pole reveals cosmic particle accelerators (pdf)\nPopulärvetenskaplig information: Sydpolens is avslöjar rymdens partikelacceleratorer (pdf)\nIce at the South Pole reveals cosmic particle accelerators\nFrancis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive particles called neutrinos. The result was the IceCube Neutrino Observatory, which can track neutrinos that originate in the distant cosmos.\nThe neutrino is the shyest particle in the universe, has no electric charge and almost no mass. In general, it passes unnoticed through matter – seldom does a neutrino make its presence felt by colliding with an atomic nucleus. Every second, without you noticing, 65 billion neutrinos from the Sun flow through your little finger nail.\nNeutrinos also come from other regions of space, carrying clues to some of the mysteries of the cosmos. Researchers that succeed in capturing these rarer cosmic neutrinos can then extract information about the extreme environments in the universe where they originated.\nBack in the 1980s, Francis Halzen had realised that the Antarctic ice could be ideal for ensnaring enough of these secretive neutrinos, so researchers could learn more about their distant origins. He quickly convinced many others of his idea’s potential and, in 1992, a group of tenacious researchers and engineers made the first attempts to lower light sensors into the glacier at the South Pole. The breakthrough came around twenty years later: the IceCube neutrino telescope registered neutrinos with properties that convinced researchers they originated in distant regions of space. The hunt for the universe’s neutrino sources had begun in earnest.\nParticle physics meets astrophysics\nHalzen grew up in Belgium. He was attracted to particle physics by the progress in the field in the 1960s and, initially, he focused on massive particles that are built from quarks. Soon after finishing his PhD he moved to the University of Wisconsin–Madison in the US. Later, he came to understand what particle physics can learn from particles that reach us from space – and how astrophysics can, in turn, benefit from particle physics.\nThe motivation underlying the search for neutrinos comes from observations of completely different particles. The cosmos is continuously traversed by particles that are collectively called cosmic rays. Typically, these particles are protons, which are naked atomic nuclei of hydrogen. Protons from space can sometimes reach us with an astounding amount of energy, far more than it is possible to give them in a particle accelerator on Earth.\nThe origin of cosmic rays with the most extreme energies has been one of the universe’s best-kept secrets. Because physics tells us that the processes that can accelerate protons to high energies also give rise to neutrinos with high energies, neutrinos could provide crucial clues about these cosmic particle accelerators.\nSomeone who succeeds in identifying neutrinos that carry huge amounts of energy can differentiate them from the considerably lower energy neutrinos that come from decaying radioactive substances, or from the Sun, or which arise when cosmic rays hit the Earth’s atmosphere. Neutrinos that do not originate in our surroundings must come from somewhere far, far away – perhaps from violent processes in regions where stars have exploded or from distant active galaxies.\nFlashes in the ice\nIn the 1980s, while Halzen was working with cosmic particles, he heard that Soviet researchers were planning to use radio receivers to capture neutrino signals in Antarctica. The idea was that when a neutrino collides with an atomic nucleus in the ice it causes an electric spark, which produces a radio wave. If this was strong enough, it could be captured using a radio antenna. Halzen was inspired and realised that another method could be to install light sensors in glacier ice and look for flashes of light from the collisions.\nPreviously, around 1960, several physicists had suggested that water could be a good material for capturing neutrinos from space. On the rare occasions that a neutrino collides with an atomic nucleus, a charged particle is produced; this then travels in the same direction as the original neutrino and emits a blue light. Because water is transparent, this light can be detected. If the right equipment is used, it is possible to determine the direction of the light’s path and even see where the neutrino came from. The most important factor is having a volume of water that is large enough to see the evidence of many neutrino collisions.\nHalzen’s idea was to use naturally occurring ice, rather than water. He contacted his research colleague John G. Learned, who was working on the DUMAND project. This was a similar project that aimed to capture light signals from interacting neutrinos in the deep and clear ocean water off Hawaii. Together, the physicists discussed the opportunities and challenges involved in capturing neutrinos in Antarctica. They first presented their concept for a neutrino observatory in the ice of the South Pole in 1988, at a conference in Poland.\nA neutrino telescope at the South Pole\nFrancis Halzen realised that there were many advantages to siting the neutrino observatory at the geographic South Pole: a research station was already located there, with an organisation for regular transports and everything necessary for a team to work.\nIce also offers many benefits as a material. At a great enough depth, the darkness is constant. Unlike the ocean, there is no interference from living creatures, and there are only low levels of radioactive substances. The ice is stable and provides a solid surface for the people working at the facility. The area is geologically stable with no earthquakes.\nOne disadvantage is that the cold makes travel to and from the South Pole impossible for",
+            "chars": 15289,
+            "truncated": true,
+            "seconds": 0.86
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/prize-announcement/",
+            "title": "Announcement of the 2026 Nobel Prize in Physics",
+            "text": "Prize announcement\nAnnouncement of the 2026 Nobel Prize in Physics by professor Ellen Moons, Secretary General of the Royal Swedish Academy of Sciences, on 6 October 2026.\nInterview about the awarded work\n“We can learn something about cosmic sources which otherwise would not be accessible to us”\nFollowing the announcement, Mark Pearce, chair of the Nobel Committee for Physics, was interviewed by journalist Sharon Jåma.\nSharon Jåma: Professor Mark Pearce, chair of the Nobel Committee for Physics, could you please tell us what is this prize about?\nMark Pearce: This year’s prize is about a fantastic instrument which has been built at the South Pole called IceCube. It’s a kilometre cubic size detector, and it needs to be this large in order to detect very rare neutrinos, subatomic particles called neutrinos, which are created outside of our galaxy. These neutrinos – we often call them ghost-like messengers – they interact in matter very, very rarely, but they carry with them information about the sources where they’re produced, so perhaps the environment around a black hole. By detecting these neutrinos, we can learn something about cosmic sources which otherwise would not be accessible to us.\nSJ: What’s so specific about these neutrinos?\nMP: The thing which makes them special is that they interact very rarely with matter, and they have no electrical charge. And because they have no electrical charge, they’re not deflected by the magnetic fields which lie between us on the earth and these very distant cosmic sources. Their properties mean that when we measure them on the earth, we can point back to where they came from on the sky. One can say, one can do astronomy, but without using light, using a new type of subatomic particle.\nSJ: Did we discover any messages from the universe yet?\nMP: The prize this year recognises the discovery of these very high energy neutrinos. As of yet, there is not a definite detection of a source. There is very strong indications, but at the moment we cannot say with certainty where these neutrinos come from, except we can say that they come from our own galaxy. Some of these neutrinos, about 10% of these neutrinos, come from within the Milky Way. But the vast majority come from sources of high energy radiation, which we’ve not yet been able to formally identify.\nSJ: This year’s laureate, who is he?\nMP: His name is Francis Halzen, and he started this field, what one can say, in the 1980s. He had the fantastic vision of building this enormous detector at the South Pole. It’s not only that he had enough of a vision to think that building such a large detector would be possible, but to place it two kilometers under the surface of the polar ice cap. He had this vision and persistence, and now here we are with a working detector and new knowledge about the universe.\nSJ: You said it was curiosity driven, this science. In what way?\nMP: This is a very good example of basic research. There’s no particular goal in mind. One is curious about nature and about these distant cosmic sources, and one builds an instrument such that one can understand more. We don’t know where our knowledge about these neutrinos will lead us, and that’s not really for us to worry about. Other scientists and future generations will decide if these can be used in some smart way. A good analogy is when quantum mechanics, was developed in the early 1900s. This was just a purely curiosity driven activity, but this is the ground for all electronics which we have around us today. Without quantum mechanics, which is also curiosity driven research, we would not have the electronics industry which we have today around us.\nSJ: Neutrinos have been awarded with Nobel Prizes before. What is new with this prize?\nMP: Really, it’s the energy of these neutrinos. They’re so fantastically high energy, as I said in the presentation, maybe 1,000 times higher at least than the energies which we’re able to create in powerful particle accelerators on the Earth’s surface. We’re probing an energy regime which we’re not able to probe through collisions of particles on the Earth’s surface. It gives us new knowledge about new energetic processes out in the universe.\nSJ: If you could fantasise what kind of questions could this answer in the future? Could you give an example?\nMP: It would be fantastic if we could actually demonstrate where these neutrinos come from, which type of sources are emitting these neutrinos. I think the most, should we say, attractive idea is that they come from so-called super massive black holes when the environment surround very, very heavy black holes, which we know exist and we know they can generate a lot of energy, but we’ve not yet made the association with enough precision to neutrinos. But this will come, I think.\nSJ: So we could learn more about black holes then?\nMP: We could learn more about black holes and about the very energetic processes which occur in the environment of a black hole.\nSJ: Finally, if you would explain why you are so enthusiastic about this prize in 30 seconds, what would you say?\nMP: I’m an experimentalist myself. I think that Francis Halzen’s vision is quite fantastic. They had this idea and really could push it all the way through to having this fantastic new instrument, which will now provide data which the whole scientific community can make use of. I think his vision, his persistence, is really quite remarkable.\nSJ: Inspiring. Thank you so much for talking to us now.\nDid you find any typos in this text? We would appreciate your assistance in identifying any errors and to let us know. Thank you for taking the time to report the errors by sending us an e-mail.",
+            "chars": 5685,
+            "truncated": false,
+            "seconds": 1.02
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "title": "Physics Prize",
+            "text": "Awarded the first Nobel Prize in Physics, Wilhelm Röntgen discovered X-radiation. This X-ray tube became a frequently used instrument in medicine after this discovery.\n“The said interest shall be divided into five equal parts, which shall be apportioned as follows: /- – -/ one part to the person who shall have made the most important discovery or invention within the field of physics …” (Excerpt from the will of Alfred Nobel)\nPhysics was the prize area which Alfred Nobel mentioned first in his will from 1895. At the end of the nineteenth century, many people considered physics as the foremost of the sciences, and perhaps Nobel saw it this way as well. His own research was also closely tied to physics.\nFrancis Halzen realised that ice at the South Pole could be used to track particles known as neutrinos. His vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors. Using IceCube, researchers can capture neutrinos from extremely energy-rich processes in the distant universe.\nThe Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.”\nFrancis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive particles called neutrinos. The result was the IceCube Neutrino Observatory, which can track neutrinos that originate in the distant cosmos.\n“Francis Halzen has led an international team of researchers and engineers who have provided us with a fantastic instrument. His tenacity and scientific vision has paved the way for a new kind of astronomy.”\nMark Pearce, Chair of the Nobel Committee for Physics\nHave you heard about the IceCube Neutrino Observatory?\nThe Nobel Prize categories are physics, chemistry, physiology or medicine, literature and peace and were laid out in the will of Alfred Nobel. Find out more in the FAQ.\nNobel Prize in Physics 1901 in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him.\n“I want to take this space to tell any budding scientist that, however bleak the future may seem due to illness or other problems, one cannot say you will not be successful.” Kosterlitz was diagnosed with MS in 1978.\nJ. Michael Kosterlitz, Nobel Prize in Physics 2016\nDiscover how the 2014 physics laureates tamed the unruly semiconductor gallium nitride, paving the way for blue LEDs. This efficient, versatile light source has been a boon to areas without electricity grids.\nThe blue LED: an energy- efficient, environmentally-friendly light source\nRead what caused the Royal Swedish Academy of Sciences to exclaim, “Here, at last!” The Higgs particle completed the Standard Model of particle physics which describes building blocks of the universe.\nPortrait of Peter Higgs, during a visit to CERN in 2008\nThe very first Nobel Prize in Physics was awarded to Wilhelm Röntgen for his discovery of X-rays. They are still used to diagnose bone fractures, locate embedded bullets and more.\nThe charge-coupled device invented by Willard Boyle and George Smith was a breakthrough for digital camera technology, and continues to play a crucial role for scientific imaging.\nGroup of cameras on tripod during photographing urban skyline at twlight. View from Elephant Mountain in Taipei.\nCredit: Jaromir/Getty Images\nSign up for the monthly newsletter\nJoin thousands of global subscribers enjoying the free monthly Nobel Prize highlights, trivia and up-to-date information.\nYour email address\nCheck this box if you are a robot.\nI consent to my email address being used in accordance with the privacy policy.",
+            "chars": 3867,
+            "truncated": false,
+            "seconds": 0.39
+          }
+        ],
+        "failures": [],
+        "unused": [
+          "https://www.nobelprize.org/all-nobel-prizes-2026/",
+          "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+          "https://www.nobelprize.org/educational/nobel-prize-lessons/text-for-students-physics-2026/"
+        ]
+      },
+      "answer": {
+        "text": "Francis Halzen won the 2026 Nobel Prize in Physics “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin” [1].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "quote": "Francis Halzen",
+            "verified": true
+          },
+          {
+            "source": 1,
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "quote": "“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 5.5,
+          "llm_calls": 2,
+          "input_tokens": 1103,
+          "output_tokens": 78,
+          "searches": 1,
+          "cost_usd": 0.003986
+        },
+        "fetch": {
+          "seconds": 1.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 43.0,
+          "llm_calls": 1,
+          "input_tokens": 9149,
+          "output_tokens": 107,
+          "searches": 0,
+          "cost_usd": 0.011342
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Francis Halzen won the 2026 Nobel Prize in Physics “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin” [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+        "quote": "Francis Halzen",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+        "quote": "“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+    "https://www.nobelprize.org/prizes/physics/2026/summary/",
+    "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
+    "https://www.nobelprize.org/prizes/physics/2026/prize-announcement/",
+    "https://www.nobelprize.org/prizes/physics/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 10252,
+    "cached_input_tokens": 4224,
+    "output_tokens": 185,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.015328,
+    "summary": "~$0.01533 (10,252 in / 185 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.5,
+    "fetch": 1.0,
+    "answer": 43.0,
+    "total": 49.5
+  },
+  "stages": {
+    "search": {
+      "seconds": 5.5,
+      "llm_calls": 2,
+      "input_tokens": 1103,
+      "output_tokens": 78,
+      "searches": 1,
+      "cost_usd": 0.003986
+    },
+    "fetch": {
+      "seconds": 1.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 43.0,
+      "llm_calls": 1,
+      "input_tokens": 9149,
+      "output_tokens": 107,
+      "searches": 0,
+      "cost_usd": 0.011342
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "2026 Nobel Prize in Physics laureates announced NobelPrize.org 2026 physics"
+    ],
+    "urls_fetched": [
+      "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+      "https://www.nobelprize.org/prizes/physics/2026/summary/",
+      "https://www.nobelprize.org/prizes/physics/2026/popular-information/",
+      "https://www.nobelprize.org/prizes/physics/2026/prize-announcement/",
+      "https://www.nobelprize.org/prizes/physics/"
+    ],
+    "urls_failed": [],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "Francis Halzen won the 2026 Nobel Prize in Physics “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin” [1].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.015328,
+    "total_seconds": 49.5
+  }
+}

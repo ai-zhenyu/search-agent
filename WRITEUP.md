@@ -2,7 +2,7 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-12-09):** Stages 0–6 and 8 done; stage 7 (critic) remains. On 15 evaluation questions (model gpt-6.1-sol), the current system scores **97% correct** (LLM judge), **100% evidence recall** and **100% citation support**, at about $0.025 and 13 s per question. This is up from a 87% baseline after one measured iteration (JSON mode). **A web frontend** (`python -m web.app`, then open http://127.0.0.1:8000) shows each agent's work live, with time and cost per agent. Next: human-grade a batch to check the judge, then stage 7 (critic / second search round).
+**Status (2026-12-09):** All stages (0–8) are done. On 15 evaluation questions (model gpt-6.1-sol), the full system with the stage 7 critic scores **97% correct** (LLM judge, 0 incorrect), **100% evidence recall** and **100% citation support**, at about $0.032 per question. In the same session, the same pipeline without the critic scored 93%. Judging the round-1 drafts directly shows the second round turned 2 wrong drafts into correct answers (D24). **A web frontend** (`python -m web.app`, then open http://127.0.0.1:8000) shows each of the four agents working live, including the critic's verdict and any second round. Next: human-grade a batch to check the judge, and make the critic cheaper.
 
 ---
 
@@ -27,8 +27,9 @@ An LLM on its own can only produce text: it cannot search the web, and its knowl
    - its picks are padded with backups, because about a third of web pages can't be downloaded.
 5. **The fetch agent** (`agents/fetch_agent.py`) is deliberately **not** an LLM. Downloading and cleaning pages is deterministic, so it's faster, free and testable. It downloads all candidates in parallel and keeps the first 5 that work, in ranking order.
 6. **The answer agent** (`agents/answer_agent.py`) is one LLM call with no tools. It sees only the fetched text, as numbered sources, and must return JSON (enforced with **JSON mode**) containing the answer with `[n]` markers and an exact supporting quote for each citation. Our code then checks every quote against its source, giving a free, automatic citation-support score.
-7. **The orchestrator** (`orchestrator.py`) runs search → fetch → answer, measures time and cost per agent, saves a structured JSON log of every run, and emits events that the terminal app and the web frontend display. The core never prints, so both interfaces share it.
-8. **Evaluation** (`eval/`). 15 questions of 9 types, scored for recall, correctness (key facts plus an LLM judge plus optional human grades) and citation support. The baseline scored 87%; reading the failed runs' logs led to JSON mode and two small fixes, and the next batch scored 97%, with 100% evidence recall and 100% citation support.
+7. **The critic agent** (`agents/critic_agent.py`) is one LLM call with no tools. It reads the draft answer, which of its quotes were verified, and the source titles (not the full page text, to keep it cheap), and replies in JSON: `sufficient`, or `insufficient` plus what is missing and up to 2 query ideas. It must judge completeness and support, not whether the answer is true.
+8. **The orchestrator** (`orchestrator.py`) runs search → fetch → answer → critic. If the critic says "insufficient", or if no pages could be downloaded at all, it runs **one more round**: the search agent gets the critic's feedback, the queries already tried and the sites that blocked us, and skips URLs already tried; then the answer is rewritten from the pages of **both** rounds. `MAX_ROUNDS = 2` is a hard cap, and the critic never runs on the last round, so it can't loop. The orchestrator also measures time and cost per agent, saves a structured JSON log of every run, and emits events that the terminal app and the web frontend display. The core never prints, so both interfaces share it.
+9. **Evaluation** (`eval/`). 15 questions of 9 types, scored for recall, correctness (key facts plus an LLM judge plus optional human grades) and citation support. The baseline scored 87%; reading the failed runs' logs led to JSON mode and two small fixes (97%). Adding the critic took a same-session repeat from 93% to 97% with 0 incorrect answers, at +46% cost.
 
 ### Lessons learned
 
@@ -36,24 +37,25 @@ An LLM on its own can only produce text: it cannot search the web, and its knowl
 - **Not every agent needs an LLM.** The deterministic fetch agent is the fastest and cheapest part of the system, and it never makes things up.
 - **Logs make agents debuggable.** Every fix was found by reading a run log, not by guessing.
 - **The environment is the hardest part.** Gateway model substitution, an outage, a 10 s per-call latency, and websites that block downloads (36% of fetches) took more effort than the agent logic itself.
-- **Measure noise before claiming gains.** With 15 questions and one run each, a 1–2 question difference can be luck.
+- **Measure noise before claiming gains.** With 15 questions and one run each, a 1–2 question difference can be luck. The identical no-critic setup scored 97% once and 93% the next time. The stronger evidence for the critic came from comparing each run's own round-1 draft with its final answer.
+- **A reviewer is good at "is this supported?", not "is this true?".** The critic caught drafts that dodged the question or cited quotes that didn't really back the claim. It didn't catch a subtle partial answer whose citations looked fine.
 
 ### Is this a supervisor or a network architecture?
 
-**Neither exactly. It is a supervisor-style (hub-and-spoke) topology whose supervisor is ordinary code, not an LLM: a fixed, sequential workflow.**
+**Neither exactly, but much closer to a supervisor. It is a hub-and-spoke topology whose hub is ordinary code, not an LLM: a mostly fixed workflow with one LLM-driven decision point (the critic).**
 
 | | Network architecture | Supervisor architecture | **This project** |
 |---|---|---|---|
-| Who decides which agent runs next? | Each agent decides and hands off to any other agent | A central **LLM** supervisor decides | Central **Python** orchestrator, fixed order |
+| Who decides which agent runs next? | Each agent decides and hands off to any other agent | A central **LLM** supervisor decides | Central **Python** orchestrator, fixed order; the **critic (LLM)** decides only "stop, or one more round" |
 | Do agents talk to each other? | Yes, peer to peer | No, only through the supervisor | **No**, only through the orchestrator |
 | Shape | Many-to-many graph | Hub and spoke | **Hub and spoke**, run as a pipeline |
 | Predictability, cost control | Lowest | Medium | **Highest** |
 
 - **Why not a network:** our agents never call or hand off to each other. Each receives a typed input from the orchestrator and returns a typed output (`SearchAgentOutput`, `FetchAgentOutput`, `Answer`).
-- **Why "supervisor-style":** all coordination and data flows through one central component, as in a supervisor architecture.
-- **Why not a full supervisor:** the routing is hard-coded, so no LLM chooses the next agent. The "agentic" decisions happen **inside** the search agent (which queries, how many, which results).
-- **Why this was the right choice here:** the project is graded on measurable recall, correctness and citation support within a ~$5 budget. A fixed pipeline makes every run predictable, cheap and comparable across evaluation batches.
-- **Stage 7 moves it toward a supervisor:** the planned critic agent is an LLM that decides whether the evidence is sufficient or sends the search agent out again (with a hard cap on rounds). That adds LLM-driven routing at one decision point, while still not becoming a network.
+- **Why "supervisor-style":** all coordination and data flows through one central component, as in a supervisor architecture. Even the critic doesn't talk to the search agent directly: it returns a verdict, and the orchestrator turns it into feedback for the next round.
+- **Why not a full supervisor:** an LLM supervisor would choose freely among all agents at every step. Here the order is hard-coded, and the critic's choice is limited to "done" or "one more round", with a hard cap of 2 rounds. The other "agentic" decisions happen **inside** the search agent (which queries, how many, which results).
+- **Stage 7 moved it toward a supervisor:** the critic is a "reflection" (generate, then review) step. It is the one place where an LLM decides what happens next. That's the supervisor's key ingredient, but in a constrained form we can still cost-cap and measure.
+- **Why this was the right choice here:** the project is graded on measurable recall, correctness and citation support within a ~$5 budget. A near-fixed pipeline makes every run predictable, cheap and comparable across evaluation batches. Run cost is bounded: at most 2 rounds, about $0.06 worst case.
 
 ## 1. Goal
 
@@ -73,18 +75,22 @@ The project is graded on a **working search** plus an **evaluation** of:
 | Search agent | Yes | Turns the question into search queries, calls Serper (Google results), returns ranked candidate URLs with snippets |
 | Fetch agent | No (deterministic) | Downloads the chosen URLs and extracts the main text; records failures |
 | Answer agent | Yes | Writes an answer **only** from the fetched text, citing numbered sources with verbatim quotes |
-| Critic agent (planned) | Yes | Decides whether the evidence is enough, or sends the search agent out again (with a hard cap on rounds) |
+| Critic agent | Yes | Reviews the draft: is every part answered and supported by verified quotes? If not, says what is missing and sends the search agent out again (at most `MAX_ROUNDS = 2`) |
 
 ### Data flow
 
 ```
 question
-  → SearchAgent  → list[SearchResult]   (query, rank, title, url, snippet, date)
-  → (orchestrator dedupes and keeps the top N)
+  round 1:
+  → SearchAgent  → SearchAgentOutput (queries, ranked candidates: picks + backups)
   → FetchAgent   → list[FetchedPage] + list[FetchFailure]
-  → AnswerAgent  → Answer {text, citations: [{source_n, url, quote}]}
-  → (CriticAgent → enough evidence? else search again, at most MAX_ROUNDS)
-  → RunLog JSON in runs/
+  → AnswerAgent  → Answer {text, citations: [{source_n, url, quote, verified}]}
+  → CriticAgent  → Critique {verdict, missing, suggested_queries}
+       sufficient → done
+       insufficient (or 0 pages fetched) → round 2:
+  → SearchAgent (+ feedback, skipping URLs already tried) → FetchAgent
+  → AnswerAgent on the pages of BOTH rounds (max 8) → done (no critic on the last round)
+  → RunLog JSON in runs/ (every round, every critique, answer_sources)
 ```
 
 A plain-Python **orchestrator** (not an LLM) calls the agents in order and passes typed dataclasses between them. The core logic has no `print` or `input`, so a frontend can be added later without rewriting it.
@@ -97,7 +103,8 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 - **`core/agent_loop.py` → `run_agent()`:** the hand-written agent loop. Each turn, the LLM either asks for tool calls (we run them and send back the results) or gives a final answer. After `MAX_AGENT_STEPS`, one last call with tools disabled forces an answer. Tool errors go back to the model as text so it can recover.
 - **`agents/search_agent.py`:** the model searches with a `web_search` tool. It sees results as short IDs (`[R7] title | domain (date) / snippet`) and finishes with `{"selected": ["R3", ...], "notes": ...}`. Picking IDs instead of URLs means it can't invent a URL. Video and social sites are hidden from it, and duplicates are removed. The first step uses `tool_choice="required"`, so it must search at least once. Its picks are padded with unpicked results as backups, up to 8 candidates.
 - **`agents/answer_agent.py`:** one LLM call with no tools. It sees only the fetched pages, numbered `[1]..[n]`, and returns JSON: an answer with `[n]` markers, a verbatim supporting quote per citation, and an `insufficient_evidence` flag. Code then checks every quote against its source's text (ignoring case, spacing, quote-mark and dash differences, and allowing "..." for skipped words). That gives a free, automatic citation-support check.
-- **`orchestrator.py` → `answer_question()`:** plain Python that runs search → fetch → answer, times each stage, catches errors, and saves the run log. It reports progress through a callback instead of printing, so a frontend can reuse it.
+- **`agents/critic_agent.py`:** one JSON-mode LLM call (~1k tokens) on the draft, its quotes' verified flags, source titles and failed domains. An unreadable reply counts as "sufficient", so a glitch can never cause an extra round (D24).
+- **`orchestrator.py` → `answer_question()`:** plain Python that runs the rounds (search → fetch → answer → critic), builds the round-2 feedback, combines pages across rounds, times each agent, catches errors, and saves the run log. It reports progress through a callback instead of printing, so a frontend can reuse it.
 - **`web/app.py` + `web/static/index.html`:** the web frontend. The orchestrator emits a structured event for each step (each search, each page download, each agent finishing with its usage), and the server streams them to the browser as they happen. The page shows the agent pipeline with live status, time and cost; the answer with clickable citations and a verified badge for every quote; a live activity timeline tagged by agent; and the search agent's candidates and the fetch agent's per-page results (D23).
 - **`cli.py`:** the terminal app. It prints progress, the answer, the sources, how many quotes were verified, the cost and the log path.
 - **`agents/fetch_agent.py`** (no LLM): downloads all candidates in parallel with httpx and extracts the main text with trafilatura. It keeps the first 5 successes in ranking order and records every failure with a reason (HTTP 403, timeout, JavaScript page, PDF, ...).
@@ -106,12 +113,13 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 
 | Limit | Value |
 |---|---|
-| Search rounds | 2 |
+| Search rounds (critic loop) | 2 |
 | Queries per round | 3 |
 | Results per query | 8 |
-| Pages fetched | 5 |
+| Pages fetched per round | 5 |
+| Pages the answer agent reads (all rounds) | 8 |
 | Characters kept per page | 6,000 |
-| Tokens per run | 30,000 |
+| Tokens per run | 50,000 (raised from 30,000 for 2 rounds) |
 | Agent steps | 6 |
 
 ## 3. Technology choices (summary)
@@ -121,7 +129,7 @@ A plain-Python **orchestrator** (not an LLM) calls the agents in order and passe
 | Language | Python 3.14 | All dependencies install cleanly (D4) |
 | Search | Serper.dev | Real Google results as JSON; scraping google.com is against Google's terms (D1) |
 | LLM access | heyroute.ai gateway, OpenAI-compatible API | The user has credit there (D9) |
-| Model | `gpt-6.1-terra`, reasoning effort "low" | Cheapest gateway model verified to answer as itself and to call tools correctly (D9) |
+| Model | `gpt-6.1-sol`, reasoning effort "low" | Originally gpt-6.1-terra (D9); switched during a terra outage, after verifying identity and tool calling (D21) |
 | API format | Chat Completions | Ollama-compatible for a later local-model test (D6) |
 | Page extraction | httpx + trafilatura, parallel downloads, no headless browser | Fast (all pages in about 1 s) and simple; can't read JavaScript-only pages (D15) |
 
@@ -190,7 +198,7 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - The search agent still sometimes puts the answer it believes into a query, e.g. `site:fifa.com "Spain" "Argentina" "1-0"`. It also once added "December 2026" (today's month) to a query about a July event.
 - fifa.com pages always fail (built by JavaScript), so in one run 4 of 8 candidates were wasted on them.
 
-**Spend so far:** about $0.90 in LLM calls (estimated; mostly the two 15-question batches) and about 110 Serper searches from the free credits.
+**Spend so far (2026-12-09):** about $2.0 in LLM calls (estimated; mostly the four 15-question batches), out of the $5 budget, plus Serper searches from the free credits.
 
 ### Stage 6: evaluation tooling (built; full batch pending)
 
@@ -237,6 +245,39 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - **How it streams:** the core emits events through an optional callback, so it still has no idea a web page exists. The server runs the agents in a thread and streams one JSON line per event.
 - **Per-agent cost** (now also in every run log as `stages`): in a tomato-question run, search was 5.1 s / $0.0037, fetch 0.9 s / $0, answer 2.7 s / $0.0115. **The answer agent is the most expensive step** because it reads about 5k tokens of page text. That makes `MAX_CHARS_PER_PAGE` the main cost lever.
 - **Testing:** a live streamed run, plus a headless browser test (jsdom) that replays a captured event stream, including a simulated failure. No JS errors; web text is never inserted as HTML. Two display bugs were found and fixed (duplicate source cards; a leftover spinner after a failure).
+- **Stage 7 update:** a fourth card (Critic, with verdict and rounds), a "Round 2 of 2" indicator, round dividers in the search and fetch panels, critic verdicts in the timeline, and a banner when the answer was rewritten in round 2. Replays of a two-round run, an old one-round stream and a failure all passed with no JS errors.
+
+### Stage 7: critic agent and a second search round (D24)
+
+**Tests before the evaluation:** (A) round 1 was simulated to download nothing: the critic was skipped, round 2 was told which sites had blocked us, and it found a correct, verified answer. (B) The critic was forced to say "insufficient": round 2 searched for the gap, and the final answer cited a round-2 page.
+
+**Evaluation:** two batches back to back on the same 15 questions; critic off (max 1 round) vs. critic on (max 2 rounds).
+
+| Metric | Critic off | **Critic on** |
+|---|---|---|
+| **Correctness: LLM judge** | 93% (14 correct / 0 partial / 1 incorrect) | **97%** (14 / 1 / 0) |
+| Recall: key facts in fetched text | 93% | **100%** |
+| Recall: trusted domain fetched | 80% | **100%** |
+| Citation support | 100% | 100% |
+| Runs that used a 2nd round | 0% | 33% (5 of 15) |
+| Avg pages the answer read | 4.3 | 5.9 |
+| Avg cost per question | $0.0217 | $0.0317 (**+46%**) |
+| Avg time per question | 25 s | 47 s (gateway was slow during both batches) |
+
+**What the second round did** (each run's round-1 draft judged directly, so search luck is removed):
+
+| Q | Why round 2 ran | Round-1 draft | Final |
+|---|---|---|---|
+| q12 Oscars | 0 pages downloaded (all blocked) | none (incorrect) | **correct** |
+| q15 Spanish vs English | Draft said "sources don't establish it" | incorrect | **correct** (484M vs 390M, cited) |
+| q02 World Cup | Quote didn't show the match was *the final* | correct | correct, better supported |
+| q09 Hubble / Bush | Quote didn't connect Bush to the launch date | correct | correct, better supported |
+| q13 Einstein | Draft hedged on the false premise | correct | correct (unneeded round) |
+
+- Without round 2, this batch would have scored about 90%; with it, 97%. 2 of the 5 second rounds fixed a wrong answer, 2 strengthened the evidence, and 1 wasn't needed.
+- The critic didn't flag q14 (tomato, judged partial), because that is a missing nuance rather than unsupported evidence.
+- **Noise check:** the no-critic setup scored 97% in the earlier v2 batch and 93% here (q12 failed again because every candidate blocked us). Batch-to-batch differences of ±1 question are noise; the per-run draft comparison is the more reliable evidence.
+- **Decision:** keep the critic on. The no-pages trigger alone is free and would have saved q12 but not q15.
 
 ## 6. Problems found and how we handled them
 
@@ -278,12 +319,13 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - **Stage 8 (frontend, moved ahead of stage 7 at the user's request):** event streaming from the orchestrator, per-agent usage tracking, a FastAPI server and a live web page showing each agent's work (D23).
 - Investigated the fetch failures across all 248 logged downloads: about 36% fail, mostly because sites block automated downloads (401/403; all 401s were reuters.com), JavaScript-only pages, PDFs and timeouts. Options are listed under next steps; deferred by the user.
 - Added the summary section at the top of this writeup: how the search agent was built with tools, and how the architecture compares with supervisor and network architectures.
+- **Stage 7:** critic agent, a capped second search round with feedback, answers built from the pages of all rounds, `answer_sources` in the run log, round-aware scoring and `run_eval --max-rounds`, and a critic card in the frontend (D24). Critic off vs. on: judge 93% → 97%, evidence recall 93% → 100%, cost +46%. Round 2 turned 2 wrong drafts into correct answers.
 
 ## 8. Next steps
 
-1. **Human grading:** fill `human_verdict` in `eval/reports/20261209-145155_human.csv` and re-run `python -m eval.score 20261209-145155` to get judge-human agreement.
-2. **Stage 7:** critic / second search round when evidence is missing or pages fail (the q12 baseline failure). Compare against v2.
-3. **Search agent:** make the final pick list a tool call (`submit_selection`) to remove fallbacks; test a "don't put a guessed answer in the query" prompt.
-4. **Evaluation:** grow to 20–30 questions; run each configuration 2–3 times to measure noise.
-5. **Frontend polish (optional):** a history of past runs; showing the critic's rounds once stage 7 exists.
+1. **Human grading:** fill `human_verdict` in `eval/reports/20261209-154048_human.csv` (the critic batch) and re-run `python -m eval.score 20261209-154048` to get judge-human agreement.
+2. **Cheaper critic:** run it only when the draft flags insufficient evidence, has an unverified quote, or has few citations, then measure how much of the +46% cost that saves without losing q15-type fixes.
+3. **Evaluation:** grow to 20–30 questions; run each configuration 2–3 times to measure noise.
+4. **Search agent:** make the final pick list a tool call (`submit_selection`) to remove fallbacks; test a "don't put a guessed answer in the query" prompt.
+5. **Frontend polish (optional):** a history of past runs.
 6. **Fetch failures (deferred):** deprioritize domains that always fail in our logs (reuters.com, gao.gov, fifa.com, ...); add PDF support. A headless browser is not worth it.

@@ -1,0 +1,798 @@
+{
+  "run_id": "20261209-154302-0d2e43",
+  "started_at": "2026-12-09T15:43:02",
+  "question": "In what year did Albert Einstein win his second Nobel Prize?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-154048",
+    "qid": "q13"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts"
+        ],
+        "candidates": [
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 2,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921. Born: 14 March 1879, Ulm, Germany. Died: 18 April 1955, Princeton, NJ, USA. Affiliation at the time of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 3,
+            "title": "Award ceremony speech",
+            "url": "https://www.nobelprize.org/page/5/?np-year=1921",
+            "snippet": "Albert Einstein – Facts. Facts. more · Albert Einstein. The Nobel Prize in Physics 1921. Summary. more · Award ceremony speech. Award ceremony speech.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 4,
+            "title": "Albert Einstein – Nominations",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+            "snippet": "Albert Einstein – Nominations Nobel Prize in Physics 1921 Summary Laureates Albert Einstein Facts Nobel Prize lecture Biographical Banquet speech Documentary ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 5,
+            "title": "Albert Einstein – Nobel Lecture",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+            "snippet": "Fundamental ideas and problems of the theory of relativity Nobel Prize in Physics 1921 Summary Laureates Albert Einstein Facts. Lectures, Physics 1901-1921,",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 6,
+            "title": "Albert Einstein – Biographical",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+            "snippet": "Albert Einstein received honorary doctorate degrees in science, medicine and philosophy from many European and American universities. During the 1920's he ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 7,
+            "title": "Nobel Prize in Physics 1921 - Presentation Speech",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/ceremony-speech/",
+            "snippet": "Most discussion centres on his theory of relativity. Einstein came forward with his work on specific heat and the photoelectric effect. This latter had been ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 8,
+            "title": "The Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/physics-prize-2/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 2,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921. Born: 14 March 1879, Ulm, Germany. Died: 18 April 1955, Princeton, NJ, USA. Affiliation at the time of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 3,
+            "title": "Award ceremony speech",
+            "url": "https://www.nobelprize.org/page/5/?np-year=1921",
+            "snippet": "Albert Einstein – Facts. Facts. more · Albert Einstein. The Nobel Prize in Physics 1921. Summary. more · Award ceremony speech. Award ceremony speech.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 4,
+            "title": "Albert Einstein – Nominations",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+            "snippet": "Albert Einstein – Nominations Nobel Prize in Physics 1921 Summary Laureates Albert Einstein Facts Nobel Prize lecture Biographical Banquet speech Documentary ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 5,
+            "title": "Albert Einstein – Nobel Lecture",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+            "snippet": "Fundamental ideas and problems of the theory of relativity Nobel Prize in Physics 1921 Summary Laureates Albert Einstein Facts. Lectures, Physics 1901-1921,",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 6,
+            "title": "Albert Einstein – Biographical",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+            "snippet": "Albert Einstein received honorary doctorate degrees in science, medicine and philosophy from many European and American universities. During the 1920's he ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 7,
+            "title": "Nobel Prize in Physics 1921 - Presentation Speech",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/ceremony-speech/",
+            "snippet": "Most discussion centres on his theory of relativity. Einstein came forward with his work on specific heat and the photoelectric effect. This latter had been ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+            "rank": 8,
+            "title": "The Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/physics-prize-2/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.",
+            "date": null
+          }
+        ],
+        "notes": "The official Nobel Prize facts and award pages identify Einstein’s sole Nobel Prize as the 1921 Physics prize, correcting the question’s premise that he won a second.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.nobelprize.org Albert Einstein Nobel Prize 1921 facts\"}",
+            "result_preview": "[R1] The Nobel Prize in Physics 1921 | nobelprize.org\n     The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Albert Einstein\nFacts\n\t\t\t\tAlbert Einstein\nNobel Prize in Physics 1921\t\t\t\nBorn: 14 March 1879, Ulm, Germany\nDied: 18 April 1955, Princeton, NJ, USA\nAffiliation at the time of the award: Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik, Berlin, Germany\nPrize motivation: “for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect”\nAlbert Einstein received his Nobel Prize one year later, in 1922.\nPrize share: 1/1\nLife\nAlbert Einstein grew up in Munich, where his father founded an electrical engineering company. After studying at the ETH university in Zurich, Einstein worked at the patent office in Bern, during which time he produced several pioneering works in the field of physics. He was later employed at universities in Bern, Zurich, and Prague, and from 1914, in Berlin. After the Nazis seized power in Germany, Einstein immigrated to the US, where he worked at the Institute for Advanced Study in Princeton, New Jersey. Einstein married twice and had three children by his first marriage.\nWork\nIf metal electrodes are exposed to light, electrical sparks between them occur more readily. For this photoelectric effect to occur, the light waves must be above a certain frequency, however. According to physics theory, the light's intensity should be critical. In one of several epoch-making studies beginning in 1905, Albert Einstein explained that light consists of quanta—packets with fixed energies corresponding to certain frequencies. One such light quantum, a photon, must have a certain minimum frequency before it can liberate an electron.",
+            "chars": 1621,
+            "truncated": false,
+            "seconds": 0.6
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Nobel Prize in Physics 1921\n\t\t\t\t\t\nThe Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect\"\nAlbert Einstein received his Nobel Prize one year later, in 1922. During the selection process in 1921, the Nobel Committee for Physics decided that none of the year's nominations met the criteria as outlined in the will of Alfred Nobel. According to the Nobel Foundation's statutes, the Nobel Prize can in such a case be reserved until the following year, and this statute was then applied. Albert Einstein therefore received his Nobel Prize for 1921 one year later, in 1922.\nExplore prizes and laureates\n\t\t\t\tLook for popular awards and laureates in different fields, and discover the history of the Nobel Prize.",
+            "chars": 825,
+            "truncated": false,
+            "seconds": 0.46
+          },
+          {
+            "url": "https://www.nobelprize.org/page/5/?np-year=1921",
+            "title": "Award ceremony speech",
+            "text": "1921\nAward ceremony speech\nAward ceremony speech\nPresentation Speech by Professor H.G. Söderbaum, member of the Nobel Committee for Chemistry of , on December 10, 1922 Your Majesty, Your Royal Highnesses, Ladies and Gentlemen. One of the most fruitful ideas in the chemical research of the last century was put forward in 1869, when the Russian scientist Dmitri Ivanovitch Mendeleev drew up…\nmore\nAnatole France – Biographical\nBiographical\nAnatole France, pseudonym for Jacques Anatole Thibault (1844-1924), was the son of a Paris book dealer. He received a thorough classical education at the Collège Stanislas, a boys’ school in Paris, and for a while he studied at the École des Chartes. For about twenty years he held diverse positions, but he always had enough…\nmore\nAward ceremony speech\nAward ceremony speech\nPresentation Speech by , Permanent Secretary of the , on December 10, 1921 Anatole France was no longer a young man when, in 1881, he captured the attention of the literary public in France and subsequently in the civilized world with his curious novel, Le Crime de Sylvestre Bonnard. He had behind him a long…\nmore\nAward ceremony speech\nAward ceremony speech\nPresentation Speech by Professor , Chairman of the Nobel Committee for Physics of , on December 10, 1922 Your Majesty, Your Royal Highnesses, Ladies and Gentlemen. There is probably no physicist living today whose name has become so widely known as that of Albert Einstein. Most discussion centres on his theory of relativity. This pertains…\nmore",
+            "chars": 1522,
+            "truncated": false,
+            "seconds": 0.7
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access that is used exclusively for statistical purposes.\n\t\t\t\t\tThe technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+            "chars": 1431,
+            "truncated": false,
+            "seconds": 0.55
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Albert Einstein\nNobel Prize lecture\nLecture delivered to the Nordic Assembly of Naturalists at Gothenburg, July 11, 1923\nFundamental ideas and problems of the theory of relativity\nRead the Nobel Lecture\nEnglish\nPdf 311 kB\nGerman\nPdf 3.57 MB\nCopyright © The Nobel Foundation 1923\nExplore prizes and laureates\n\t\t\t\tLook for popular awards and laureates in different fields, and discover the history of the Nobel Prize.",
+            "chars": 415,
+            "truncated": false,
+            "seconds": 0.42
+          }
+        ],
+        "failures": [],
+        "unused": [
+          "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+          "https://www.nobelprize.org/prizes/physics/1921/ceremony-speech/",
+          "https://www.nobelprize.org/physics-prize-2/"
+        ]
+      },
+      "answer": {
+        "text": "The provided sources do not establish that Albert Einstein won a second Nobel Prize. They identify his Nobel Prize as the 1921 Physics prize, received in 1922 [2].",
+        "citations": [
+          {
+            "source": 2,
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "quote": "Albert Einstein therefore received his Nobel Prize for 1921 one year later, in 1922.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": true,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "insufficient",
+        "missing": "Evidence establishing whether Einstein ever won a second Nobel Prize, so the question’s premise can be addressed directly.",
+        "suggested_queries": [
+          "site.nobelprize.org Albert Einstein only one Nobel Prize",
+          "site.nobelprize.org multiple Nobel Prize laureates Einstein"
+        ],
+        "reason": "The draft explicitly flags insufficient evidence and establishes only the date of Einstein’s 1921 prize, without resolving whether he won a second.",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 7.6,
+          "llm_calls": 2,
+          "input_tokens": 9349,
+          "output_tokens": 98,
+          "searches": 1,
+          "cost_usd": 0.012652
+        },
+        "fetch": {
+          "seconds": 1.2,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 3.4,
+          "llm_calls": 1,
+          "input_tokens": 5997,
+          "output_tokens": 86,
+          "searches": 0,
+          "cost_usd": 0.004828
+        },
+        "critic": {
+          "seconds": 3.6,
+          "llm_calls": 1,
+          "input_tokens": 4850,
+          "output_tokens": 98,
+          "searches": 0,
+          "cost_usd": 0.01068
+        }
+      }
+    },
+    {
+      "number": 2,
+      "search": {
+        "queries": [
+          "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+          "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+          "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize"
+        ],
+        "candidates": [
+          {
+            "query": "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+            "rank": 3,
+            "title": "Albert Einstein – Questions and answers",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/",
+            "snippet": "According to the statutes, a reserved prize can be awarded the year after, and Albert Einstein was awarded the 1921 Nobel Prize in Physics in ...",
+            "date": "Jan 25, 2008"
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 1,
+            "title": "All Nobel Prizes in Physics",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "snippet": "All Nobel Prizes in Physics. The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 5,
+            "title": "All Nobel Prizes",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/",
+            "snippet": "Below, you can view the full list of Nobel Prizes and Nobel Prize laureates. Find all prizes in | physics | chemistry | physiology or medicine | literature | ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 4,
+            "title": "Facts on the Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics-2/",
+            "snippet": "48 physics prizes have been given to one laureate* only. 33 physics prizes have been shared by two laureates. 39 physics prizes have been shared ...",
+            "date": "Oct 5, 2009"
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 3,
+            "title": "FAQ - Frequently asked questions",
+            "url": "https://www.nobelprize.org/frequently-asked-questions/",
+            "snippet": "The Nobel Prize. Why is there a Nobel Prize? Who was Alfred Nobel? How long have you been awarding the Nobel Prizes? What are the Nobel Prize categories?",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 6,
+            "title": "Press release: The 2017 Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+            "snippet": "3 October 2017. The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2017 with one half to. Rainer Weiss",
+            "date": "Oct 3, 2017"
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 7,
+            "title": "In-depth",
+            "url": "https://www.nobelprize.org/in-depth/",
+            "snippet": "Albert Einstein with his violin 'Lina'. Photo: Public domain. In-depth. Nobel Prize laureates share their thoughts.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 8,
+            "title": "Monthly quiz answers",
+            "url": "https://www.nobelprize.org/monthly-quiz/",
+            "snippet": "Albert Einstein is the second most viewed and Marie Curie comes in third. Monthly June 2024. Quiz question. A young Nobel Prize laureate. Lawrence Bragg, who ...",
+            "date": null
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 1,
+            "title": "All Nobel Prizes in Physics",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "snippet": "All Nobel Prizes in Physics. The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 2,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein \"for his services to Theoretical Physics, and especially for his discovery of the law of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 3,
+            "title": "FAQ - Frequently asked questions",
+            "url": "https://www.nobelprize.org/frequently-asked-questions/",
+            "snippet": "The Nobel Prize. Why is there a Nobel Prize? Who was Alfred Nobel? How long have you been awarding the Nobel Prizes? What are the Nobel Prize categories?",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 4,
+            "title": "Facts on the Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics-2/",
+            "snippet": "48 physics prizes have been given to one laureate* only. 33 physics prizes have been shared by two laureates. 39 physics prizes have been shared ...",
+            "date": "Oct 5, 2009"
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 5,
+            "title": "All Nobel Prizes",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/",
+            "snippet": "Below, you can view the full list of Nobel Prizes and Nobel Prize laureates. Find all prizes in | physics | chemistry | physiology or medicine | literature | ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 6,
+            "title": "Press release: The 2017 Nobel Prize in Physics",
+            "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+            "snippet": "3 October 2017. The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2017 with one half to. Rainer Weiss",
+            "date": "Oct 3, 2017"
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 7,
+            "title": "In-depth",
+            "url": "https://www.nobelprize.org/in-depth/",
+            "snippet": "Albert Einstein with his violin 'Lina'. Photo: Public domain. In-depth. Nobel Prize laureates share their thoughts.",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+            "rank": 8,
+            "title": "Monthly quiz answers",
+            "url": "https://www.nobelprize.org/monthly-quiz/",
+            "snippet": "Albert Einstein is the second most viewed and Marie Curie comes in third. Monthly June 2024. Quiz question. A young Nobel Prize laureate. Lawrence Bragg, who ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+            "rank": 1,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921. Born: 14 March 1879, Ulm, Germany. Died: 18 April 1955, Princeton, NJ, USA. Affiliation at the time of the ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+            "rank": 2,
+            "title": "Albert Einstein – Nominations",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+            "snippet": "Discover who nominated this laureate for the Nobel Prize, and if the laureate nominated anyone else for the prize. Use the map to explore which countries ...",
+            "date": null
+          },
+          {
+            "query": "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+            "rank": 3,
+            "title": "Albert Einstein – Questions and answers",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/",
+            "snippet": "According to the statutes, a reserved prize can be awarded the year after, and Albert Einstein was awarded the 1921 Nobel Prize in Physics in ...",
+            "date": "Jan 25, 2008"
+          },
+          {
+            "query": "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+            "rank": 4,
+            "title": "Albert Einstein – Biographical",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+            "snippet": "Albert Einstein received honorary doctorate degrees in science, medicine and philosophy from many European and American universities. During the 1920's he ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 1,
+            "title": "The Nobel Prize in Physics 1921",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "snippet": "The Nobel Prize in Physics 1921 was awarded to Albert Einstein. Albert Einstein received his Nobel Prize one year later, in 1922.",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 2,
+            "title": "Albert Einstein – Facts",
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+            "snippet": "Albert Einstein Nobel Prize in Physics 1921 Born: 14 March 1879, Ulm, Germany Died: 18 April 1955, Albert Einstein received his Nobel Prize one year later, in ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 3,
+            "title": "The dramatic story behind general relativity's Nobel Prize snub",
+            "url": "https://www.advancedsciencenews.com/the-dramatic-story-behind-general-relativitys-nobel-prize-snub/",
+            "snippet": "On 9 November 1922, the Royal Swedish Academy of Sciences voted to award Albert Einstein the previously reserved 1921 Nobel Prize in Physics ...",
+            "date": "Aug 10, 2022"
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 4,
+            "title": "Albert Einstein",
+            "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+            "snippet": "He received the 1921 Nobel Prize in Physics for \"his services to theoretical physics, and especially for his discovery of the law of the photoelectric effect\".",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 5,
+            "title": "Albert Einstein – Nobel Prize in Physics 1921 | University of Zurich",
+            "url": "https://www.uzh.ch/en/researchinnovation/excellence/nobelprize/einstein.html",
+            "snippet": "From 1909 to 1911 he was Professor for Theoretical Physics at the University of Zurich. Nobel Prize in Physics 1921. “for his services to theoretical physics, ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 6,
+            "title": "Albert Einstein's Nobel Prize in Physics 1921",
+            "url": "https://www.facebook.com/nobelprize/posts/albert-einstein-was-awarded-the-nobel-prize-in-physics-1921-for-his-services-to-/813271400834691/",
+            "snippet": "Albert Einstein was awarded the Nobel Prize in Physics 1921 \"for his services to Theoretical Physics, and especially for his discovery of the law ...",
+            "date": null
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 7,
+            "title": "The 100th Anniversary of Einstein's Nobel Prize: Facts and Fiction",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/andp.202200305",
+            "snippet": "In 1921, Einstein's place in physics received unambiguous nominational confirmation, including comparatively broad international support from ...",
+            "date": "Aug 5, 2022"
+          },
+          {
+            "query": "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize",
+            "rank": 8,
+            "title": "Albert Einstein – The Official Website of Albert Einstein",
+            "url": "https://www.alberteinstein.com/",
+            "snippet": "In 1921 he received the Nobel Prize in Physics for his “services to theoretical physics”, and in particular his discovery of the photoelectric effect, a ...",
+            "date": null
+          }
+        ],
+        "notes": "Nobel Prize sources identify Einstein as receiving the 1921 Physics Prize, while comprehensive Nobel laureate lists and prize statistics provide evidence that he did not receive a second Nobel Prize; therefore there is no year for a second award.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:nobelprize.org multiple Nobel Prize laureates Einstein second prize\"}",
+            "result_preview": "[R1] All Nobel Prizes in Physics | nobelprize.org\n     All Nobel Prizes in Physics. The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026.\n[R2] FAQ -"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award\"}",
+            "result_preview": "[R8] Albert Einstein – Questions and answers | nobelprize.org (Jan 25, 2008)\n     According to the statutes, a reserved prize can be awarded the year after, and Albert Einstein was awarded the 1921 No"
+          },
+          {
+            "step": 3,
+            "tool": "web_search",
+            "args": "{\"query\":\"Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize\"}",
+            "result_preview": "[R9] The dramatic story behind general relativity's Nobel Prize snub | advancedsciencenews.com (Aug 10, 2022)\n     On 9 November 1922, the Royal Swedish Academy of Sciences voted to award Albert Einst"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/",
+            "title": "Nobel Prize in Physics 1921",
+            "text": "Albert Einstein\nQuestions and Answers\nQuestion: When was Albert Einstein born?\nAnswer: Albert Einstein was born on 14 March 1879.\nQuestion: Where was he born?\nAnswer: He was born in Ulm, Germany.\nQuestion: When did he die?\nAnswer: He died 18 April 1955 in Princeton, New Jersey, USA.\nQuestion: Who were his parents?\nAnswer: His father was Hermann Einstein and his mother was Pauline Einstein (born Koch).\nQuestion: Did he have any sisters and brothers?\nAnswer: He had one sister named Maja.\nQuestion: Did he marry and have children?\nAnswer: He was married to Mileva Marić between 1903 and 1919. They had three children, Lieserl (born 1902), Hans Albert (born 1904) and Eduard (born 1910). He married Elsa Löwenthal in 1919 and they lived together until her death in 1936.\nQuestion: Where did he receive his education?\nAnswer: He received his main education at the following schools:\nCatholic elementary school in Munich, Germany (1885-1888)\nLuitpold Gymnasium in Munich, Germany (1888-1894)\nCantonal school in Aarau, Switzerland (1895-1896)\nSwiss Federal Institute of Technology in Zurich, Switzerland (1896-1900)\nPh.D. from Zurich University, Switzerland (1905)\nQuestion: When was Albert Einstein awarded the Nobel Prize in Physics?\nAnswer: The Nobel Prize Awarding Institution, the Royal Swedish Academy of Sciences, decided to reserve the Nobel Prize in Physics in 1921, and therefore no Physics Prize was awarded that year. According to the statutes, a reserved prize can be awarded the year after, and Albert Einstein was awarded the 1921 Nobel Prize in Physics in 1922.\nQuestion: Did Albert Einstein attend the Nobel Prize Award Ceremony?\nAnswer: The Nobel Prize was announced on 9 November 1922. Being too remote from Sweden, Albert Einstein could not attend the Nobel Prize Award Ceremony in Stockholm on 10 December the same year.\nQuestion: For what did he receive the Nobel Prize?\nAnswer: Einstein was rewarded for his many contributions to theoretical physics, and especially for his discovery of the law of the photoelectric effect.\nQuestion: What is the photoelectric effect?\nAnswer: The photoelectric effect is a phenomenon in which electrons are emitted from the surface of matter (usually metals) when light shines upon it. Einstein explained the effect by proposing that light consists of small particles, or quanta, called photons, which carry energy that is proportional to the frequency of light. The electrons in the matter that absorb the energy of the photon get ejected. These findings were published in 1905 in the paper “On a Heuristic Viewpoint Concerning the Production and Transformation of Light”. Einstein’s observations that the photoelectric effect could only be explained if light behaves like a particle, not a wave, was instrumental in establishing the hypothesis that light can behave both like a wave and a particle.\nQuestion: What are the practical applications of the photoelectric effect?\nAnswer: The photoelectric effect is very important for our daily life. It is the basis for photosynthesis, which is like a very effective solar cell where sunlight is absorbed by plants to make them grow. The effect also forms the basis for a variety of devices such as photodiodes, which are used in light detection within fibre optics, telecommunications networks, solar cells, imaging and many other applications.\nQuestion: When did he deliver his Nobel Lecture?\nAnswer: He gave his Nobel Lecture on 11 July 1923 in Gothenburg, Sweden.\nQuestion: What other scientific accomplishments is Albert Einstein known for?\nAnswer: Albert Einstein is one of the most influential physicists in the 20th century. In 1905 Einstein published four landmark papers in physics – on the photoelectric effect, Brownian motion, the special theory of relativity and equivalence of matter and energy (E=mc2). The year 2005 was named the “World Year of Physics” in recognition of the 100th anniversary of Einstein’s publications. Einstein is also well known for his general relativity theory published 1915 that complements his special relativity theory of 1905.\nFirst published 25 January 2008",
+            "chars": 4104,
+            "truncated": false,
+            "seconds": 1.25
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "title": "All Nobel Prizes in Physics",
+            "text": "The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026. John Bardeen is the only laureate who has been awarded the Nobel Prize in Physics twice, in 1956 and 1972. This means that a total of 230 individuals have received the Nobel Prize in Physics. Click on the links to get more information.\nFind all prizes in | physics | chemistry | physiology or medicine | literature | peace | economic sciences | all categories\nNobel Prize in Physics 2026\n\t\t“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”\t\nNobel Prize in Physics 2025\n\t\t“for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit”\t\nNobel Prize in Physics 2024\n\t\t“for foundational discoveries and inventions that enable machine learning with artificial neural networks”\t\nNobel Prize in Physics 2023\n\t\t“for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter”\t\nNobel Prize in Physics 2022\n\t\t“for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science”\t\nNobel Prize in Physics 2021\n\t\t\t\t“for groundbreaking contributions to our understanding of complex physical systems”\t\t\t\n\t\t“for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming”\t\n\t\t“for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales”\t\nNobel Prize in Physics 2020\n\t\t“for the discovery that black hole formation is a robust prediction of the general theory of relativity”\t\n\t\t“for the discovery of a supermassive compact object at the centre of our galaxy”",
+            "chars": 1792,
+            "truncated": false,
+            "seconds": 0.34
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/",
+            "title": "All Nobel Prizes",
+            "text": "Between 1901 and 2026, the Nobel Prizes and the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel were awarded 639 times to 1,036 people and organisations. With some receiving the Nobel Prize more than once, this makes a total of 1,000 individuals and 28 organisations. Below, you can view the full list of Nobel Prizes and Nobel Prize laureates.\nFind all prizes in | physics | chemistry | physiology or medicine | literature | peace | economic sciences | all categories\n2026\nNobel Prize in Physics 2026\n\t\t“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”\t\nNobel Prize in Chemistry 2026\n\t\t“for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis”\t\nNobel Prize in Physiology or Medicine 2026\n\t\t“for their discoveries concerning light-gated ion channels and optogenetics”\t\nNobel Prize in Literature 2026\n\t\t“for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature”\t\nNobel Peace Prize 2026\n\t\t“for her efforts to promote peace and international law”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026\n\t\t“for microeconomic foundations of macroeconomic stabilisation”\t\n2025\nNobel Prize in Physics 2025\n\t\t“for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit”\t\nNobel Prize in Chemistry 2025\n\t\t“for the development of metal–organic frameworks”\t\nNobel Prize in Physiology or Medicine 2025\n\t\t“for their discoveries concerning peripheral immune tolerance”\t\nNobel Prize in Literature 2025\n\t\t“for his compelling and visionary oeuvre that, in the midst of apocalyptic terror, reaffirms the power of art”\t\nNobel Peace Prize 2025\n\t\t“for her tireless work promoting democratic rights for the people of Venezuela and for her struggle to achieve a just and peaceful transition from dictatorship to democracy”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2025\n\t\t\t\t“for having explained innovation-driven economic growth”\t\t\t\n\t\t“for having identified the prerequisites for sustained growth through technological progress”\t\n\t\t“for the theory of sustained growth through creative destruction”\t\n2024\nNobel Prize in Physics 2024\n\t\t“for foundational discoveries and inventions that enable machine learning with artificial neural networks”\t\nNobel Prize in Chemistry 2024\n\t\t“for computational protein design”\t\n\t\t“for protein structure prediction”\t\nNobel Prize in Physiology or Medicine 2024\n\t\t“for the discovery of microRNA and its role in post-transcriptional gene regulation”\t\nNobel Prize in Literature 2024\n\t\t“for her intense poetic prose that confronts historical traumas and exposes the fragility of human life”\t\nNobel Peace Prize 2024\n\t\t“for its efforts to achieve a world free of nuclear weapons and for demonstrating through witness testimony that nuclear weapons must never be used again”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2024\n\t\t“for studies of how institutions are formed and affect prosperity”\t\n2023\nNobel Prize in Physics 2023\n\t\t“for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter”\t\nNobel Prize in Chemistry 2023\n\t\t“for the discovery and synthesis of quantum dots”\t\nNobel Prize in Physiology or Medicine 2023\n\t\t“for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19”\t\nNobel Prize in Literature 2023\n\t\t“for his innovative plays and prose which give voice to the unsayable”\t\nNobel Peace Prize 2023\n\t\t“for her fight against the oppression of women in Iran and her fight to promote human rights and freedom for all”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2023\n\t\t“for having advanced our understanding of women’s labour market outcomes”\t\n2022\nNobel Prize in Physics 2022\n\t\t“for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science”\t\nNobel Prize in Chemistry 2022\n\t\t“for the development of click chemistry and bioorthogonal chemistry”\t\nNobel Prize in Physiology or Medicine 2022\n\t\t“for his discoveries concerning the genomes of extinct hominins and human evolution”\t\nNobel Prize in Literature 2022\n\t\t“for the courage and clinical acuity with which she uncovers the roots, estrangements and  collective restraints of personal memory”\t\nNobel Peace Prize 2022\n\t\t“The Peace Prize laureates represent civil society in their home countries. They have for many years promoted the right to criticise power and protect the fundamental rights of citizens. They have made an outstanding effort to document war crimes, human right abuses and the abuse of power. Together they demonstrate the significance of civil society for peace and democracy”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2022\n\t\t“for research on banks and financial crises”\t\n2021\nNobel Prize in Physics 2021\n\t\t\t\t“for groundbreaking contributions to our understanding of complex physical systems”\t\t\t\n\t\t“for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming”\t\n\t\t“for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales”\t\nNobel Prize in Chemistry 2021\n\t\t“for the development of asymmetric organocatalysis”\t\nNobel Prize in Physiology or Medicine 2021\n\t\t“for their discoveries of receptors for temperature and touch”\t\nNobel Prize in Literature 2021\n\t\t“for his uncompromising and compassionate penetration of the effects of colonialism and the fate of the refugee in the gulf between cultures and continents”\t\nNobel Peace Prize 2021\n\t\t“for their efforts to safeguard freedom of expression, which is a precondition for democracy and lasting peace”\t\nSveriges Riksbank Prize in Economic Sciences in Memory of Alf",
+            "chars": 7088,
+            "truncated": true,
+            "seconds": 0.41
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics-2/",
+            "title": "Facts on the Nobel Prize in Physics",
+            "text": "On 27 November 1895, Alfred Nobel signed his last will and testament, giving the largest share of his fortune to a series of prizes, the Nobel Prizes. As described in Nobel’s will, one part was dedicated to “the person who shall have made the most important discovery or invention within the field of physics”. Learn more about the Nobel Prize in Physics from 1901 to 2026.\nNumber of Nobel Prizes in Physics\n120 Nobel Prizes in Physics have been awarded since 1901. It was not awarded on six occasions: in 1916, 1931, 1934, 1940, 1941, and 1942.\nWhy were the Nobel Prizes not awarded in those years? In the statutes of the Nobel Foundation it says: “If none of the works under consideration is found to be of the importance indicated in the first paragraph, the prize money shall be reserved until the following year. If, even then, the prize cannot be awarded, the amount shall be added to the Foundation’s restricted funds.” During World War I and II, fewer Nobel Prizes were awarded.\nShared and unshared Nobel Prizes in Physics\n48 physics prizes have been given to one laureate* only.\n33 physics prizes have been shared by two laureates.\n39 physics prizes have been shared between three laureates.\nWhy is that? In the statutes of the Nobel Foundation it says: “A prize amount may be equally divided between two works, each of which is considered to merit a prize. If a work that is being rewarded has been produced by two or three persons, the prize shall be awarded to them jointly. In no case may a prize amount be divided between more than three persons.”\nNumber of Nobel Prize laureates in physics\nThe Nobel Prize in Physics has been awarded to 231 laureates 1901–2026. As John Bardeen has been awarded twice there are 230 individuals who have been awarded the Nobel Prize in Physics since 1901.\nList of all Nobel Prize laureates in Physics\nYoungest physics laureate\nTo date, the youngest Nobel Prize laureate in physics is Lawrence Bragg, who was 25 years old when he was awarded the Nobel Prize together with his father in 1915.\nOldest physics laureate\nNobel Prize in Physics 2018\n\t\t\t\t“for groundbreaking inventions in the field of laser physics”\t\t\t\n\t\t“for the optical tweezers and their application to biological systems”\t\nFemale Nobel Prize laureates in physics\nOf the 230 individuals awarded the Nobel Prize in Physics, 5 are women.\nList of all female Nobel Prize laureates\nMultiple Nobel Prize laureates in physics\nJohn Bardeen is the only person who has received the Nobel Prize in Physics twice, year 1956 and 1972 . Marie Curie was awarded the Nobel Prize twice, once in physics 1903 and once in chemistry 1911.\nSee the list of multiple Nobel Prize laureates within other Nobel Prize categories here\nPosthumous Nobel Prizes in Physics\nThere have been no posthumous Nobel Prizes in Physics. From 1974, the Statutes of the Nobel Foundation stipulate that a prize cannot be awarded posthumously, unless death has occurred after the announcement of the Nobel Prize. Before 1974, the Nobel Prize has only been awarded posthumously twice: to Dag Hammarskjöld (Nobel Peace Prize 1961) and Erik Axel Karlfeldt (Nobel Prize in Literature 1931).\nFamily Nobel Prize laureates in physics\nMarried couples\nMarie Curie and Pierre Curie were awarded the Nobel Prize in Physics in 1903. Marie Curie was awarded the Nobel Prize a second time in 1911, this time receiving the Nobel Prize in Chemistry. (One of Marie and Pierre Curie’s daughters, Irène Joliot-Curie , was awarded the Nobel Prize in Chemistry in 1935 together with her husband Frédéric Joliot.)\nFather & son\nThe Nobel Prize medal in physics\nThe Nobel Prize medal in physics was designed by Swedish sculptor and engraver Erik Lindberg and represents Nature in the form of a goddess resembling Isis, emerging from the clouds and holding in her arms a cornucopia. The veil which covers her cold and austere face is held up by the Genius of Science.\nMore about the Nobel Prize medal in physics\nThe Nobel Prize diplomas\nEach Nobel Prize diploma is a unique work of art, created by foremost Swedish and Norwegian artists and calligraphers.\nMore about the Nobel Prize diplomas\nThe Nobel Prize money\nAlfred Nobel left most of his estate, more than SEK 31 million (today approximately SEK 2,2 billion) to be converted into a fund and invested in “safe securities.” The income from the investments was to be “distributed annually in the form of prizes to those who during the preceding year have conferred the greatest benefit to humankind.”\nThe Nobel Prize amount for 2026 is set at Swedish kronor (SEK) 12.0 million per full Nobel Prize.\nMore about the Nobel Prize money\n*Why “laureate”?\nWhy are the individuals and organisations awarded a Nobel Prize called Nobel Prize laureate? The word “laureate” refers to being signified by the laurel wreath. In Greek mythology, the god Apollo is represented wearing a laurel wreath on his head. A laurel wreath is a circular Crown made of branches and leaves of the bay laurel (in Latin: Laurus nobilis). In Ancient Greece, laurel wreaths were awarded to victors as a sign of honour – both in athletic competitions and in poetic meets.\nMore facts on the Nobel Prizes\nFirst published 5 October 2009.",
+            "chars": 5193,
+            "truncated": false,
+            "seconds": 0.51
+          },
+          {
+            "url": "https://www.nobelprize.org/frequently-asked-questions/",
+            "title": "FAQ – Frequently asked questions",
+            "text": "Do you have questions about the Nobel Prize and the Nobel Prize laureates? You’re in the right place. Keep scrolling down to find answers to our most commonly asked questions.\nThe Nobel Prize\nNobel Prize laureates\nHow Nobel Prize laureates are chosen\nThe Nobel Prize award ceremonies\nThe Nobel Prize\nWhy is there a Nobel Prize?\nThe Nobel Prize was set up when businessman and entrepreneur Alfred Nobel died and left the majority of his fortune to the establishment of prizes in physics, chemistry, physiology or medicine, literature and peace. His will stated that the prizes should be awarded to “those who, during the preceding year, shall have conferred the greatest benefit to humankind.” \nFind out more about the establishment of the Nobel Prizes\nWho was Alfred Nobel?\nAlfred Nobel was an inventor, entrepreneur, scientist and businessman who also wrote poetry and drama. His varied interests are reflected in the Nobel Prizes which he laid the foundation for in 1895 in his last will and testament.\nLearn more about Alfred Nobel\nHow long have you been awarding Nobel Prizes?\nThe first Nobel Prizes were awarded in 1901 and they have been awarded annually since then. There have been years in that time when the Nobel Prizes have not been awarded - mostly during World War I (1914–1918) and II (1939–1945).\nSee a full list of all Nobel Prizes\nWhat are the Nobel Prize categories?\nThe Nobel Prize categories are physics, chemistry, physiology or medicine, literature and peace – these were laid out in the will of Alfred Nobel. In 1968, Sveriges Riksbank (Sweden’s central bank) established the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel.\nWhy isn’t there a Nobel Prize in mathematics, engineering, biology or environmental science?\nThe Nobel Prizes were designated in the will of Alfred Nobel and are in physics, chemistry, physiology or medicine, literature and peace. The economics prize was established much later and is a memorial prize, as indicated by its full name: the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel. Its addition was an exception, to celebrate the tercentenary of Sweden’s central bank in 1968.\nWhy is the Nobel Peace Prize awarded in Norway?\nIn his will Alfred Nobel laid out who he wanted to be responsible for the selection of the Nobel Prize laureates. The prizes were to be awarded by Swedish institutions – apart from the peace prize, whose award was to be decided by a committee of five persons elected by the Norwegian Parliament.\nDuring Nobel’s lifetime Sweden and Norway were joined in a union but we still don’t know exactly why Alfred Nobel chose for the peace prize to be awarded in Norway. However as the prize committee is located in Oslo, it follows that the prize is also awarded there.\nMore about the Norwegian Nobel committee\nWhere does the prize money come from?\nWhen Alfred Nobel died leaving the majority of his fortune to the establishment of the Nobel Prize he stated that the money should be converted into a fund and invested in “safe securities.” Today the interest earned on that money is used to fund the Nobel Prizes.\nMore about the prize money\nIs it possible to revoke a Nobel Prize?\nNo. Neither Alfred Nobel’s will nor the statutes of the Nobel Foundation mention any such possibility.\nRead a Q&A with Olav Njølstad, Director of the Norwegian Nobel Institute on this topic\nNobel Prize laureates\nWhy are they called Nobel Prize laureates?\nThe word “laureate” refers to being signified by the laurel wreath. In ancient Greece, laurel wreaths were awarded to victors as a sign of honour. Put that together with the Nobel Prize and we get “Nobel Prize laureate”.\nMore Nobel Prize facts\nHow many people can share the same Nobel Prize?\nA Nobel Prize can be shared by up to three individuals, or in the case of the peace prize, it can also be awarded to an organisation. The rule that a prize can only be awarded to three people comes from the statutes of the Nobel Foundation, which is responsible for fulfilling the intentions of Nobel’s will. It specifically states: “In no case may a prize amount be divided between more than three persons.”\nRead the statutes of the Nobel Foundation\nCan you award a prize posthumously?\nNo, a Nobel Prize cannot be awarded posthumously.\nHowever, since 1974, if the recipient dies after the prize has been announced they can still be awarded it. Previously, a person could be awarded a prize posthumously if they had already been nominated before 1 February of the same year, which was true of Erik Axel Karlfeldt (Nobel Prize in Literature 1931) and Dag Hammarskjöld (Nobel Peace Prize, 1961).\nFollowing the 2011 announcement of the Nobel Prize in Physiology or Medicine, it was discovered that one of the medicine laureates, Ralph Steinman, had passed away three days earlier. The Board of the Nobel Foundation examined the statutes, and came to the conclusion that Ralph Steinman should continue to remain a Nobel Prize laureate, as the Nobel Assembly at Karolinska Institutet had announced the 2011 Nobel Prize laureates in physiology or medicine without knowing of his death.\nRead the statutes of the Nobel Foundation\nCan someone affiliated with an organisation (like the EU or the IPCC) which was awarded the Nobel Peace Prize claim to have received the honour?\nWhen an organisation is awarded the Nobel Peace Prize the organisation becomes the laureate, not the individuals working there. Therefore those people connected to or working for a Nobel Prize awarded organisation cannot in any way refer to themselves personally as a Nobel Prize laureate.\nHow do you look upon criticism of Nobel Peace Prize laureates after they have been awarded?\nFor answers to this and other questions about the Nobel Peace Prize read a Q&A with Olav Njølstad, Director of the Norwegian Nobel Institute\nHow can I contact a Nobel Prize laureate?\nThe Nobel Foundation does not disclose addresses to Nobel Prize laureates out of courtesy. Please contact the institution, or",
+            "chars": 16488,
+            "truncated": true,
+            "seconds": 0.34
+          }
+        ],
+        "failures": [],
+        "unused": [
+          "https://www.nobelprize.org/prizes/physics/2017/press-release/",
+          "https://www.nobelprize.org/in-depth/",
+          "https://www.nobelprize.org/monthly-quiz/"
+        ]
+      },
+      "answer": {
+        "text": "The provided sources do not establish a second Nobel Prize for Einstein. They identify his 1921 Nobel Prize in Physics, received in 1922 [2], and state that John Bardeen alone won the Physics prize twice [7].",
+        "citations": [
+          {
+            "source": 2,
+            "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+            "quote": "Albert Einstein therefore received his Nobel Prize for 1921 one year later, in 1922.",
+            "verified": true
+          },
+          {
+            "source": 7,
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "quote": "John Bardeen is the only laureate who has been awarded the Nobel Prize in Physics twice, in 1956 and 1972.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": true,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 79.4,
+          "llm_calls": 4,
+          "input_tokens": 7565,
+          "output_tokens": 199,
+          "searches": 3,
+          "cost_usd": 0.012338
+        },
+        "fetch": {
+          "seconds": 1.2,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 5.0,
+          "llm_calls": 1,
+          "input_tokens": 8734,
+          "output_tokens": 134,
+          "searches": 0,
+          "cost_usd": 0.018808
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The provided sources do not establish a second Nobel Prize for Einstein. They identify his 1921 Nobel Prize in Physics, received in 1922 [2], and state that John Bardeen alone won the Physics prize twice [7].",
+    "citations": [
+      {
+        "source": 2,
+        "url": "https://www.nobelprize.org/prizes/physics/1921/summary/",
+        "quote": "Albert Einstein therefore received his Nobel Prize for 1921 one year later, in 1922.",
+        "verified": true
+      },
+      {
+        "source": 7,
+        "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+        "quote": "John Bardeen is the only laureate who has been awarded the Nobel Prize in Physics twice, in 1956 and 1972.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+    "https://www.nobelprize.org/prizes/physics/1921/summary/",
+    "https://www.nobelprize.org/page/5/?np-year=1921",
+    "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+    "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+    "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/",
+    "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+    "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 36495,
+    "cached_input_tokens": 12544,
+    "output_tokens": 615,
+    "llm_calls": 9,
+    "unpriced_llm_calls": 0,
+    "searches": 4,
+    "pages_fetched": 10,
+    "cost_usd": 0.059306,
+    "summary": "~$0.05931 (36,495 in / 615 out tokens, 9 LLM calls, 4 searches, 10 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 87.0,
+    "fetch": 2.4,
+    "answer": 8.4,
+    "critic": 3.6,
+    "total": 101.5
+  },
+  "stages": {
+    "search": {
+      "seconds": 87.0,
+      "llm_calls": 6,
+      "input_tokens": 16914,
+      "output_tokens": 297,
+      "searches": 4,
+      "cost_usd": 0.02499
+    },
+    "fetch": {
+      "seconds": 2.4,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 8.4,
+      "llm_calls": 2,
+      "input_tokens": 14731,
+      "output_tokens": 220,
+      "searches": 0,
+      "cost_usd": 0.023636
+    },
+    "critic": {
+      "seconds": 3.6,
+      "llm_calls": 1,
+      "input_tokens": 4850,
+      "output_tokens": 98,
+      "searches": 0,
+      "cost_usd": 0.01068
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site:nobelprize.org Albert Einstein Nobel Prize 1921 facts",
+      "site:nobelprize.org multiple Nobel Prize laureates Einstein second prize",
+      "site:nobelprize.org/prizes/physics/1921/einstein Albert Einstein Nobel Prize laureate 1921 only award",
+      "Albert Einstein won only one Nobel Prize 1921 official biography Nobel Prize"
+    ],
+    "urls_fetched": [
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "https://www.nobelprize.org/prizes/physics/1921/summary/",
+      "https://www.nobelprize.org/page/5/?np-year=1921",
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/nominations/",
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/lecture/",
+      "https://www.nobelprize.org/prizes/physics/1921/einstein/questions-and-answers/",
+      "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+      "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/",
+      "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics-2/",
+      "https://www.nobelprize.org/frequently-asked-questions/"
+    ],
+    "urls_failed": [],
+    "rounds": 2,
+    "critic_verdicts": [
+      "insufficient"
+    ],
+    "answer": "The provided sources do not establish a second Nobel Prize for Einstein. They identify his 1921 Nobel Prize in Physics, received in 1922 [2], and state that John Bardeen alone won the Physics prize twice [7].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.059306,
+    "total_seconds": 101.5
+  }
+}

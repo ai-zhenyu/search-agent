@@ -1,0 +1,78 @@
+{
+  "batch_id": "20261209-153835",
+  "label": "v2 repeat: no critic (max 1 round)",
+  "seconds": 132.2,
+  "runs": {
+    "q01": "20261209-153835-ef05f3",
+    "q02": "20261209-153835-0702f1",
+    "q03": "20261209-153835-ceb276",
+    "q04": "20261209-153845-5b6309",
+    "q05": "20261209-153850-abec53",
+    "q06": "20261209-153855-ba0ca3",
+    "q07": "20261209-153906-63ced6",
+    "q08": "20261209-153947-316f2f",
+    "q09": "20261209-153949-4860bb",
+    "q10": "20261209-153951-e51a11",
+    "q11": "20261209-153958-9a2c83",
+    "q12": "20261209-154002-647419",
+    "q13": "20261209-154009-fba9c1",
+    "q14": "20261209-154021-ff6176",
+    "q15": "20261209-154026-7e00a2"
+  },
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  }
+}

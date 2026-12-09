@@ -1,0 +1,398 @@
+{
+  "run_id": "20261209-153906-63ced6",
+  "started_at": "2026-12-09T15:39:06",
+  "question": "What is the exact speed of light in a vacuum, in metres per second?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q07"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "exact speed of light in vacuum metres per second SI definition 299792458 NIST"
+        ],
+        "candidates": [
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 2,
+            "title": "CODATA Value: speed of light in vacuum",
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "snippet": "speed of light in vacuum $c$. Numerical value, 299 792 458 m s-1. Standard uncertainty, (exact). Relative standard uncertainty, (exact).",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 6,
+            "title": "SP 330 - Section 2",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+            "snippet": "the speed of light in vacuum is a constant of nature, denoted by c, whose value in SI units is given by the relation c = 299 792 458 m/s",
+            "date": "Aug 21, 2019"
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 1,
+            "title": "Speed of light",
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "snippet": "The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c 0), exactly equal to 299792458 m⋅s−1. It is exact because, ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 3,
+            "title": "Standard Definition of speed of light and metre",
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "snippet": "The speed of light is the speed at which lightwaves propagate through different materials. In particular, the value for the speed of light in a vacuum ...",
+            "date": "Sep 29, 2019"
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 5,
+            "title": "Is The Speed of Light Everywhere the Same?",
+            "url": "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+            "snippet": "This defines the speed of light in vacuum to be exactly 299,792,458 m/s. Unfortunately, it doesn't mention anything about inertial frames, ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 8,
+            "title": "How fast does light travel? | The speed of light",
+            "url": "https://www.space.com/15830-light-speed.html",
+            "snippet": "The speed of light traveling through a vacuum is exactly 299,792,458 meters (983,571,056 feet) per second. That's about 186,282 miles per second",
+            "date": "by V Stein"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 1,
+            "title": "Speed of light",
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "snippet": "The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c 0), exactly equal to 299792458 m⋅s−1. It is exact because, ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 2,
+            "title": "CODATA Value: speed of light in vacuum",
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "snippet": "speed of light in vacuum $c$. Numerical value, 299 792 458 m s-1. Standard uncertainty, (exact). Relative standard uncertainty, (exact).",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 3,
+            "title": "Standard Definition of speed of light and metre",
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "snippet": "The speed of light is the speed at which lightwaves propagate through different materials. In particular, the value for the speed of light in a vacuum ...",
+            "date": "Sep 29, 2019"
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 4,
+            "title": "Why is the speed of light 299792458 m/s? : r/AskPhysics",
+            "url": "https://www.reddit.com/r/AskPhysics/comments/1gw8nau/why_is_the_speed_of_light_299792458_ms/",
+            "snippet": "To be clear, I am not asking why there is a maximum speed, I am asking why the maximum speed is 299,792,458 m/s. I am also not asking \"what is special about ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 5,
+            "title": "Is The Speed of Light Everywhere the Same?",
+            "url": "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+            "snippet": "This defines the speed of light in vacuum to be exactly 299,792,458 m/s. Unfortunately, it doesn't mention anything about inertial frames, ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 6,
+            "title": "SP 330 - Section 2",
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+            "snippet": "the speed of light in vacuum is a constant of nature, denoted by c, whose value in SI units is given by the relation c = 299 792 458 m/s",
+            "date": "Aug 21, 2019"
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 7,
+            "title": "Why is the speed of light 299792458 m/s? (and not 300000 km/s)",
+            "url": "https://www.youtube.com/watch?v=ZbGxXyqlhbU",
+            "snippet": "Let's explore how the speed of light in vacuum is connected to the size of the earth! Why is the speed of light 299,792,458 m/s? (and not 300, ...",
+            "date": null
+          },
+          {
+            "query": "exact speed of light in vacuum metres per second SI definition 299792458 NIST",
+            "rank": 8,
+            "title": "How fast does light travel? | The speed of light",
+            "url": "https://www.space.com/15830-light-speed.html",
+            "snippet": "The speed of light traveling through a vacuum is exactly 299,792,458 meters (983,571,056 feet) per second. That's about 186,282 miles per second",
+            "date": "by V Stein"
+          }
+        ],
+        "notes": "NIST’s CODATA entry and SI brochure give the exact speed of light in vacuum as 299,792,458 m/s.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"exact speed of light in vacuum metres per second SI definition 299792458 NIST\"}",
+            "result_preview": "[R1] Speed of light | en.wikipedia.org\n     The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c 0), exactly equal to 299792458 m⋅s−1. It is exact becaus"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "title": "CODATA Value: speed of light in vacuum",
+            "text": "|  |  | \n|  |  | \n| Constants Topics: | \n| Values | \n| Energy Equivalents | \n| Searchable Bibliography | \n| Background | \n|  | \n| Constants Bibliography | \n|  | \n| Constants, Units & Uncertainty home page | \n| speed of light in vacuum |  |  | \n| Numerical value | 299 792 458 m s-1 |  | \n| Standard uncertainty | (exact) |  | \n| Relative standard uncertainty | (exact) |  | \n| Concise form | 299 792 458 m s-1 |  | \n| Click here for correlation coefficient of this constant with other constants |  |  | \n|  |  |  | \n| Source: 2022 CODATA recommended values | Definition of uncertainty | Correlation coefficient with any other constant |",
+            "chars": 636,
+            "truncated": false,
+            "seconds": 0.2
+          },
+          {
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+            "title": "SP 330 - Section 2",
+            "text": "The value of a quantity is generally expressed as the product of a number and a unit. The unit is simply a particular example of the quantity concerned which is used as a reference, and the number is the ratio of the value of the quantity to the unit.\nFor a particular quantity different units may be used. For example, the value of the speed v of a particle may be expressed as v = 25 m/s or v = 90 km/h, where meter per second and kilometer per hour are alternative units for the same value of the quantity speed.\nBefore stating the result of a measurement, it is essential that the quantity being presented is adequately described. This may be simple, as in the case of the length of a particular steel rod, but can become more complex when higher accuracy is required and where additional parameters, such as temperature, need to be specified.\nWhen a measurement result of a quantity is reported, the estimated value of the measurand (the quantity to be measured), and the uncertainty associated with that value, are necessary. Both are expressed in the same unit.\nFor example, the speed of light in vacuum is a constant of nature, denoted by c, whose value in SI units is given by the relation c = 299 792 458 m/s where the numerical value is 299 792 458 and the unit is m/s.\nAs for any quantity, the value of a fundamental constant can be expressed as the product of a number and a unit.\nThe definitions below specify the exact numerical value of each constant when its value is expressed in the corresponding SI unit. By fixing the exact numerical value the unit becomes defined, since the product of the numerical value and the unit has to equal the value of the constant, which is postulated to be invariant.\nThe seven constants are chosen in such a way that any unit of the SI can be written either through a defining constant itself or through products or quotients of defining constants.\nThe International System of Units, the SI, is the system of units in which\nwhere the hertz, joule, coulomb, lumen, and watt, with unit symbols Hz, J, C, lm, and W, respectively, are related to the units second, meter, kilogram, ampere, kelvin, mole, and candela, with unit symbols s, m, kg, A, K, mol, and cd, respectively, according to Hz = s–1, J = kg m2 s– 2, C = A s, lm = cd m2 m–2 = cd sr, and W = kg m2 s–3.\nThe numerical values of the seven defining constants have no uncertainty.\nQuotients of SI units may be expressed using either a solidus (/) or a negative exponent (−)\nFor example,\nm/s = m s−1\nmol/mol = mol mol−1\nTable 1. The seven defining constants of the SI and the seven corresponding units they define\n| Defining constant | Symbol | Numerical value | Unit | \n|---|---|---|---|\n| hyperfine transition frequency of Cs | ΔνCs | 9 192 631 770 | Hz | \n| speed of light in vacuum | c | 299 792 458 | m s−1 | \n| Planck constant | h | 6.626 070 15 × 10−34 | J s | \n| elementary charge | e | 1.602 176 634 × 10−19 | C | \n| Boltzmann constant | k | 1.380 649 × 10−23 | J K−1 | \n| Avogadro constant | NA | 6.022 140 76 × 1023 | mol−1 | \n| luminous efficacy | Kcd | 683 | lm W−1 | \nPreserving continuity, as far as possible, has always been an essential feature of any changes to the International System of Units. The numerical values of the defining constants have been chosen to be consistent with the earlier definitions in so far as advances in science and knowledge allow.\nThe nature of the defining constants ranges from fundamental constants of nature to technical constants.\nThe use of a constant to define a unit disconnects definition from realization. This offers the possibility that completely different or new and superior practical realizations can be developed, as technologies evolve, without the need to change the definition.\nA technical constant such as Kcd, the luminous efficacy of monochromatic radiation of frequency 540 × 1012 Hz refers to a special application. In principle, it can be chosen freely, such as to include conventional physiological or other weighting factors. In contrast, the use of a fundamental constant of nature, in general, does not allow this choice because it is related to other constants through the equations of physics.\nThe set of seven defining constants has been chosen to provide a fundamental, stable and universal reference that simultaneously allows for practical realizations with the smallest uncertainties. The technical conventions and specifications also take historical developments into account.\nBoth the Planck constant h and the speed of light in vacuum c are properly described as fundamental. They determine quantum effects and space-time properties, respectively, and affect all particles and fields equally on all scales and in all environments.\nThe elementary charge e corresponds to a coupling strength of the electromagnetic force via the fine-structure constant α = e2/(2cε0h) where ε0 is the vacuum electric permittivity or electric constant. Some theories predict a variation of α over time. The experimental limits of the maximum possible variation in α are so low, however, that any effect on foreseeable practical measurements can be excluded.\nThe Boltzmann constant k is a proportionality constant between the quantities temperature (with unit kelvin) and energy (with unit joule), whereby the numerical value is obtained from historical specifications of the temperature scale. The temperature of a system scales with the thermal energy, but not necessarily with the internal energy of a system. In statistical physics the Boltzmann constant connects the entropy S with the number Ω of quantum-mechanically accessible states, S = k ln Ω.\nThe cesium frequency ΔνCs, the unperturbed ground-state hyperfine transition frequency of the cesium-133 atom, has the character of an atomic parameter, which may be affected by the environment, such as electromagnetic fields. However, the underlying transition is well understood, stable and a good choice as a reference transition under practical considerations. The ch",
+            "chars": 41568,
+            "truncated": true,
+            "seconds": 2.86
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "title": "Speed of light - Wikipedia",
+            "text": "Speed of light\n| Speed of light in vacuum |  | \n|---|---|\n| Exact value |  | \n|---|---|\n| metres per second | 299792458[2] | \n| Approximate values (to three significant digits) |  | \n| kilometres per hour | 1080000000 | \n| miles per second | 186000 | \n| miles per hour[3] | 671000000 | \n| astronomical units per day | 173[Note 1] | \n| parsecs per year | 0.307[Note 2] | \n| Approximate light signal travel times |  | \n| Distance | Time | \n| one foot | 1.0 ns | \n| one metre | 3.3 ns | \n| from geostationary orbit to Earth | 119 ms | \n| the length of Earth's equator | 134 ms | \n| from Moon to Earth | 1.3 s | \n| from Sun to Earth (1 AU) | 8.3 min | \n| one light-year | 1.0 year | \n| one parsec | 3.26 years | \n| from the nearest star to Sun (1.3 pc) | 4.2 years | \n| from the nearest galaxy to Earth | 70000 years | \n| across the Milky Way | 87400 years | \n| from the Andromeda Galaxy to Earth | 2.5 million years | \nThe speed of light is the speed of electromagnetic waves. Light travels at slower speed inside materials like glass or water; its highest speed is in a vacuum. The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards [4]), exactly equal to 299792458 m⋅s−1.[2] It is exact because, by international agreement, a metre is defined as the length of the path travelled by light in vacuum during a time interval of 1⁄299792458 second. The value 299,792,458 metres per second is approximately 1 billion kilometres per hour; 700 million miles per hour. For other approximations of c, valid for various units and size scales see the infobox. The shorter form, speed of light, means speed of light in vacuum in any context where the vacuum is implied.[4]\nAll forms of electromagnetic radiation, including visible light, travel in vacuum at the speed c as do massless particles and field perturbations, such as gravitational waves. The speed of light in vacuum is the same for all observers, no matter their relative velocity. As a result, massless particles and waves travel at c in a vacuum regardless of the motion of the source or the inertial reference frame of the observer. The speed of light in vacuum is the upper limit for the speed at which information, matter, or energy can travel through space.[5][6][7] Particles with nonzero rest mass can be accelerated to approach c but can never reach it, regardless of the frame of reference in which their speed is measured.\nFor long distances and sensitive measurements, the finite speed of light has noticeable effects. Much starlight viewed on Earth is from the distant past, allowing humans to study the history of the universe by viewing distant objects. When communicating with distant space probes, it can take hours for signals to travel. In computing, the speed of light fixes the ultimate minimum communication delay. The speed of light in vacuum can be used in time of flight measurements to measure large distances to extremely high precision.\nThe speed at which light propagates through transparent materials, such as glass or air, is less than c; similarly, the speed of electromagnetic waves around wire cables (the speed of electricity) is slower than c. The ratio between c and the speed v at which light travels in a material is called the refractive index n of the material (n = c/v). For example, for visible light, the refractive index of glass is typically around 1.5, meaning that light in glass travels at c/1.5 ≈ 200000 km/s (124000 mi/s); the refractive index of air for visible light is about 1.0003, so the speed of light in air is about 90 km/s (56 mi/s) slower than c.\nIn the context of relativity, luminal speed may be used.[4] In some cases, objects or waves may appear to travel faster than light, also called superluminal speed. Simplistic calculations of the speed of distant galaxies due to the expansion of the universe appear to exceed the speed of light, but only local velocity can be defined uniquely. Ole Rømer first demonstrated that light does not travel instantaneously by studying the apparent motion of Jupiter's moon Io. In an 1865 paper, James Clerk Maxwell proposed that light was an electromagnetic wave and, therefore, travelled at speed c.[8] Albert Einstein postulated that the speed of light c with respect to any inertial frame of reference is a constant and is independent of the motion of the light source.[9] He explored the consequences of that postulate by deriving the theory of relativity, and so showed that the parameter c had relevance outside of the context of light and electromagnetism. In the theory of relativity, c interrelates space and time and appears in the famous mass–energy equivalence, E = mc2.[10]\nNotation\nThe speed of light in vacuum is usually denoted by a lowercase c. The origin of the letter choice is unclear, with guesses including \"c\" for \"constant\" or the Latin celeritas (meaning 'swiftness, celerity').[11] The \"c\" was used for \"celerity\" meaning a velocity in books by Leonhard Euler and others, but this velocity was not specifically for light; Isaac Asimov wrote a popular science article, \"C for Celeritas\", but did not explain the origin.[12] In 1856, Wilhelm Eduard Weber and Rudolf Kohlrausch had used c for a different constant that was later shown to equal √2 times the speed of light in vacuum. Historically, the symbol V was used as an alternative symbol for the speed of light, introduced by James Clerk Maxwell in 1865. In 1903, Max Abraham used c with its modern meaning in a widely read textbook on electromagnetism. Einstein used V in his original German-language papers on special relativity in 1905, but in 1907 he switched to c, which by then had become the standard symbol for the speed of light.[13][11]\nSometimes c is used for the speed of waves in any material medium, and c0 for the speed of light in vacuum.[14]\nIn unit systems\nThe constant c is defined in the International System of Units (SI) as exactly 299792458 m/s. This fixed value is used to define the metre as exactly the ",
+            "chars": 96158,
+            "truncated": true,
+            "seconds": 0.79
+          },
+          {
+            "url": "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+            "title": "Is The Speed of Light Everywhere the Same?",
+            "text": "Updated 2014 by Don Koks. Original by Steve Carlip (1997) and Philip Gibbs, 1996.\nThe short answer is that it depends on who is doing the measuring: the speed of light is only guaranteed to have a value of 299,792,458 m/s in a vacuum when measured by someone situated right next to it. But let's approach the question by considering its various meanings.\nYes. Light is slowed down in transparent media such as air, water and glass. The ratio by which it is slowed is called the refractive index of the medium and is usually greater than one.* This was discovered by Jean Foucault in 1850.\nWhen people talk about \"the speed of light\" in a general context, they usually mean the speed of light in a vacuum. They also usually mean the speed as measured in an inertial frame. This vacuum-inertial speed is denoted c.\nAt the 1983 Conference Generale des Poids et Mesures, the following SI (Systeme International) definition of the metre was adopted:\nThe metre is the length of the path travelled by light in vacuum during a time interval of 1/299,792,458 of a\nsecond.\nThis defines the speed of light in vacuum to be exactly 299,792,458 m/s. Unfortunately, it doesn't mention anything about inertial frames, but you can consider a measurement in an inertial frame to be implied.\nBut this is not the end of the matter. The SI is based on very practical considerations. Definitions are adopted according to the most accurately known measurement techniques of the day, and are constantly revised. At the moment you can measure macroscopic distances most accurately by sending out laser light pulses and timing how long they take to travel using a very accurate atomic clock. (The best atomic clocks are accurate to about one part in 1013.) It therefore makes sense to define the metre unit in such a way as to minimise errors in such a measurement.\nThe SI definition makes certain assumptions about the laws of physics. For example, it assumes that the particle of light, the photon, is massless. If the photon had a small rest mass, the SI definition of the metre would become meaningless because the speed of light would change as a function of its wavelength. The SI Committee could not just define it to be constant; instead, they would have to fix the definition of the metre by stating which colour of light was being used. Experiments have shown that the mass of the photon must be very small if it is not zero (see the FAQ entry What is the mass of the photon?). Any such possible photon rest mass is certainly too small to have any practical significance for the definition of the metre in the foreseeable future, but it cannot be shown to be exactly zero—even though currently accepted theories indicate that it is. If the mass weren't zero, the speed of light would not be constant; but from a theoretical point of view we would then take c to be the upper limit of the speed of light in vacuum so that we can continue to ask whether c is constant.\nThe SI definition also assumes that measurements taken in different inertial frames will give the same results for light's speed. This is actually a postulate of special relativity, discussed below.\nPreviously the metre and second have been defined in various different ways according to the measurement techniques of the time. They could change again in the future. If we look back to 1939, the second was defined as 1/86,400 of a mean solar day, and the metre as the distance between two scratches on a bar of platinum-iridium alloy held in France. We now know that there are variations in the length of a mean solar day as measured by atomic clocks. Standard time is adjusted by adding or subtracting a leap second from time to time. There is also an overall slowing down of Earth's rotation by about 1/100,000 of a second per year due to tidal forces between Earth, Sun, and Moon. There may have been even larger variations in the length or the metre standard caused by metal shrinkage. The net result is that the value of the speed of light as measured in m/s was slowly changing at that time. Obviously it would be more natural to attribute those changes to variations in the units of measurement than to changes in the speed of light itself, but by the same token it's nonsense to say that the speed of light is now constant just because the SI definitions of units define its numerical value to be constant.\nBut the SI definition highlights the point that we need first to be very clear about what we mean by constancy of the speed of light, before we answer our question. We have to state what we are going to use as our standard ruler and our standard clock when we measure c. In principle, we could get a very different answer using measurements based on laboratory experiments, from the one we get using astronomical observations. (One of the first measurements of the speed of light was derived from observed changes in the timing of the eclipses of Jupiter's moons by Olaus Roemer in 1676.) We could, for example, take the definitions of the units as they stood between 1967 and 1983. Then, the metre was defined as 1,650,763.73 wavelengths of the reddish-orange light from a krypton-86 source, and the second was defined (then as now) as 9,192,631,770 periods of the radiation corresponding to the transition between the two hyperfine levels of caesium-133. Unlike the previous definitions, these depend on absolute physical quantities which apply everywhere and at any time. Can we tell if the speed of light is constant in those units?\nThe quantum theory of atoms tells us that these frequencies and wavelengths depend chiefly on the values of Planck's constant, the electronic charge, and the masses of the electron and nucleons, as well as on the speed of light. By eliminating the dimensions of units from the parameters we can derive a few dimensionless quantities, such as the fine-structure constant and the electron-to-proton mass ratio. These values are independent of the definition of the units, so it makes much more sens",
+            "chars": 32834,
+            "truncated": true,
+            "seconds": 0.32
+          },
+          {
+            "url": "https://www.space.com/15830-light-speed.html",
+            "title": "How Fast Does Light Travel? | The Speed of Light",
+            "text": "What is the speed of light?\nBeyond the limits of light: exploring the speed of light and the boundaries of faster-than-light travel\nThe speed of light traveling through a vacuum is exactly 299,792,458 meters (983,571,056 feet) per second. That's about 186,282 miles per second — a universal constant known in equations as \"c,\" or light speed.\nAccording to physicist Albert Einstein's theory of special relativity, on which much of modern physics is based, nothing in the universe can travel faster than light. The theory states that as matter approaches the speed of light, the matter's mass becomes infinite. That means the speed of light functions as a speed limit for the whole universe.\nThe speed of light is so immutable that, according to the U.S. National Institute of Standards and Technology, it is used to define international standard measurements like the meter (and by extension, the mile, the foot and the inch). Through some crafty equations, it also helps define the kilogram and the temperature unit Kelvin.\nBut despite the speed of light's reputation as a universal constant, scientists and science fiction writers alike spend time contemplating faster-than-light travel. So far no one's been able to demonstrate a real warp drive, but that hasn't slowed our collective hurtle toward new stories, new inventions and new realms of physics.\nWhat is a light-year?\nA light-year is the distance that light can travel in one year — about 6 trillion miles (10 trillion kilometers). It's one way that astronomers and physicists measure immense distances across our universe.\nLight travels from the moon to our eyes in about 1 second, which means the moon is about 1 light-second away. Sunlight takes about 8 minutes to reach our eyes, so the sun is about 8 light minutes away. Light from Alpha Centauri, which is the nearest star system to our own, requires roughly 4.3 years to get here, so Alpha Centauri is 4.3 light-years away.\n\"To obtain an idea of the size of a light-year, take the circumference of the Earth (24,900 miles), lay it out in a straight line, multiply the length of the line by 7.5 (the corresponding distance is one light-second), then place 31.6 million similar lines end to end,\" NASA's Glenn Research Center says on its website. \"The resulting distance is almost 6 trillion (6,000,000,000,000) miles!\"\nHow long would it take humans to travel one light year?\nAn airplane traveling 600 mph (965 km/h) would take 1 million years to travel a single light-year! If we could travel one light-year using a crewed spacecraft like the Apollo lunar module, the journey would take approximately 27,000 years, according to the BBC Sky at Night Magazine.\nStars and other objects beyond our solar system lie anywhere from a few light-years to a few billion light-years away. And everything astronomers \"see\" in the distant universe is literally history. When astronomers study objects that are far away, they are seeing light that shows the objects as they existed at the time that light left them.\nThis principle allows astronomers to see the universe as it looked after the Big Bang, which took place about 13.8 billion years ago. Objects that are 10 billion light-years away from us appear to astronomers as they looked 10 billion years ago — relatively soon after the beginning of the universe — rather than how they appear today.\nRelated: Why the universe is all history\nSpeed of light FAQs answered by an expert\nWe asked Rob Zellem, exoplanet-hunter and staff scientist at NASA's Jet Propulsion Lab, a few frequently asked questions about the speed of light.\nDr. Rob Zellem is a staff scientist at NASA's Jet Propulsion Laboratory, a federally funded research and development center operated by the California Institute of Technology. Rob is the project lead for Exoplanet Watch, a citizen science project to observe exoplanets, planets outside of our own solar system, with small telescopes. He is also the Science Calibration lead for the Nancy Grace Roman Space Telescope's Coronagraph Instrument, which will directly image exoplanets.\nWhat is faster than the speed of light?\nNothing! Light is a \"universal speed limit\" and, according to Einstein's theory of relativity, is the fastest speed in the universe: 300,000 kilometers per second (186,000 miles per second).\nIs the speed of light constant?\nThe speed of light is a universal constant in a vacuum, like the vacuum of space. However, light *can* slow down slightly when it passes through an absorbing medium, like water (225,000 kilometers per second = 140,000 miles per second) or glass (200,000 kilometers per second = 124,000 miles per second).\nWho discovered the speed of light?\nOne of the first measurements of the speed of light was by Ole Rømer in 1676 by observing the moons of Jupiter. The speed of light was first measured to high precision in 1879 by the Michelson-Morley Experiment.\nHow do we know the speed of light?\nOle Rømer was able to measure the speed of light by observing eclipses of Jupiter's moon Io. When Jupiter was closer to Earth, Rømer noted that eclipses of Io occurred slightly earlier than when Jupiter was farther away. Rømer attributed this effect to the time it takes for light to travel over the longer distance when Jupiter was farther from the Earth.\nHow did we learn the speed of light?\nAs early as the 5th century BC, Greek philosophers like Empedocles and Aristotle disagreed on the nature of light speed. Empedocles proposed that light, whatever it was made of, must travel and therefore, must have a rate of travel. Aristotle wrote a rebuttal of Empedocles' view in his own treatise, On Sense and the Sensible, arguing that light, unlike sound and smell, must be instantaneous. Aristotle was wrong, of course, but it would take hundreds of years for anyone to prove it.\nIn the mid 1600s, the Italian astronomer Galileo Galilei stood two people on hills less than a mile apart. Each person held a shielded lantern. One uncovered his lantern; when the other person saw the fla",
+            "chars": 21475,
+            "truncated": true,
+            "seconds": 0.29
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "error": "HTTP 403",
+            "seconds": 0.04
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "The exact speed of light in a vacuum is 299,792,458 metres per second (m/s). [1]",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "quote": "Numerical value 299 792 458 m s-1",
+            "verified": true
+          },
+          {
+            "source": 2,
+            "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+            "quote": "the speed of light in vacuum is a constant of nature, denoted by c, whose value in SI units is given by the relation c = 299 792 458 m/s",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 6.1,
+          "llm_calls": 2,
+          "input_tokens": 998,
+          "output_tokens": 78,
+          "searches": 1,
+          "cost_usd": 0.003776
+        },
+        "fetch": {
+          "seconds": 2.9,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 31.9,
+          "llm_calls": 1,
+          "input_tokens": 5941,
+          "output_tokens": 112,
+          "searches": 0,
+          "cost_usd": 0.002058
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The exact speed of light in a vacuum is 299,792,458 metres per second (m/s). [1]",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+        "quote": "Numerical value 299 792 458 m s-1",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+        "quote": "the speed of light in vacuum is a constant of nature, denoted by c, whose value in SI units is given by the relation c = 299 792 458 m/s",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+    "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+    "https://en.wikipedia.org/wiki/Speed_of_light",
+    "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+    "https://www.space.com/15830-light-speed.html"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 6939,
+    "cached_input_tokens": 5760,
+    "output_tokens": 190,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.005834,
+    "summary": "~$0.00583 (6,939 in / 190 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.1,
+    "fetch": 2.9,
+    "answer": 31.9,
+    "total": 40.8
+  },
+  "stages": {
+    "search": {
+      "seconds": 6.1,
+      "llm_calls": 2,
+      "input_tokens": 998,
+      "output_tokens": 78,
+      "searches": 1,
+      "cost_usd": 0.003776
+    },
+    "fetch": {
+      "seconds": 2.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 31.9,
+      "llm_calls": 1,
+      "input_tokens": 5941,
+      "output_tokens": 112,
+      "searches": 0,
+      "cost_usd": 0.002058
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "exact speed of light in vacuum metres per second SI definition 299792458 NIST"
+    ],
+    "urls_fetched": [
+      "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+      "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+      "https://en.wikipedia.org/wiki/Speed_of_light",
+      "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+      "https://www.space.com/15830-light-speed.html"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+        "error": "HTTP 403"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "The exact speed of light in a vacuum is 299,792,458 metres per second (m/s). [1]",
+    "citations_verified": "2/2",
+    "cost_usd": 0.005834,
+    "total_seconds": 40.8
+  }
+}

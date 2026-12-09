@@ -96,11 +96,15 @@ def score_run(q: dict, run: dict) -> dict:
     failures = [f for r in rounds for f in r["fetch"]["failures"]]
     answer = run.get("answer") or {}
     answer_text = answer.get("text") or ""
-    last_pages = rounds[-1]["fetch"]["pages"] if rounds else []
+    # The pages the final answer saw, as numbered sources [1]..[n]. Older logs (single round,
+    # before answer_sources existed) used the last round's pages.
+    text_by_url = {p["url"]: p["text"] for p in pages}
+    source_urls = run.get("answer_sources") or [p["url"] for p in (rounds[-1]["fetch"]["pages"] if rounds else [])]
 
     # Recheck every citation against the stored page text (don't trust the stored flag).
     cites = answer.get("citations", [])
-    ok = sum(1 <= c["source"] <= len(last_pages) and quote_in_source(c["quote"], last_pages[c["source"] - 1]["text"])
+    ok = sum(1 <= c["source"] <= len(source_urls)
+             and quote_in_source(c["quote"], text_by_url.get(source_urls[c["source"] - 1], ""))
              for c in cites)
 
     return {
@@ -115,6 +119,8 @@ def score_run(q: dict, run: dict) -> dict:
         "cites_total": len(cites),
         "insufficient": bool(answer.get("insufficient_evidence")),
         "answer_parse_ok": answer.get("parse_ok", True),
+        "rounds": len(rounds),
+        "critic": ",".join(r["critique"]["verdict"] for r in rounds if r.get("critique")) or "-",
         "search_fallback": any(r["search"]["used_fallback"] for r in rounds),
         "pages": len(pages),
         "fetch_failures": len(failures),
@@ -172,6 +178,7 @@ def summarize(rows: list[dict]) -> dict:
         "answer_parse_failures": sum(not r["answer_parse_ok"] for r in rows),
         "search_fallbacks": sum(r["search_fallback"] for r in rows),
         "errors": sum(bool(r["error"]) for r in rows),
+        "second_round_rate": _mean([r["rounds"] > 1 for r in rows]),
         "avg_cost_usd": _mean([r["cost_usd"] for r in rows]),
         "total_cost_usd": sum(r["cost_usd"] for r in rows),
         "avg_seconds": _mean([r["seconds"] or 0 for r in rows]),
@@ -205,18 +212,20 @@ def to_markdown(batch: dict, s: dict, rows: list[dict], judge_cost: float) -> st
         f"| Answers with no citations | {s['uncited_answers']} |",
         f"| Unparseable answers / search-selection fallbacks | {s['answer_parse_failures']} / {s['search_fallbacks']} |",
         f"| Run errors | {s['errors']} |",
+        f"| Runs that needed a 2nd round | {_pct(s['second_round_rate'])} (max rounds: {batch['config'].get('MAX_ROUNDS', 1)}) |",
         f"| Avg pages / fetch failure rate | {s['avg_pages']:.1f} / {_pct(s['fetch_failure_rate'])} |",
         f"| Avg cost / total cost | ${s['avg_cost_usd']:.4f} / ${s['total_cost_usd']:.3f} (+ judge ${judge_cost:.4f}) |",
         f"| Avg time per question | {s['avg_seconds']:.0f}s |",
         "",
-        "| Q | Type | Search gold | Fetch gold | Evidence | Answer facts | Judge | Human | Cites | Pages | Cost | Time |",
-        "|---|---|---|---|---|---|---|---|---|---|---|---|",
+        "| Q | Type | Search gold | Fetch gold | Evidence | Answer facts | Judge | Human | Cites | Pages | Rounds (critic) | Cost | Time |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for r in rows:
         lines.append(
             f"| {r['qid']} | {r['type']} | {'Y' if r['search_gold'] else 'N'} | {'Y' if r['fetch_gold'] else 'N'} | "
             f"{_pct(r['evidence'])} | {_pct(r['answer_facts'])} | {r.get('judge', '-')} | {r.get('human', '-')} | "
-            f"{r['cites_ok']}/{r['cites_total']} | {r['pages']} | ${r['cost_usd']:.4f} | {r['seconds']}s |"
+            f"{r['cites_ok']}/{r['cites_total']} | {r['pages']} | {r['rounds']} ({r['critic']}) | "
+            f"${r['cost_usd']:.4f} | {r['seconds']}s |"
         )
     lines += ["", "## Answers", ""]
     for r in rows:

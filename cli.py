@@ -22,16 +22,18 @@ def show(question: str) -> None:
         print(textwrap.fill(run.answer.text, width=100))
         if run.answer.citations:
             print("\nSources:")
-            pages = run.rounds[-1].fetch.pages if run.rounds else []
             for n in sorted({c.source for c in run.answer.citations}):
-                url = pages[n - 1].url if 1 <= n <= len(pages) else "(invalid source number)"
+                url = run.answer_sources[n - 1] if 1 <= n <= len(run.answer_sources) else "(invalid source number)"
                 print(f"  [{n}] {url}")
             ok = sum(c.verified for c in run.answer.citations)
             print(f"\nQuotes found verbatim in their source: {ok}/{len(run.answer.citations)}")
             for c in run.answer.citations:
                 if not c.verified:
                     print(f'  NOT FOUND in [{c.source}]: "{c.quote[:100]}"')
-    print(f"\nCost: {run.usage.get('summary')}")
+    critiques = [f"round {r.number}: {r.critique.verdict} ({r.critique.reason})" for r in run.rounds if r.critique]
+    if critiques:
+        print("\nCritic: " + " | ".join(critiques))
+    print(f"\nRounds: {len(run.rounds)}  |  Cost: {run.usage.get('summary')}")
     print(f"Time: {run.seconds.get('total')}s  |  Log: {Path(config.RUNS_DIR) / (run.run_id + '.json')}")
 
 

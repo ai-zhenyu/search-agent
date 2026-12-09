@@ -1,0 +1,349 @@
+{
+  "run_id": "20261209-153947-316f2f",
+  "started_at": "2026-12-09T15:39:47",
+  "question": "Which is taller, the Burj Khalifa or the Shanghai Tower, and by how many metres?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q08"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH"
+        ],
+        "candidates": [
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 4,
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "snippet": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\" 2. Prediction ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 5,
+            "title": "TEN TOPS",
+            "url": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/toppedout.php",
+            "snippet": "BURJ KHALIFA (completed 2010) ... At 828 meters/ 2,717 feet, Burj Khalifa is the tallest building in the world in all three categories of the Council on Tall ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 2,
+            "title": "List of tallest buildings",
+            "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+            "snippet": "The organization currently ranks Burj Khalifa in Dubai as the tallest at 828 m (2,717 ft). ... Shanghai Tower, 632 m (2,073 ft). 2, United Arab Emirates, 16 ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 8,
+            "title": "The tallest building in the world: Burj Khalifa and the top 10",
+            "url": "https://seateroo.com/tallest-building-in-the-world/",
+            "snippet": "The 10 tallest buildings in the world · Burj Khalifa, Dubai: 828 m · Merdeka 118, Kuala Lumpur: 678.9 m · Shanghai Tower, Shanghai: 632 m · Makkah ...",
+            "date": "Nov 6, 2026"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 1,
+            "title": "Burj Khalifa leads the ten tallest buildings worldwide at 828 meters, ...",
+            "url": "https://www.facebook.com/seastats/posts/burj-khalifa-leads-the-ten-tallest-buildings-worldwide-at-828-meters-according-t/1154864860218697/",
+            "snippet": "Shanghai Tower in China stands tall at 632 meters (2,073 feet), and the Abraj Al-Bait Clock Tower in Mecca reaches 601 meters (1,972 feet).",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 2,
+            "title": "List of tallest buildings",
+            "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+            "snippet": "The organization currently ranks Burj Khalifa in Dubai as the tallest at 828 m (2,717 ft). ... Shanghai Tower, 632 m (2,073 ft). 2, United Arab Emirates, 16 ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 3,
+            "title": "Tallest Buildings in the World 1. 🇦🇪 Burj Khalifa - 828 m / 2717 ft 2. 🇲🇾 Merdeka ...",
+            "url": "https://www.instagram.com/reel/DUndU4HEsIY/?hl=en",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 4,
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "snippet": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\" 2. Prediction ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 5,
+            "title": "TEN TOPS",
+            "url": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/toppedout.php",
+            "snippet": "BURJ KHALIFA (completed 2010) ... At 828 meters/ 2,717 feet, Burj Khalifa is the tallest building in the world in all three categories of the Council on Tall ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 6,
+            "title": "World's 10 Tallest Buildings: Burj Khalifa at 828m and More",
+            "url": "https://www.facebook.com/100072671190964/videos/how-tall-can-human-engineering-go-from-the-iconic-empire-state-building-to-the-r/1167849562282985/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 7,
+            "title": "Burj Khalifa leads the ten tallest buildings worldwide at 828 meters, ...",
+            "url": "https://www.instagram.com/p/De1bJ4LOAN7/?hl=en",
+            "snippet": "Burj Khalifa leads the ten tallest buildings worldwide at 828 meters, according to CTBUH data. Malaysia's Merdeka 118 ranks second at 679m, ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH",
+            "rank": 8,
+            "title": "The tallest building in the world: Burj Khalifa and the top 10",
+            "url": "https://seateroo.com/tallest-building-in-the-world/",
+            "snippet": "The 10 tallest buildings in the world · Burj Khalifa, Dubai: 828 m · Merdeka 118, Kuala Lumpur: 678.9 m · Shanghai Tower, Shanghai: 632 m · Makkah ...",
+            "date": "Nov 6, 2026"
+          }
+        ],
+        "notes": "The Skyscraper Center lists both heights (Burj Khalifa at 828 metres and Shanghai Tower at 632 metres), while the Skyscraper Museum corroborates the Burj Khalifa height.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH\"}",
+            "result_preview": "[R1] List of tallest buildings | en.wikipedia.org\n     The organization currently ranks Burj Khalifa in Dubai as the tallest at 828 m (2,717 ft). ... Shanghai Tower, 632 m (2,073 ft). 2, United Arab E"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "text": "In 2012, CTBUH published a research paper titled Tallest 20 in 2020: Era of the Megatall – The Projected World’s Tallest 20 Skyscrapers in the Year 2020. Though it was only eight years ago, the pace of change in the tall building world at the time was such that 2020 seemed like a distant lodestar in the future – but it has now arrived. The CTBUH Research and Editorial teams reviewed the projections we made in 2012, the assumptions that guided them, and the roller-coaster reality of what has come hence.\nPrediction: \"By 2020, we can expect that at least eight megatall buildings (of 600 meters’ or greater height) will exist worldwide.\"\nReality: \"In the second quarter of 2020, there are three megatall buildings in existence. These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\"\nPrediction: \"We can predict that in a mere two decades (2000-2020), the height of the ‘World’s Tallest Building’ will have more than doubled.\"\nReality: The World’s Tallest Building(s) in 2000 were the Petronas Twin Towers in Kuala Lumpur, which rise to 452 meters, each. In 2020, the Burj Khalifa remains the World’s Tallest Building at 828 meters (and has been since 2010), which is 1.8 times the height of the Petronas Twin Towers.\nPrediction: \"China will have 10 of the 20 world’s tallest buildings in 2020.\"\nReality: In 2020, China has 13 of the world’s 20 tallest buildings. The building boom was even more robust than predicted in 2012.\nPrediction: \"South Korea could potentially have three of the world’s 20 tallest buildings in 2020.\"\nReality: South Korea has one of the world’s 20 tallest buildings in 2020, Lotte World Center in Seoul (555 meters). It is currently the world’s fifth-tallest building.\nPrediction: \"Saudi Arabia will have two of the 20 world’s tallest buildings in 2020.\"\nReality: Saudi Arabia has one of the world’s 20 tallest buildings, the Makkah Royal Clock Tower.\nPrediction: \"The United Arab Emirates will have two of the 20 world’s tallest buildings in 2020.\"\nReality: The United Arab Emirates has the world’s tallest building, Burj Khalifa (828 meters), in Dubai.\nPrediction: \"Asia will house 70 percent of the world’s 20 tallest buildings in 2020 (14); the Middle East will have 25 percent (5) and North America will have just one building, or 5 percent, and the only one in the western hemisphere.\"\nReality: Asia in fact has 80 percent (16) of the world’s 20 tallest buildings. The Middle East has 10 percent (2); Europe has 5 percent (1); and North America has 5 percent (1).\nPrediction: \"South and Southeast Asia, including Indonesia, India and Vietnam, seem ready to become one of the next centers of skyscraper construction.\"\nReality: In general terms, the statement is borne out. In 2010, Indonesia had 39 buildings over 150 meters completed. Between 2012 and 2020, 69 more such buildings were constructed, and in 2020, 21 more were under construction. In India, 13 buildings over 150 meters were in existence. Between 2012 and 2020, 58 buildings in that range were built, and in 2020, 17 more were under construction. In Vietnam, only one building of 150 meters’ or greater height had been constructed by 2010. Between 2012 and 2020, 28 such buildings were built, and by 2020, five more were under construction.",
+            "chars": 3327,
+            "truncated": false,
+            "seconds": 0.44
+          },
+          {
+            "url": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/toppedout.php",
+            "title": "TEN TOPS",
+            "text": "The Skyscraper Museum is devoted to the study of high-rise building, past, present, and future. The Museum explores tall buildings as objects of design, products of technology, sites of construction, investments in real estate, and places of work and residence. This site will look better in a browser that supports web standards, but it is accessible to any browser or Internet device.\nTEN  TALLEST 100+ STORY SKYSCRAPERS\nTOPPED-OUT TOWERS TODAY (4.15.15)\nWhat are the 10 tallest towers in the world today?\nThis simple question can have different answers, depending on the definition of what is being measured. The Council on Tall Buildings and Urban Habitat (CTBUH), the organization that keeps a rigorous database of vertical markers, uses three main categories: 1) height to the architectural top; 2) to the highest occupied floor; and 3) to the tip (including added antennas, flagpoles, etc.).\nThe category that The Skyscraper Museum has surveyed for its exhibition TEN TOPS comprises all skyscrapers of 100 stories or taller that are completed or under construction. The Museum's list of tallest towers today considers all of those that are “topped out” – meaning the building has achieved its full vertical height, but is not yet open to the public. Our Top Ten list therefore differs from the CTBUH which waits until a building is open for occupancy to include in its line-ups.\nVIEW THE SLIDESHOW\nThe Skyscraper Museum’s Top Ten includes only buildings, not other types of tall structures such as the Canton Tower in Guangzhou, which rises 600m to the top of its antenna and has an observation deck at 488 meters. In the world today, we count 24 buildings that are 100 stories or taller. Of these, 15 are completed or topped out. Another 9 are still in various stages of construction. \nClick here for the list of 24 buildings that are 100 stories or taller.\nAbove: Height to Architectural Top © Council on Tall Buildings and Urban Habitat.\nBelow:  Ten Tallest Towers of 100+ Stories, The Skyscraper Museum (based on CTBUH images).\n \nOur line-up of Top Ten topped-out towers diverges from that of the CTBUH line up above (ordered by the definition of Architectural Top) in two ways: While we use their official measurements of vertical height, our category includes only buildings with 100 or more stories. Therefore, we exclude 88-story Petronas Towers in Kuala Lumpur and the 66-story Zifeng Tower in Nanjing. We do include two recently topped out 100+ Chinese towers, the 128-story Shanghai Tower, the world’s current second-tallest building, and the 111-story CTF Finance Center in Guangzhou, currently #5.\nOur slide show and line-up counts from the 100-story KK100 to the Burj Khalifa, at 828m and 2,717 feet, the tallest building in the world in all categories.\n10. KK100\nShenzhen, China 100 fl 442 m / 1,449 ft (completed 2011)\nKK100’s curved form and parabolic arch top is meant to evoke the image of a fountain, a symbol of wealth and prosperity. At 100 stories, the mixed-use tower combines an office building below and hotel in the top 26 floors, organized in a ring around a dramatic open atrium. Guests of the St. Regis Shenzhen take elevators directly to the 94th floor Sky Garden Lobby, which opens up into a 6-story cathedral-like space that holds the hotel’s multi-level dining venues and offers breathtaking views of Shenzhen and Hong Kong's New Territories to the south.\nSee KK100 in TEN TOPS\n9. SEARS/ WILLIS TOWER\nChicago, USA 110 fl 442 m / 1,451 ft (completed 1974)\nSears Roebuck and Company, then the world's largest retailer, announced plans to build the world's tallest building in downtown Chicago in July 1970. Part headquarters for Sears, part rentable offices, with 110 stories, Sears (now Willis) Tower exceeded the WTC North Tower by 82 feet and held the record for more than 20 years until surpassed by the Petronas Towers in Kuala Lumpur in 1998.\nThe Skydeck Pavilion on the 103rd floor was added in 1985 by Skidmore Owings and Merrill as a tourist observation deck. In 2009, the attraction was renovated to incorporate retractable glass-floored balconies that extend four feet from the tower.\nVisit the TEN TOPS virtual exhibit\n8. INTERNATIONAL COMMERCE CENTER\nHong Kong 118 fl 484 m / 1,588 ft (completed 2010)\nThe tallest building in Hong Kong, the International Commerce Centre (ICC), together with its visual counterpoint, the IFC2 across the water on Hong Kong Island, marks the entrance to Victoria Harbor. The building's 118 stories house over 2.5 million square feet of offices and are crowned by a Ritz-Carlton Hotel, which is the highest hotel in the world. While it has never reigned as the world's tallest building, the ICC does feature the world’s highest cocktail lounge and the world’s highest swimming pool, both located at 1,538 feet, on the 108th floor.\nSee ICC in SUPERTALL!\n7. SHANGHAI WORLD FINANCIAL CENTER\nShanghai, China 101 fl 492 m / 1,614 ft (completed 2008)\nIt took 15 years for the Shanghai WFC to go from first plans to opening, in part due to a four-year pause in construction caused by the late ‘90’s Asian financial crisis. When construction resumed in 2001, the tower’s design gained nearly 105 feet and the central design element of the tower’s top – a large circular opening – had changed to a square prism. Originally intended by the architect to evoke ancient Chinese celestial stone disks that represent the heavens, as well as the moon gates of traditional Chinese gardens, Chinese government officials instead saw the rising sun of the Japanese flag. The square prism represents the updated, compromise design and holds the indoor observation levels that occupy the floors that define the top and bottom of the trapezoid.\nSee Shanghai World Financial Center in TEN TOPS\n6. TAIPEI 101\nTaipei, Taiwan 101 fl 508 m / 1,667 ft (completed 2004)\nTaipei 101 was the first 100+ story skyscraper built in the 21st century and reigned for seven years as the world’s tallest building by virtue of the 60-meter spire that stretch",
+            "chars": 11805,
+            "truncated": true,
+            "seconds": 0.21
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+            "title": "List of tallest buildings - Wikipedia",
+            "text": "List of tallest buildings\nThis is a list of the tallest buildings. Tall buildings, such as skyscrapers, are intended here as enclosed structures with continuously occupiable floors and a height of at least 350 metres (1,148 ft). Such definition excludes non-building structures, such as radio towers.\nHistory\nHistorically, the world's tallest man-made structure was the Great Pyramid of Giza in Egypt, which held the position for more than 3,800 years[3] until the construction of Lincoln Cathedral in 1311. The Strasbourg Cathedral in France, completed in 1439, was the world's tallest building until 1874.\nThe first building considered to be a skyscraper was the 138 ft (42.1 m) Home Insurance Building, built in Chicago in 1885. The United States would remain the location of the world's tallest building throughout the 20th century until 1998, when the Petronas Towers were completed. Since then, two other buildings have gained the title: Taipei 101 in 2004 and Burj Khalifa in 2009.[4] Since the beginning of the 21st century, the Middle East, China, and Southeast Asia have experienced booms in skyscraper construction.[5]\nRanking criteria and alternatives\nThe international non-profit organization Council on Vertical Urbanism (CVU) was formed in 1969 and announces the title of \"The World's Tallest Building\" and sets the standards by which buildings are measured. It maintains a list of the 100 tallest completed buildings in the world.[6] The organization currently ranks Burj Khalifa in Dubai as the tallest at 828 m (2,717 ft).[6] However, the CVU only recognizes buildings that are complete, and some buildings included within the lists in this article are not considered finished by the CVU.[citation needed ]\nIn 1996, as a response to the dispute as to whether the Petronas Towers or the Sears Tower was taller,[7] the council listed and ranked buildings in four categories:[8]\n- height to structural or architectural top;\n- height to highest occupied floor;\n- height to top of roof (removed as category in November 2009);[9] and\n- height to top of any part of the building.\nAll categories measure the building from the level of the lowest significant open-air pedestrian entrance.[10]\nSpires are considered integral parts of the architectural design of buildings, changes to which would substantially change the appearance and design of the building, whereas antennas may be added or removed without such consequences. The Petronas Towers, with their spires, are thus ranked higher than the Willis Tower (formerly the Sears Tower) with its antennas, despite the Petronas Towers' lower roofs and lower highest point.[8]\nUntil 1996, the world's tallest building was defined by the height to the top of the tallest architectural element, including spires but not antennae.[8] In 1930, this definitional argument led to a rivalry between the Bank of Manhattan Building and the Chrysler Building. The Bank of Manhattan Building (i.e. 40 Wall Street) employed only a short spire, was 282.5 m (927 ft) tall, and had a much higher top occupied floor (the second category in the 1996 criteria for tallest building). In contrast, the Chrysler Building employed a very large 38 m (125 ft) spire secretly assembled inside the building to claim the title of world's tallest building with a total height of 319 m (1046 ft), although it had a lower top occupied floor and a shorter height when both buildings' spires were excluded.[citation needed ]\nUpset by Chrysler's victory, Shreve & Lamb, the consulting architects of the Bank of Manhattan Building, wrote a newspaper article claiming that their building was actually the tallest, since it contained the world's highest usable floor, at 255 m (837 ft). They pointed out that the observation deck in the Bank of Manhattan Building was nearly 30 m (98 ft) above the top floor in the Chrysler Building, whose surpassing spire was strictly ornamental and inaccessible.[11]\nThe Burj Khalifa currently tops the list regardless of which criterion is applied, though at a much lower margin when measured to highest occupied floor.[12][13]\nTallest buildings in the world\nAs of 2026[update], this list includes all 98 buildings (completed and architecturally topped out) that reach a height of 350 m (1,150 ft) or more, as assessed by their highest architectural feature. The building is considered as architecturally topped out when it is under construction, structurally topped out, fully clad, and the highest finished architectural elements are in place.[10]\nOf these buildings, almost half are in China. Six of the last seven buildings to have held the record as \"tallest building\" are still found in the list, with the exception being the North Tower of the original New York World Trade Center at 417 m (1,368 ft) after its destruction in the September 11 attacks of 2001. Had the World Trade Center Twin Towers never been destroyed and One World Trade Center never built, they would have ranked 39 and 40 on the list today.[citation needed ]\n| Clear | Denotes building that is or was once the tallest in the world | \n|  | Name | Height[14][15] |  | Floors | Image | City | Country | Year | Comments | Ref | \n|---|---|---|---|---|---|---|---|---|---|---|\n|  |  | m | ft |  |  |  |  |  |  |  | \n| 1 | Burj Khalifa | 828 | 2,717 | 163 (+ 2 below ground) |  | Dubai | United Arab Emirates | 2010 | Tallest building in the world since 2009 | [16] | \n| 2 | Merdeka Maybank Tower | 678.9 | 2,227 | 118 (+ 5 below ground) |  | Kuala Lumpur | Malaysia | 2024 | Tallest building in Southeast Asia | [17] | \n| 3 | Shanghai Tower | 632 | 2,073 | 128 (+ 5 below ground) |  | Shanghai | China | 2015 | Tallest building in East Asia, tallest twisted building in the world; second tallest by floor count; contains the highest luxury hotel in the world. Tallest building in China. | [18] | \n| 4 | Mecca Royal Clock Tower | 601 | 1,972 | 120 (+ 3 below ground) |  | Mecca | Saudi Arabia | 2012 | Tallest building in Saudi Arabia, tallest clock tower and contains ",
+            "chars": 47907,
+            "truncated": true,
+            "seconds": 0.93
+          },
+          {
+            "url": "https://seateroo.com/tallest-building-in-the-world/",
+            "title": "The tallest building in the world: Burj Khalifa and the top 10 - Seateroo",
+            "text": "828metres · Burj Khalifa, Dubai\nShort answer: the Burj Khalifa in Dubai is the tallest building in the world at 828 metres. Second is Merdeka 118 in Kuala Lumpur (678.9 metres), third the Shanghai Tower (632 metres).\nSince it opened in 2010, the Burj Khalifa has been unchallenged at the top. This is the top 10 tallest completed buildings in the world, according to an overview by the German trade magazine Ingenieur.de based on data from the Council on Tall Buildings and Urban Habitat (CTBUH).\nThe 10 tallest buildings in the world\n- Burj Khalifa, Dubai: 828 m\n- Merdeka 118, Kuala Lumpur: 678.9 m\n- Shanghai Tower, Shanghai: 632 m\n- Makkah Royal Clock Tower, Mecca: 601 m\n- Ping An Finance Center, Shenzhen: 599.1 m\n- Lotte World Tower, Seoul: 554.5 m\n- One World Trade Center, New York: 541.3 m\n- Guangzhou CTF Finance Centre, Guangzhou: 530 m\n- Tianjin CTF Finance Centre, Tianjin: 530 m\n- CITIC Tower, Beijing: 527.7 m\nBurj Khalifa\nThe Burj Khalifa contains homes, offices, a hotel and observation decks. Visitors can go up to “At the Top” on levels 124 and 125, and higher still on level 148.\nWill the Burj Khalifa be overtaken?\nIn the Saudi city of Jeddah, construction is under way on the Jeddah Tower, which is planned to exceed 1,000 metres: the first building taller than a kilometre. According to Ingenieur.de, the tower had reached about 430 metres by late July 2026. Expectations for its completion date vary.\nHow is height measured?\nThe CTBUH measures to the architectural top, including spires that are part of the design but excluding antennas. That is why a building with a tall antenna can still rank lower.\nEvery article is reviewed by our editors before publication.",
+            "chars": 1689,
+            "truncated": false,
+            "seconds": 0.64
+          }
+        ],
+        "failures": [],
+        "unused": []
+      },
+      "answer": {
+        "text": "The Burj Khalifa is taller by 196 metres: 828 metres versus the Shanghai Tower’s 632 metres (828 − 632 = 196) [1].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "quote": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 6.2,
+          "llm_calls": 2,
+          "input_tokens": 9230,
+          "output_tokens": 106,
+          "searches": 1,
+          "cost_usd": 0.004226
+        },
+        "fetch": {
+          "seconds": 0.9,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 3.6,
+          "llm_calls": 1,
+          "input_tokens": 8824,
+          "output_tokens": 101,
+          "searches": 0,
+          "cost_usd": 0.018658
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The Burj Khalifa is taller by 196 metres: 828 metres versus the Shanghai Tower’s 632 metres (828 − 632 = 196) [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+        "quote": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.skyscrapercenter.com/tallest-in-2020",
+    "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/toppedout.php",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+    "https://seateroo.com/tallest-building-in-the-world/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 18054,
+    "cached_input_tokens": 8576,
+    "output_tokens": 207,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 4,
+    "cost_usd": 0.022884,
+    "summary": "~$0.02288 (18,054 in / 207 out tokens, 3 LLM calls, 1 searches, 4 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.2,
+    "fetch": 0.9,
+    "answer": 3.6,
+    "total": 10.7
+  },
+  "stages": {
+    "search": {
+      "seconds": 6.2,
+      "llm_calls": 2,
+      "input_tokens": 9230,
+      "output_tokens": 106,
+      "searches": 1,
+      "cost_usd": 0.004226
+    },
+    "fetch": {
+      "seconds": 0.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 3.6,
+      "llm_calls": 1,
+      "input_tokens": 8824,
+      "output_tokens": 101,
+      "searches": 0,
+      "cost_usd": 0.018658
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Burj Khalifa 828 Shanghai Tower 632 height metres CTBUH"
+    ],
+    "urls_fetched": [
+      "https://www.skyscrapercenter.com/tallest-in-2020",
+      "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/toppedout.php",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+      "https://seateroo.com/tallest-building-in-the-world/"
+    ],
+    "urls_failed": [],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "The Burj Khalifa is taller by 196 metres: 828 metres versus the Shanghai Tower’s 632 metres (828 − 632 = 196) [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.022884,
+    "total_seconds": 10.7
+  }
+}

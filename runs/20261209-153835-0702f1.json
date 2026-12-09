@@ -1,0 +1,503 @@
+{
+  "run_id": "20261209-153835-0702f1",
+  "started_at": "2026-12-09T15:38:35",
+  "question": "Who won the 2026 FIFA World Cup final, and what was the score?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q02"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+          "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result"
+        ],
+        "candidates": [
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 2,
+            "title": "FIFA announces match schedule for 2026 World Cup",
+            "url": "https://www.9news.com/article/news/nation-world/world-cup-2026-fifa-schedule-announced/507-11962433-ea9e-4658-a641-e7897accf539",
+            "snippet": "The 2026 World Cup final will be played at MetLife Stadium in East Rutherford, New Jersey, on July 19. to the home of the NFL's New York Jets ...",
+            "date": "Feb 4, 2024"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 3,
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "snippet": "The match is scheduled to be played on July 19, 2026, and contested by European champions Spain, and South American and defending world champions Argentina.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 5,
+            "title": "When is World Cup final? Date, start time for 2026 FIFA soccer ...",
+            "url": "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+            "snippet": "The World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET. ties in the Round of 32 and Round 16, respectively. The ...",
+            "date": "Jun 12, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 7,
+            "title": "2026 FIFA World Cup final",
+            "url": "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+            "snippet": "on July 19, 2026. It was contested. Ferran Torres scored from a Nico Williams header to secure a 1–0 victory for Spain.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 8,
+            "title": "FIFA World Cup 2026 match schedule",
+            "url": "https://www.jetsetandtravel.com/jetset-highlights/fifa-world-cup-2026-match-schedule",
+            "snippet": "July 2026 Match 89 – Winner match 74 v Winner match 77 - Philadelphia Stadium Match 90 – Winner match 73 v Winner match 75 - Houston Stadium. ...",
+            "date": "Dec 5, 2025"
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 1,
+            "title": "FIFA World Cup 2026™ Final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final",
+            "snippet": "Spain claimed ultimate glory in front of a crowd of over 80,000 at New York New Jersey Stadium, as they were crowned FIFA World Cup™ champions on Sunday 19 July ...",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 2,
+            "title": "FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+            "snippet": "Find out the route Spain took before winning the FIFA World Cup final against Argentina on 19 July, 2026.Find",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 3,
+            "title": "Spain 1-0 Argentina | World Cup 2026 report and highlights",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "snippet": "Spain have become world champions for the second time in their history, Luis de la Fuente's men beating Argentina 1-0 in Sunday's FIFA World Cup ...",
+            "date": "Jul 19, 2026"
+          }
+        ],
+        "selected_count": 0,
+        "all_results": [
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 1,
+            "title": "Fifa World Cup Finals 2026 Date",
+            "url": "https://www.facebook.com/fb-answers/fifa-world-cup-finals-2026-date/",
+            "snippet": "The 2026 FIFA World Cup will officially run from 11 June 2026 to 19 July 2026 ... The official date of the 2026 FIFA World Cup Final is: Sunday, July 19, 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 2,
+            "title": "FIFA announces match schedule for 2026 World Cup",
+            "url": "https://www.9news.com/article/news/nation-world/world-cup-2026-fifa-schedule-announced/507-11962433-ea9e-4658-a641-e7897accf539",
+            "snippet": "The 2026 World Cup final will be played at MetLife Stadium in East Rutherford, New Jersey, on July 19. to the home of the NFL's New York Jets ...",
+            "date": "Feb 4, 2024"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 3,
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "snippet": "The match is scheduled to be played on July 19, 2026, and contested by European champions Spain, and South American and defending world champions Argentina.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 4,
+            "title": "2026 FIFA World Cup Final Schedule - Sunday July 19, 2026",
+            "url": "https://www.facebook.com/fb-answers/2026-fifa-world-cup-sunday-july-19-2026-final-schedule/",
+            "snippet": "The championship match is set for Sunday, July 19, 2026 at MetLife Stadium in East Rutherford, New Jersey. FIFA confirmed the 3 PM ET kickoff time, and the ...",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 5,
+            "title": "When is World Cup final? Date, start time for 2026 FIFA soccer ...",
+            "url": "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+            "snippet": "The World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET. ties in the Round of 32 and Round 16, respectively. The ...",
+            "date": "Jun 12, 2026"
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 6,
+            "title": "2026 FIFA World Cup July 4 2026 Schedule and Results",
+            "url": "https://www.facebook.com/fb-answers/2026-fifa-world-cup-matches-july-4-2026-schedule-results/",
+            "snippet": "There are no official match results for July 4, 2026 yet — the tournament runs June 11 to July 19, 2026, and July 4 falls during the Round of 16.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 7,
+            "title": "2026 FIFA World Cup final",
+            "url": "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+            "snippet": "on July 19, 2026. It was contested. Ferran Torres scored from a Nico Williams header to secure a 1–0 victory for Spain.",
+            "date": null
+          },
+          {
+            "query": "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+            "rank": 8,
+            "title": "FIFA World Cup 2026 match schedule",
+            "url": "https://www.jetsetandtravel.com/jetset-highlights/fifa-world-cup-2026-match-schedule",
+            "snippet": "July 2026 Match 89 – Winner match 74 v Winner match 77 - Philadelphia Stadium Match 90 – Winner match 73 v Winner match 75 - Houston Stadium. ...",
+            "date": "Dec 5, 2025"
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 1,
+            "title": "FIFA World Cup 2026™ Final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final",
+            "snippet": "Spain claimed ultimate glory in front of a crowd of over 80,000 at New York New Jersey Stadium, as they were crowned FIFA World Cup™ champions on Sunday 19 July ...",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 2,
+            "title": "FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+            "snippet": "Find out the route Spain took before winning the FIFA World Cup final against Argentina on 19 July, 2026.Find",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 3,
+            "title": "Spain 1-0 Argentina | World Cup 2026 report and highlights",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "snippet": "Spain have become world champions for the second time in their history, Luis de la Fuente's men beating Argentina 1-0 in Sunday's FIFA World Cup ...",
+            "date": "Jul 19, 2026"
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 4,
+            "title": "Tickets | FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/tickets",
+            "snippet": "At the final whistle, Spain were crowned FIFA World Cup™ champions, defeating Argentina to lift football's biggest prize.",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 5,
+            "title": "Spain v Argentina | FIFA World Cup final | Match preview",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-v-argentina-live-stream-team-news-tickets-and-more",
+            "snippet": "FIFA World Cup 2026™ pits European champions Spain against defending world and South American champions Argentina.",
+            "date": "Jul 15, 2026"
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 6,
+            "title": "Spain v Argentina in stats | FIFA World Cup 2026 final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-statistics",
+            "snippet": "Argentina have scored 19 goals – 2.71 per game on average – at these global finals. It is the most by one team at a World Cup since Brazil ...",
+            "date": "Jul 18, 2026"
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 7,
+            "title": "FIFA World Cup™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup",
+            "snippet": "Spain v Argentina | Final |. Enjoy Pedro Porro finishing a flowing Spain move to put La Roja 2-0 up. France in the World Cup 2026 semi-final at Dallas Stadium.",
+            "date": null
+          },
+          {
+            "query": "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result",
+            "rank": 8,
+            "title": "Argentina | Squad, Fixtures & News | FIFA World Cup 2026™",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/teams/argentina/fixtures",
+            "snippet": "key stats, fixtures and results for the Argentina squad at FIFA World Cup 2026™. 19/07/2026 Spain Argentina FT 1 0 FIFA World Cup 2026™ Semi-final",
+            "date": null
+          }
+        ],
+        "notes": "",
+        "stopped_reason": "final",
+        "used_fallback": true,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2026 FIFA World Cup final winner score final match date July 2026 official FIFA\"}",
+            "result_preview": "[R1] FIFA announces match schedule for 2026 World Cup | 9news.com (Feb 4, 2024)\n     The 2026 World Cup final will be played at MetLife Stadium in East Rutherford, New Jersey, on July 19. to the home "
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.fifa.com 2026 world cup final July 19 2026 Spain Argentina result\"}",
+            "result_preview": "[R6] FIFA World Cup 2026™ Final | fifa.com\n     Spain claimed ultimate glory in front of a crowd of over 80,000 at New York New Jersey Stadium, as they were crowned FIFA World Cup™ champions on Sunday"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+            "title": "2026 FIFA World Cup final - ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ",
+            "text": "2026 FIFA World Cup final\nThe 2026 FIFA World Cup final will be the final match of the 2026 World Cup, the 23rd edition of FIFA's competition for men's national soccer teams. The match is scheduled to be played on July 19, 2026, and contested by European champions Spain, and South American and defending world champions Argentina. The final will be hosted at MetLife Stadium in East Rutherford, New Jersey, near New York City in the United States. The match will feature the first halftime show in a World Cup final.\nBackground\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe 2026 FIFA World Cup is the 23rd edition of the World Cup, the premier soccer competition for men's national teams organized by FIFA. It is being hosted from June 11 to July 19 in Canada, Mexico, and the United States with 48 participating teams, the largest field in the tournament's history.[᱑][᱒] The three host nations automatically qualified, and 206 teams competed for the remaining 45 slots through qualification tournaments organized by the six continental confederations between September 2023 and March 2026.[᱓][᱔] In the tournament proper, the teams were divided into twelve groups of four each with each team playing each other one in a round-robin format. The top two teams from each group, along with the eight highest-ranked teams who finished third in their groups, advanced to the knockout stage, where all matches were single-elimination.[᱕][᱖]\nSpain have won the title once before in their only appearance as finalists, defeating the Netherlands in the 2010 final in Johannesburg, South Africa.[᱗] They enter the final on a streak of 37 matches without a defeat in regulation time—tied with Italy for the longest in the history of men's international soccer—and won the 2024 European Championship.[᱘] Argentina are the defending champions from the 2022 World Cup in Qatar. Tt was their third title, after previous victories in 1978 and 1986; Argentina has also finished as runners-up three times, in 1930, 1990 and 2014.[᱙] The team are also the reigning Copa América champions, having won their 16th title in 2024.[᱑᱐] Spain and Argentina have played each other fourteen times since 1952, with both teams winning six matches. They have met once at the World Cup, in the group stage of the 1966 FIFA World Cup, which Argentina won 2–1. Their most recent meeting was a friendly match in Madrid on March 27, 2018, which Spain won 6–1.[᱑᱑]\nThe 2026 final will be the first in World Cup history to feature two reigning continental champions and will feature the top two teams in the FIFA World Ranking.[᱑᱒] As continental champions, Spain and Argentina were expected to meet at the 2026 Finalissima in Qatar until the match was canceled due to the Iran war and an inability to agree on a new venue.[᱑᱓][᱑᱔] The 2026 final is also the second to be between two countries that are predominanetly Spanish-speaking, after Uruguay and Argentina contested the inaugural 1930 final.[᱑᱕] The match ball is the Adidas Trionda Final, a variant of the tournament's ball that was also used in the semifinals and third-place match. It was announced on July 6, 2026, and shares the same technical specifications as the normal Trionda but has a special design with a gold, black, and red color scheme.[᱑᱖][᱑᱗]\nVenue\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe host of the final was announced in February 2024 as MetLife Stadium, temporarily known as New York New Jersey Stadium,[᱑᱘][᱑᱙] in East Rutherford, New Jersey, 5 miles (8.0 km) west of New York City.[᱒᱐][᱒᱑] The announcement was originally anticipated for late 2023, but was delayed amid planning difficulties.[᱒᱒] MetLife Stadium, previously known as New Meadowlands Stadium until 2011, opened in 2010 and has a listed capacity of 82,500 seats.[᱒᱓][᱒᱔] It has primarily been used by the New York Giants and New York Jets of the National Football League (NFL) and had previously hosted Super Bowl XLVIII in 2014,[᱒᱔] the Copa América Centenario final in 2016,[᱒᱕] and 2025 FIFA Club World Cup final.[᱒᱖] The stadium also hosted seven other matches, including five group stage matches, a round of 32 match, and a round of 16 match.[᱒᱗]\nIn January 2024, the New Jersey Sports and Exposition Authority announced plans to widen the MetLife Stadium field to FIFA's standard size by removing 1,740 seats in the corners.[᱒᱘] Construction began the following month and was divided into two phases, completed in May 2024 and May 2025 during the NFL offseason;[᱒᱙] several sections of removable bleacher seating were then installed for NFL games.[᱓᱐][᱓᱑] In May 2026, a temporary Bermuda grass surface, sourced from North Carolina, was laid over the stadium's normal artificial turf for use during the tournament.[᱓᱒] It was later criticized by players and media as being too dry or having visible worn patches.[᱓᱓][᱓᱔]\nDuring the tournament, the Meadowlands Rail Line, a shuttle train with no regular service,[᱓᱕] and a new $35 million busway were planned to be used to transport attendees from the nearest transit hub at Secaucus Junction.[᱒᱑][᱓᱖] In April 2026, NJ Transit, the operator of the Meadowlands Rail Line, announced its intention to issue $150 tickets for the train service, with dedicated queues at New York Penn Station, and $80 fares for express buses. These costs, higher than normal $12.90 train fare for MetLife Stadium services, were announced to offset the $48 million cost of providing event service and security that was not subsidized by FIFA and other grants.[᱓᱗][᱓᱘] In May 2026, NJ Transit announced that sponsorships and other funds raised would allow train fares to be cut to $105 and later $98.[᱓᱙][᱔᱐]\nHost selection\n[ᱥᱟᱯᱲᱟᱣ | ᱯᱷᱮᱰᱟᱛ ᱥᱟᱯᱲᱟᱣ]\nThe United 2026 bid—composed of the United States, Mexico, and Canada—was chosen to host the 2026 World Cup by FIFA during the 68th FIFA Congress on June 13, 2018. The bid planned to use 16 host cities spread across the three countries, with all matches from the quarterfinals onward played in the United States.[᱔᱑][᱔᱒] The venue for t",
+            "chars": 32827,
+            "truncated": true,
+            "seconds": 2.03
+          },
+          {
+            "url": "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+            "title": "When is World Cup final? Date, start time for 2026 FIFA soccer showpiece event | Sporting News",
+            "text": "Every four years, the world's best footballing nations compete to lift the most famous soccer trophy of them all — the World Cup.\nFor the first time ever, 48 teams will contest the 2026 Finals across 104 matches before a winner is declared in New Jersey at MetLifeStadium next month.\nCo-hosts USA, Mexico and Canada will all be hoping they can reach the latter stages of the tournament, but expect powerhouses Argentina, Brazil and France to be among the contenders to lift the trophy.\nThe Sporting News looks ahead to the World Cup final for fans keen to mark their diaries to ensure they don't miss the showpiece event of the summer.\n2026 WORLD CUP HQ: Latest World Cup news | World Cup draw results | World Cup schedule | Buy World Cup tickets\nWhen is World Cup final? Date, kickoff time\nThe World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET.\nMORE: Complete list of teams to have qualified for the World Cup\nWorld Cup 2026 final venue\nMetLife Stadium, in East Rutherford, New Jersey, has been confirmed as the location for the World Cup final.\nThe 82,500 seater stadium will also host five group stage games, featuring Brazil, Morocco, France, Senegal, Norway, Ecuador, Germany, England and Panama, before staging knockout ties in the Round of 32 and Round 16, respectively.\nStanding proudly for over a decade now, MetLife Stadium is the home venue for the Giants and Jets, making it one of only two NFL stadiums shared by two teams.\nIn its 14 years, MetLife has hosted Super Bowl XLVIII and is one of 11 U.S. venues for the 2026 FIFA World Cup, in which it'll be hosting the final.\nWhat we know about World Cup final halftime show\nFIFA are planning to showcase a halftime show during the World Cup final on July 19.\nMadonna, Shakira and K-pop boy band BTS will co-headline the Super Bowl-style half-time show at this summer's World Cup final.\nThe show is expected to last around 11 minutes to avoid interfering with the usual 15 minute halftime break football players are used to.\nColdplay's Chris Martin has been tasked with putting together the show and will raise money for the FIFA Global Citizen Education Fund, an initiative working to raise $100m (£73m) for children worldwide.\nMORE WORLD CUP NEWS:\n- Ranking World Cup groups from hardest to easiest\n- 10 World Cup teams with best chance to win\n- Ranking 7 best matches of the World Cup",
+            "chars": 2379,
+            "truncated": false,
+            "seconds": 0.52
+          },
+          {
+            "url": "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+            "title": "2026 FIFA World Cup final - Wikiwand",
+            "text": "2026 FIFA World Cup final\n Football match between Spain and Argentina \nFrom Wikipedia, the free encyclopedia\n  \nThe final match of the 2026 FIFA World Cup—the 23rd edition of the FIFA competition for men's national soccer teams—was played at MetLife Stadium in East Rutherford, New Jersey, part of the New York metropolitan area, on July 19, 2026. It was contested by Spain and the defending champion Argentina.\n| 2026 FIFA World Cup final |  | \n|---|---|\n| Event | 2026 FIFA World Cup | \n|---|---|\n| After extra time |  | \n| Date | July 19, 2026 | \n| Venue | MetLife Stadium, East Rutherford, New Jersey | \n| Man of the Match | Ferran Torres (Spain) | \n| Referee | Slavko Vinčić (Slovenia) | \n| Attendance | 80,663 | \n| Weather | Fair 80 °F (27 °C) 40% humidity | \n| Spain | Argentina | \n|---|---|\n| 1 | 0 | \nThe tournament was contested by hosts Canada, Mexico, and the United States, along with 45 other teams who emerged from the qualification phase, which was organized by the six FIFA confederations. The 48 teams competed in a group stage, from which 32 teams qualified for the knockout stage. En route to the final, Spain finished first in Group H with two wins and a draw, before defeating Austria in the round of 32, Portugal in the round of 16, Belgium in the quarterfinal, and France in the semifinal. Argentina finished first in Group J with three wins, after which it defeated Cape Verde in the round of 32, Egypt in the round of 16, Switzerland in the quarterfinal, and England in the semifinal. The final took place in front of 80,663 spectators, and was refereed by Slavko Vinčić of Slovenia.\nSpain dominated possession and created numerous goal-scoring opportunities throughout the match, with Argentina goalkeeper Emiliano Martínez repeatedly denying its offensive efforts. Argentina, reduced to ten players after Enzo Fernández was sent off in the second half, failed to register a single shot in regulation time, a first for a World Cup final. The goalless deadlock carried into extra time, during which Ferran Torres scored from a Nico Williams header to secure a 1–0 victory for Spain. With a few minutes left, Argentina missed multiple opportunities to equalize the score. After the match, a brawl broke out between the two teams.\nSpain's win earned the country its second World Cup title and its first since 2010. Torres was named the man of the match, and Emiliano Martínez's 11 saves set a record for the most saves by a goalkeeper in a World Cup final. The match was the first ever World Cup final to include a halftime show, which caused the full halftime break to last over 27 minutes, against International Football Association Board (IFAB) protocol. Spain became the first country to simultaneously hold the men's and women's World Cup titles, having won the FIFA Women's World Cup in 2023.\nBackground\nVenue\nRoute to the final\nPre-match\nMatch\nFirst half\nArgentina kicked off the match at 3:06 p.m. EDT (7:06 p.m. UTC) in front of a crowd of 80,663. The weather at Teterboro Airport, 4.4 mi (7.1 km) from the stadium,[g] was recorded as fair before kick-off, with a temperature of 80 °F (27 °C) and 40% humidity.[107] Five minutes into the game, Lamine Yamal had a chance to score for Spain when he received a pass from Dani Olmo. He took a shot that deflected off Lisandro Martinez's foot and was saved by Argentina's goalkeeper, Emiliano Martínez. Julián Álvarez of Argentina attempted to pass the ball to Lionel Messi, but Spain's goalkeeper Unai Simón ran 40 yards (36.5 m) from the goal to outpace him and kick it away. In the 11th minute, Yamal attempted to receive the ball from a cross by Rodri, but it went out of the touchline. A minute later, Spain won a corner kick after Fabián Ruiz's shot was deflected by Emiliano Martínez in the penalty area.[108]\nTwo minutes later, Alexis Mac Allister of Argentina fouled Dani Olmo.[108] In the 15th minute, Argentina won a free kick 45 yards (41.1 m) from Spain's goal after Messi was tackled by Alex Baena. Rodrigo De Paul's kick went over the wall and was saved by Simón. In the 39th minute, Spain's Mikel Oyarzabal received a pass from Fabián Ruiz outside of the penalty area and made a 20-yard (18 m) low shot at the goal, but it was saved by Emiliano Martínez. In the 41st minute, Lisandro Martínez was given a yellow card for a foul on Oyarzabal, and a minute later a left-footed shot from Marc Cucurella went wide of the goal. Argentina was forced to make a substitution after Lisandro Martínez became injured, with Nicolás Otamendi taking his place.[109][108]\nSecond half\nThe second half began with a substitution from Argentina, with Leandro Paredes replacing Nicolás Gonzalez. One minute later, Baena made a 22-yard (20 m) shot towards Argentina's goal which was saved by Emiliano Martínez. Paredes received a yellow card for pushing Rodri. In the 57th minute, Argentina brought Nahuel Molina onto the pitch in place of Gonzalo Montiel. In the 60th minute, Spain won a free kick when Paredes fouled Pedro Porro 25 yards (23 m) from Argentina's goal. Yamal took the kick and hit the wall. Spain then made two substitutions, with Pedri and Ferran Torres coming on in place of Ruiz and Oyarzabal, respectively. In the 64th minute, Olmo hit a 22-yard (20 m) shot that deflected off Martinez and went wide of the goalpost. Three minutes later, Spain had what Chris Sutton described as a \"golden opportunity\" when Yamal delivered a cross to Torres, who hit a goal-bound header that was saved by Martínez. In the 70th minute, Argentina made two substitutions when Giuliano Simeone and Facundo Medina replaced De Paul and Cristian Romero, respectively. Five minutes later, Spain sent Nico Williams and Mikel Merino onto the pitch in place of Baena and Olmo. In the 77th minute, Pedri made a shot from the edge of the penalty area, but it was saved by Martínez. Cubarsí then struck a 25-yard (23 m) shot at Argentina's goal, which Martinez saved with a dive.[109][108]\nIn the 80th minute, Nico Williams made a cross ",
+            "chars": 13792,
+            "truncated": true,
+            "seconds": 1.78
+          },
+          {
+            "url": "https://www.jetsetandtravel.com/jetset-highlights/fifa-world-cup-2026-match-schedule",
+            "title": "FIFA World Cup 2026 match schedule — JETSET & TRAVEL",
+            "text": "The biggest World Cup in history is coming to North America, with 48 teams playing across the United States, Canada, and Mexico from June 11 to July 19, 2026. Below, you’ll find a full breakdown of the match schedule, including all 72 group-stage fixtures plus the knockout rounds! We're also laying out dates, host cities, and stadiums so you can start to think about which games you matches you want to attend. Use this guide to pinpoint the games and destinations that work best for you, and when you’re ready to turn those matches into a World Cup vacation, we’re here to help you plan it. Inquire via our website and we're happy to provide you any information you need to make your world cup dreams a reality.\nIf your dream is to go to the World Cup, We can handle tickets, hotels, and VIP-style hospitality to make your trip seamless. Please reach out to us for tickets and help!\nFIFA World Cup 26 Group Stage fixtures\nThursday, 11 June 2026\nEstadio Azteca Mexico City\nMatch 1 - Group A - Mexico vs. South Africa\nEstadio Guadalajara\nMatch 2 – Group A - South Korea vs. UEFA playoff D\nFriday, 12 June 2026\nToronto Stadium\nMatch 3 - Group B - Canada vs. UEFA playoff A\nLos Angeles Stadium\nMatch 4 - Group D - USA vs. Paraguay\nSaturday, 13 June 2026\nBoston Stadium\nMatch 5 – Group C - Brazil vs. Morocco\nBC Place Vancouver\nMatch 6 – Group D - Australia vs. UEFA playoff C\nMet Life Stadium - New Jersey\nMatch 7 – Group C - Haiti vs. Scotland\nSan Francisco Bay Area Stadium\nMatch 8 – Group B - Qatar vs. Switzerland\nSunday, 14 June 2026\nPhiladelphia Stadium\nMatch 9 – Group E - Germany vs. Curaçao\nHouston Stadium\nMatch 10 – Group E - Ivory Coast vs. Ecuador\nDallas Stadium\nMatch 11 – Group F - Netherlands vs. Japan\nEstadio Monterrey\nMatch 12 – Group F - UEFA playoff B vs. Tunisia\nMonday, 15 June 2026\nMiami Stadium\nMatch 13 – Group H - Spain vs. Cape Verde\nAtlanta Stadium\nMatch 14 – Group H - Saudi Arabia vs. Uruguay\nLos Angeles Stadium\nMatch 15 – Group G - Belgium vs. Egypt\nSeattle Stadium\nMatch 16 – Group G - Iran vs. New Zealand\nTuesday, 16 June 2026\nNew York New Jersey Stadium\nMatch 17 – Group I - France vs. Senegal\nBoston Stadium\nMatch 18 – Group I - FIFA playoff 2 vs. Norway\nKansas City Stadium\nMatch 19 – Group J - Argentina vs. Algeria\nSan Francisco Bay Area Stadium\nMatch 20 – Group J - Austria vs. Jordan\nWednesday, 17 June 2026\nToronto Stadium\nMatch 21 – Group L - England vs. Croatia\nDallas Stadium\nMatch 22 – Group L - Ghana vs. Panama\nHouston Stadium\nMatch 23 – Group K - Portugal vs. FIFA playoff 1\nEstadio Azteca Mexico City\nMatch 24 – Group K - Uzbekistan vs. Colombia\nThursday, 18 June 2026\nAtlanta Stadium\nMatch 25 – Group A - UEFA playoff D vs. South Africa\nLos Angeles Stadium\nMatch 26 – Group B - Switzerland vs. UEFA playoff A\nBC Place Vancouver\nMatch 27 - Group B - Canada vs. Qatar\nEstadio Guadalajara\nMatch 28 - Group A - Mexico vs. South Korea\nFriday, 19 June 2026\nPhiladelphia Stadium\nMatch 29 – Group C - Brazil vs. Haiti\nBoston Stadium\nMatch 30 – Group C - Scotland vs. Morocco\nSan Francisco Bay Area Stadium\nMatch 31 – Group D - UEFA playoff C vs. Paraguay\nSeattle Stadium\nMatch 32 - Group D - USA vs. Australia\nSaturday, 20 June 2026\nToronto Stadium\nMatch 33 – Group E - Germany vs. Ivory Coast\nKansas City Stadium\nMatch 34 – Group E - Ecuador vs. Curaçao\nHouston Stadium\nMatch 35 – Group F - Netherlands vs. UEFA playoff B\nEstadio Monterrey\nMatch 36 – Group F - Tunisia vs. Japan\nSunday, 21 June 2026\nMiami Stadium\nMatch 37 – Group H - Spain vs. Saudi Arabia\nAtlanta Stadium\nMatch 38 – Group H - Uruguay vs. Cape Verde\nLos Angeles Stadium\nMatch 39 – Group G - Uruguay vs. Cape Verde\nBC Place Vancouver\nMatch 40 – Group G - New Zealand vs. Egypt\nMonday, 22 June 2026\nNew York New Jersey Stadium\nMatch 41 – Group I - France vs. FIFA playoff 2\nPhiladelphia Stadium\nMatch 42 – Group I - Norway vs. Senegal Argentina vs. Austria\nDallas Stadium\nMatch 43 – Group J - Argentina vs. Austria\nSan Francisco Bay Area Stadium\nMatch 44 – Group J - Jordan vs. Algeria\nTuesday, 23 June 2026\nBoston Stadium\nMatch 45 – Group L - England vs. Ghana\nToronto Stadium\nMatch 46 – Group L - Panama vs. Croatia\nHouston Stadium\nMatch 47 – Group K - Portugal vs. Uzbekistan\nEstadio Guadalajara\nMatch 48 – Group K - Colombia vs. FIFA playoff 1\nWednesday, 24 June 2026\nMiami Stadium\nMatch 49 – Group C - Scotland vs. Brazil\nAtlanta Stadium\nMatch 50 – Group C - Morocco vs. Haiti\nBC Place Vancouver\nMatch 51 - Group B - Canada vs. Switzerland\nSeattle Stadium\nMatch 52 – Group B - UEFA playoff A vs. Qatar\nEstadio Azteca Mexico City\nMatch 53 - Group A - Mexico vs. UEFA playoff D\nEstadio Monterrey\nMatch 54 – Group A – South Korea vs. South Africa\nThursday, 25 June 2026\nPhiladelphia Stadium\nMatch 55 – Group E - Ecuador vs. Germany\nNew York New Jersey Stadium\nMatch 56 – Group E - Curaçao vs. Ivory Coast\nDallas Stadium\nMatch 57 – Group F - Tunisia vs. Netherlands\nKansas City Stadium\nMatch 58 – Group F - Japan vs. UEFA playoff B\nLos Angeles Stadium\nMatch 59 - Group D - USA vs. UEFA playoff C\nSan Francisco Bay Area Stadium\nMatch 60 – Group D - Paraguay vs. Australia\nFriday, 26 June 2026\nBoston Stadium\nMatch 61 – Group I - Norway vs. France\nToronto Stadium\nMatch 62 – Group I - Senegal vs. FIFA playoff 2\nSeattle Stadium\nMatch 63 – Group G - New Zealand vs. Belgium\nBC Place Vancouver\nMatch 64 – Group G - Egypt vs. Iran\nHouston Stadium\nMatch 65 – Group H - Uruguay vs. Spain\nEstadio Guadalajara\nMatch 66 – Group H - Cape Verde vs. Saudi Arabia\nSaturday, 27 June 2026\nNew York New Jersey Stadium\nMatch 67 – Group L - Panama vs. England\nPhiladelphia Stadium\nMatch 68 – Group L - Croatia vs. Ghana\nKansas City Stadium\nMatch 69 – Group J - Jordan vs. Argentina\nDallas Stadium\nMatch 70 – Group J - Algeria vs. Austria\nMiami Stadium\nMatch 71 – Group K - Colombia vs. Portuga\nAtlanta Stadium\nMatch 72 – Group K - FIFA playoff 1 vs. Uzbekistan\nFIFA World Cup 26 – Round of 32 fixtures\nSunday, 28 June 2026\nMatch 73 – Group A runners-up v Group B runners-up - Los Angeles Stadium\nMonday, 29 ",
+            "chars": 8683,
+            "truncated": true,
+            "seconds": 1.25
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.9news.com/article/news/nation-world/world-cup-2026-fifa-schedule-announced/507-11962433-ea9e-4658-a641-e7897accf539",
+            "error": "HTTP 403",
+            "seconds": 0.3
+          },
+          {
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.98
+          },
+          {
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.21
+          },
+          {
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.39
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "Source [3] reports that Spain beat Argentina 1–0 after extra time. However, the sources disagree on whether the final has occurred: source [2] describes it as an upcoming match scheduled for July 19, so the supplied evidence does not establish an uncontested result [2][3].",
+        "citations": [
+          {
+            "source": 3,
+            "url": "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+            "quote": "The goalless deadlock carried into extra time, during which Ferran Torres scored from a Nico Williams header to secure a 1–0 victory for Spain.",
+            "verified": true
+          },
+          {
+            "source": 2,
+            "url": "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+            "quote": "The World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": true,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 12.6,
+          "llm_calls": 3,
+          "input_tokens": 6328,
+          "output_tokens": 108,
+          "searches": 2,
+          "cost_usd": 0.015736
+        },
+        "fetch": {
+          "seconds": 2.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 5.2,
+          "llm_calls": 1,
+          "input_tokens": 10173,
+          "output_tokens": 156,
+          "searches": 0,
+          "cost_usd": 0.021906
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Source [3] reports that Spain beat Argentina 1–0 after extra time. However, the sources disagree on whether the final has occurred: source [2] describes it as an upcoming match scheduled for July 19, so the supplied evidence does not establish an uncontested result [2][3].",
+    "citations": [
+      {
+        "source": 3,
+        "url": "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+        "quote": "The goalless deadlock carried into extra time, during which Ferran Torres scored from a Nico Williams header to secure a 1–0 victory for Spain.",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+        "quote": "The World Cup final is set to take place on Sunday, July 19 with kickoff at 3 p.m. ET.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+    "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+    "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+    "https://www.jetsetandtravel.com/jetset-highlights/fifa-world-cup-2026-match-schedule"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 16501,
+    "cached_input_tokens": 0,
+    "output_tokens": 264,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 4,
+    "cost_usd": 0.037642,
+    "summary": "~$0.03764 (16,501 in / 264 out tokens, 4 LLM calls, 2 searches, 4 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 12.6,
+    "fetch": 2.0,
+    "answer": 5.2,
+    "total": 19.8
+  },
+  "stages": {
+    "search": {
+      "seconds": 12.6,
+      "llm_calls": 3,
+      "input_tokens": 6328,
+      "output_tokens": 108,
+      "searches": 2,
+      "cost_usd": 0.015736
+    },
+    "fetch": {
+      "seconds": 2.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 5.2,
+      "llm_calls": 1,
+      "input_tokens": 10173,
+      "output_tokens": 156,
+      "searches": 0,
+      "cost_usd": 0.021906
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "2026 FIFA World Cup final winner score final match date July 2026 official FIFA",
+      "site:fifa.com 2026 world cup final July 19 2026 Spain Argentina result"
+    ],
+    "urls_fetched": [
+      "https://sat.wikipedia.org/wiki/2026_FIFA_World_Cup_final",
+      "https://www.sportingnews.com/uk/football/news/when-world-cup-final-date-start-time-2026-fifa-soccer/41991db541e6a6afb75108d3",
+      "https://www.wikiwand.com/en/2026_FIFA_World_Cup_final",
+      "https://www.jetsetandtravel.com/jetset-highlights/fifa-world-cup-2026-match-schedule"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.9news.com/article/news/nation-world/world-cup-2026-fifa-schedule-announced/507-11962433-ea9e-4658-a641-e7897accf539",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/final",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "Source [3] reports that Spain beat Argentina 1–0 after extra time. However, the sources disagree on whether the final has occurred: source [2] describes it as an upcoming match scheduled for July 19, so the supplied evidence does not establish an uncontested result [2][3].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.037642,
+    "total_seconds": 19.8
+  }
+}

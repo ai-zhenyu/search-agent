@@ -1,0 +1,415 @@
+{
+  "run_id": "20261209-153835-ceb276",
+  "started_at": "2026-12-09T15:38:35",
+  "question": "Which country has a larger population, Nigeria or Brazil, and by roughly how much?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q03"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Nigeria Brazil population comparison 2025 population UN estimates"
+        ],
+        "candidates": [
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 1,
+            "title": "Nigeria Population 2025",
+            "url": "https://www.unfpa.org/data/world-population/NG",
+            "snippet": "Population aged 65+. Total population in millions, 2025: 237.5. Population annual doubling time, years, 2025: 34. Population aged 0-14, per cent, 2025: 41.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 2,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Countries in the world by population (2026) ; 6. Nigeria. 242,431,832 ; 7. Brazil. 213,562,666 ; 8. Bangladesh. 177,818,044 ; 9. Russia. 143,394,458 ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 7,
+            "title": "World Population Prospects 2024",
+            "url": "https://population.un.org/wpp/",
+            "snippet": "The 2024 Revision of World Population Prospects is the twenty-eighth edition of official United Nations population estimates and projections that have been ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 3,
+            "title": "World Urbanization Prospects 2025 | Population Division - the United Nations",
+            "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf",
+            "snippet": "This report presents the results of the official United Nations estimates and projections of urbanization for. 237 countries and areas of the ...",
+            "date": "Nov 18, 2025"
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 5,
+            "title": "Brazil Total Population 2025: 213 million — Chart & World Rank - BizStats-Dashboard",
+            "url": "https://www.bizstats-dashboard.com/en/macro/indicator/population_total/BRA/",
+            "snippet": "Total Population in Brazil stood at 213 million in 2025, ranking #7 of 217 countries. That is a change of +0.4% from 2024 (212 million).",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 6,
+            "title": "List of countries and dependencies by population",
+            "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "snippet": "Also given in a percentage is each country's population compared with the world population, which the United Nations estimated at 8.232 billion as of 2025.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 8,
+            "title": "Top 20 Countries by Population | 2025 UN WPP Forecast",
+            "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+            "snippet": "Chart reference values: India 1,463.9m; China 1,416.1m; United States 347.3m; Indonesia 285.7m; Pakistan 255.2m; Nigeria 237.5m; Brazil 212.8m; Bangladesh 175.7 ...",
+            "date": null
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 1,
+            "title": "Nigeria Population 2025",
+            "url": "https://www.unfpa.org/data/world-population/NG",
+            "snippet": "Population aged 65+. Total population in millions, 2025: 237.5. Population annual doubling time, years, 2025: 34. Population aged 0-14, per cent, 2025: 41.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 2,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Countries in the world by population (2026) ; 6. Nigeria. 242,431,832 ; 7. Brazil. 213,562,666 ; 8. Bangladesh. 177,818,044 ; 9. Russia. 143,394,458 ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 3,
+            "title": "World Urbanization Prospects 2025 | Population Division - the United Nations",
+            "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf",
+            "snippet": "This report presents the results of the official United Nations estimates and projections of urbanization for. 237 countries and areas of the ...",
+            "date": "Nov 18, 2025"
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 4,
+            "title": "📌The World in Numbers 2025 Population Rankings.In 2025, the global population will stand at 8.1 billion. But just 10 countries account for nearly 60% of that total. 1. 🇮🇳 India 1.46 billion 2. 🇨🇳",
+            "url": "https://www.facebook.com/enlight23/posts/the-world-in-numbers-2025-population-rankingsin-2025-the-global-population-will-/1145164504325445/",
+            "snippet": "With 347 million people in 2025, the U.S. ranks third globally. However, Nigeria is projected to surpass it by 2050 as its population ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 5,
+            "title": "Brazil Total Population 2025: 213 million — Chart & World Rank - BizStats-Dashboard",
+            "url": "https://www.bizstats-dashboard.com/en/macro/indicator/population_total/BRA/",
+            "snippet": "Total Population in Brazil stood at 213 million in 2025, ranking #7 of 217 countries. That is a change of +0.4% from 2024 (212 million).",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 6,
+            "title": "List of countries and dependencies by population",
+            "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "snippet": "Also given in a percentage is each country's population compared with the world population, which the United Nations estimated at 8.232 billion as of 2025.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 7,
+            "title": "World Population Prospects 2024",
+            "url": "https://population.un.org/wpp/",
+            "snippet": "The 2024 Revision of World Population Prospects is the twenty-eighth edition of official United Nations population estimates and projections that have been ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population comparison 2025 population UN estimates",
+            "rank": 8,
+            "title": "Top 20 Countries by Population | 2025 UN WPP Forecast",
+            "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+            "snippet": "Chart reference values: India 1,463.9m; China 1,416.1m; United States 347.3m; Indonesia 285.7m; Pakistan 255.2m; Nigeria 237.5m; Brazil 212.8m; Bangladesh 175.7 ...",
+            "date": null
+          }
+        ],
+        "notes": "The sources indicate Nigeria has the larger population, by roughly 24–29 million, depending on the estimate year.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Nigeria Brazil population comparison 2025 population UN estimates\"}",
+            "result_preview": "[R1] Nigeria Population 2025 | unfpa.org\n     Population aged 65+. Total population in millions, 2025: 237.5. Population annual doubling time, years, 2025: 34. Population aged 0-14, per cent, 2025: 41"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.unfpa.org/data/world-population/NG",
+            "title": "World Population Dashboard - Nigeria | United Nations Population Fund",
+            "text": "Population\n- Population aged 0-14\n- Population aged 15-64\n- Population aged 65+\nSexual and Reproductive Health\n- Births attended by skilled health personnel\nFamily Planning\n- Modern method\nEducation\nGender, Rights, and Human Capital\nHarmful Practices\n      DEFINITIONS OF THE INDICATORS\nMaternal mortality ratio: Number of maternal deaths during a given time period per 100,000 live births during the same time period. (SDG indicator 3.1.1)\nBirths attended by skilled health personnel: Percentage of births attended by skilled heath personnel (doctor, nurse or midwife). (SDG indicator 3.1.2)\nNumber of new HIV infections, all ages, per 1,000 uninfected population: Number of new HIV infections per 1000 person-years among the uninfected population. (SDG indicator 3.3.1)\nContraceptive prevalence rate: Percentage of women aged 15 to 49 years who are currently using any method of contraception.\nContraceptive prevalence rate, modern method: Percentage of women aged 15 to 49 years who are currently using any modern method of contraception.\nUnmet need for family planning: Percentage of women aged 15 to 49 years who want to stop or delay childbearing but are not using a method of contraception.\nProportion of demand satisfied with modern methods: Percentage of total demand for family planning among women aged 15 to 49 years that is satisfied by the use of modern contraception. (SDG indicator 3.7.1)\nLaws and regulations that guarantee access to sexual and reproductive health care, information and education: The extent to which countries have national laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education. (SDG indicator 5.6.2)\nUniversal health coverage (UHC) service coverage index: Average coverage of essential services based on tracer interventions that include reproductive, maternal, newborn and child health, infectious diseases, non-communicable diseases and service capacity and access, among the general and the most disadvantaged population. (SDG indicator 3.8.1)\nAdolescent birth rate: Number of births per 1,000 adolescent girls aged 15–19. (SDG indicator 3.7.2)\nChild marriage by age 18: Proportion of women aged 20-24 years who were married or in a union before age 18. (SDG indicator 5.3.1)\nFemale genital mutilation prevalence among girls aged 15-49: Proportion of girls aged 15-49 years who have undergone female genital mutilation. (SDG indicator 5.3.2)\nIntimate partner violence, past 12 months: Percentage of ever-partnered women and girls aged 15 to 49 who have experienced physical and/or sexual partner violence in the previous 12 months. (SDG indicator 5.2.1)\nDecision making on sexual and reproductive health and reproductive rights: Percentage of women aged 15-49 years who are married (or in union), who make their own decisions on three areas – their healthcare, use of contraception, and sexual intercourse with their partners. (SDG indicator 5.6.1).\nDecision making on women's own health care: Percentage of women aged 15-49 years who are married (or in union), who make their own decisions on their healthcare. (SDG indicator 5.6.1).\nDecision making on contraceptive use: Percentage of women aged 15-49 years who are married (or in union), who make their own decisions on use of contraception. (SDG indicator 5.6.1).\nDecision making on sexual intercourse: Percentage of women aged 15-49 years who are married (or in union), who make their own decisions on sexual intercourse with their partners. (SDG indicator 5.6.1).\nTotal net enrolment rate, primary education: Total number of students of the official age group for primary education who are enrolled in any level of education, expressed as a percentage of the corresponding population.\nGender parity index, total net enrolment rate, primary education: Ratio of female to male values of total net enrolment rate for primary education.\nTotal net enrolment rate, lower secondary education: Total number of students of the official age group for lower secondary education who are enrolled in any level of education, expressed as a percentage of the corresponding population.\nGender parity index, total net enrolment rate, lower secondary education: Ratio of female to male values of total net enrolment rate for lower secondary education.\nTotal net enrolment rate, upper secondary education: Total number of students of the official age group for upper secondary education who are enrolled in any level of education, expressed as a percentage of the corresponding population.\nGender parity index, total net enrolment rate, upper secondary education: Ratio of female to male values of total net enrolment rate for upper secondary education.\nTotal population: Estimated size of national populations at mid-year.\nPopulation annual doubling time, years: The number of years required for the total population to double in size if the annual rate of population change would remain constant. It is calculated as ln(2)/r where r is the annual population growth rate. Doubling time is computed only for fast growing populations with growth rates exceeding 0.5 per cent.\nPopulation aged 0-14, percent: Proportion of the population between age 0 and age 14.\nPopulation aged 10-19, percent: Proportion of the population between age 10 and age 19.\nPopulation aged 10-24, percent: Proportion of the population between age 10 and age 24.\nPopulation aged 15-64, percent: Proportion of the population between age 15 and age 64.\nPopulation aged 65 and older, percent: Proportion of the population aged 65 and older.\nTotal fertility rate: Number of children who would be born per woman if she lived to the end of her childbearing years and bore children at each age in accordance with prevailing age-specific fertility rates.\nLife expectancy at birth: Number of years newborn children would live if subject to the mortality risks prevailing for the cross section of population at the time of their birth.\nHEALTH NOTES ",
+            "chars": 13102,
+            "truncated": true,
+            "seconds": 0.44
+          },
+          {
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "title": "Population by Country (2026) - Worldometer",
+            "text": "This list includes both the 195 countries and 44 of the 48 other entities, such as overseas territories and special administrative regions. Data based on the latest United Nations Population Division estimates.\nClick a name for current estimates (live population clock), historical data, and projected figures.\nSee also: World Population\n| # | Country or other entity | Population 2026 | Yearly Change | Net Change | Density (P/km²) | Land Area (km²) | Migrants (net) | Fert. Rate | Median Age | Urban Pop % | World Share | \n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 |  | 1,476,625,576 | +0.87% | 12,760,051 | 497 | 2,973,193 | −440,456 | 1.93 | 29.2 | 36.0%[1] | 17.8% | \n| 2 |  | 1,412,914,089 | −0.22% | −3,182,005 | 151 | 9,326,410 | −232,107 | 1.03 | 40.6 | 66.8% | 17.0% | \n| 3 |  | 349,035,494 | +0.51% | 1,759,686 | 38 | 9,147,420 | 1,177,848 | 1.62 | 38.7 | 80.3%[2] | 4.2% | \n| 4 |  | 287,886,782 | +0.76% | 2,165,546 | 159 | 1,811,569 | −39,472 | 2.08 | 30.7 | 60.0% | 3.5% | \n| 5 |  | 259,299,792 | +1.60% | 4,080,238 | 303 | 856,692 | −1,144,738 | 3.44 | 20.8 | 39.9% | 3.1% | \n| 6 |  | 242,431,832 | +2.06% | 4,904,050 | 266 | 910,768 | −2,810 | 4.20 | 18.3 | 64.6% | 2.9% | \n| 7 |  | 213,562,666 | +0.35% | 750,261 | 26 | 8,358,140 | −205,642 | 1.59 | 35.2 | 88.5% | 2.6% | \n| 8 |  | 177,818,044 | +1.21% | 2,131,144 | 1,366 | 130,170 | −371,398 | 2.09 | 26.3 | 33.8% | 2.1% | \n| 9 |  | 143,394,458 | −0.42% | −602,935 | 9 | 16,377,742 | 324,924 | 1.47 | 40.7 | 75.4%[3] | 1.7% | \n| 10 |  | 138,902,185 | +2.53% | 3,430,134 | 127 | 1,096,570 | 27,298 | 3.72 | 19.3 | 24.6% | 1.7% | \n| 11 |  | 132,997,658 | +0.80% | 1,050,758 | 68 | 1,943,945 | −109,844 | 1.85 | 30.0 | 80.3% | 1.6% | \n| 12 |  | 122,427,731 | −0.55% | −675,748 | 336 | 364,485 | 128,619 | 1.23 | 50.2 | 92.4%[4] | 1.5% | \n| 13 |  | 120,101,175 | +1.47% | 1,735,181 | 121 | 995,450 | −52,287 | 2.68 | 24.7 | 43.0% | 1.4% | \n| 14 |  | 117,724,472 | +0.80% | 937,510 | 395 | 298,170 | −144,275 | 1.86 | 26.6 | 56.1% | 1.4% | \n| 15 |  | 116,452,162 | +3.21% | 3,619,689 | 51 | 2,267,048 | −28,843 | 5.80 | 15.9 | 45.5% | 1.4% | \n| 16 |  | 102,177,431 | +0.57% | 578,904 | 330 | 310,070 | −51,045 | 1.86 | 33.9 | 39.2% | 1.2% | \n| 17 |  | 93,168,497 | +0.81% | 750,816 | 61 | 1,531,595 | 66,848 | 1.66 | 34.5 | 77.7% | 1.1% | \n| 18 |  | 87,926,082 | +0.27% | 240,656 | 114 | 769,632 | −217,896 | 1.62 | 33.9 | 89.6% | 1.1% | \n| 19 |  | 83,644,258 | −0.51% | −430,817 | 240 | 348,672 | 158,442 | 1.46 | 45.7 | 82.3%[5] | 1.0% | \n| 20 |  | 72,563,780 | +2.86% | 2,017,915 | 82 | 885,800 | −25,275 | 4.41 | 17.6 | 37.6% | 0.87% | \n| 21 |  | 71,559,614 | −0.08% | −60,249 | 140 | 510,890 | 29,200 | 1.19 | 41.0 | 63.7% | 0.86% | \n| 22 |  | 69,931,528 | +0.55% | 380,196 | 289 | 241,930 | 364,099 | 1.53 | 40.2 | 83.4% | 0.84% | \n| 23 |  | 66,746,401 | +0.14% | 95,597 | 121 | 549,970 | 88,533 | 1.64 | 42.5 | 78.9% | 0.80% | \n| 24 |  | 65,453,084 | +1.09% | 705,765 | 54 | 1,214,470 | 131,684 | 2.17 | 28.9 | 64.0% | 0.79% | \n| 25 |  | 58,926,166 | −0.37% | −220,094 | 200 | 294,140 | 58,272 | 1.22 | 48.6 | 69.8% | 0.71% | \n| 26 |  | 58,636,412 | +1.92% | 1,103,920 | 103 | 569,140 | −34,838 | 3.07 | 20.3 | 32.6%[6] | 0.71% | \n| 27 |  | 55,184,819 | +0.61% | 334,171 | 84 | 653,508 | −40,682 | 2.06 | 30.4 | 30.7% | 0.66% | \n| 28 |  | 53,936,226 | +0.96% | 510,591 | 52 | 1,038,700 | 115,815 | 1.60 | 33.0 | 79.1% | 0.65% | \n| 29 |  | 53,282,719 | +3.14% | 1,620,571 | 31 | 1,731,671 | 252,038 | 4.13 | 18.8 | 35.0%[7] | 0.64% | \n| 30 |  | 52,761,470 | +2.68% | 1,376,576 | 268 | 197,100 | −121,799 | 3.97 | 17.1 | 32.6%[8] | 0.64% | \n| 31 |  | 51,600,388 | −0.13% | −66,641 | 532 | 96,920 | 62,644 | 0.76 | 46.2 | 81.2% | 0.62% | \n| 32 |  | 48,028,334 | +1.25% | 593,022 | 20 | 2,381,740 | −28,841 | 2.62 | 28.8 | 76.4% | 0.58% | \n| 33 |  | 48,007,437 | +2.10% | 986,663 | 110 | 437,367 | −13,102 | 3.13 | 21.1 | 70.0% | 0.58% | \n| 34 |  | 47,850,793 | −0.08% | −39,165 | 96 | 498,980 | 85,305 | 1.24 | 46.3 | 80.7%[9] | 0.58% | \n| 35 |  | 46,003,734 | +0.33% | 152,356 | 17 | 2,736,690 | 2,316 | 1.51 | 33.3 | 92.4% | 0.55% | \n| 36 |  | 45,047,068 | +2.74% | 1,202,956 | 69 | 652,230 | −53,884 | 4.56 | 17.4 | 26.2% | 0.54% | \n| 37 |  | 42,961,653 | +2.84% | 1,187,775 | 81 | 527,968 | −22,178 | 4.33 | 18.5 | 37.2% | 0.52% | \n| 38 |  | 40,467,728 | +0.85% | 341,005 | 4 | 9,093,507 | 291,403 | 1.33 | 40.8 | 83.1%[10] | 0.49% | \n| 39 |  | 40,215,180 | +3.01% | 1,175,141 | 32 | 1,246,700 | −4,270 | 4.89 | 16.7 | 72.3% | 0.48% | \n| 40 |  | 39,535,848 | +1.43% | 555,472 | 68 | 579,330 | −6,229 | 1.00 | 41.8 | 69.7% | 0.48% | \n| 41 |  | 38,762,441 | +0.86% | 331,671 | 87 | 446,300 | −60,886 | 2.16 | 30.1 | 63.5% | 0.47% | \n| 42 |  | 37,843,188 | −0.78% | −297,722 | 124 | 304,255 | −7,971 | 1.31 | 43.0 | 60.2% | 0.46% | \n| 43 |  | 37,724,223 | +1.81% | 670,795 | 89 | 425,400 | −4,517 | 3.40 | 27.0 | 51.1% | 0.45% | \n| 44 |  | 36,639,850 | +2.83% | 1,008,197 | 47 | 786,380 | −55,988 | 4.54 | 16.6 | 38.0% | 0.44% | \n| 45 |  | 36,385,115 | +1.13% | 407,277 | 111 | 328,657 | 159,001 | 1.52 | 31.4 | 77.9%[11] | 0.44% | \n| 46 |  | 35,697,557 | +1.81% | 633,285 | 157 | 227,533 | −24,195 | 3.26 | 21.6 | 59.5% | 0.43% | \n| 47 |  | 35,165,787 | +1.73% | 599,459 | 16 | 2,149,690 | 108,660 | 2.27 | 29.7 | 84.8%[12] | 0.42% | \n| 48 |  | 34,922,148 | +1.00% | 345,483 | 27 | 1,279,996 | 6,707 | 1.93 | 30.5 | 86.0% | 0.42% | \n| 49 |  | 33,522,052 | +2.39% | 781,374 | 58 | 581,540 | −2,665 | 3.78 | 19.4 | 33.4%[13] | 0.40% | \n| 50 |  | 33,494,346 | +2.39% | 782,799 | 105 | 318,003 | 6,535 | 4.10 | 18.5 | 55.1%[14] | 0.40% | \n| 51 |  | 30,640,817 | +2.55% | 761,480 | 65 | 472,710 | −18,922 | 4.12 | 18.2 | 55.9%[15] | 0.37% | \n| 52 |  | 29,629,410 | +0.04% | 11,292 | 207 | 143,351 | −292,014 | 1.92 | 25.7 | 67.2%[16] | 0.36% | \n| 53 |  | 28,814,878 | +3.21% | 897,047 | 23 | 1,266,700 | −10,620 | 5.64 | 15.7 | 18.7%[17] | 0.35% | \n| 54 |  | 28,633,711 | +0.41% | 116,815 | 32 | 882,050 | −92,869 | 2.04 | ",
+            "chars": 32995,
+            "truncated": true,
+            "seconds": 0.89
+          },
+          {
+            "url": "https://www.bizstats-dashboard.com/en/macro/indicator/population_total/BRA/",
+            "title": "Brazil Total Population 2025: 213 million — Chart & World Rank | BizStats-Dashboard",
+            "text": "Total Population in Brazil — Historical Trend\nTotal Population | Unit: Millions | 1980–2025\nTotal Population in Brazil stood at 213 million in 2025, ranking #7 of 217 countries. That is a change of +0.4% from 2024 (212 million). That is a change of +5.5% from ten years earlier (2015) (202 million). This figure is an estimate or projection by the source organization.\nest.These figures are estimates based on United Nations population estimates (World Population Prospects and related sources). The most recent years include projections rather than observed data.\nData Table\nUnit: Millions\n| Year | 1980 | 1981 | 1982 | 1983 | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | \n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Brazil | 121.2* | 124.1* | 126.9* | 129.8* | 132.7* | 135.5* | 138.3* | 141.1* | 143.8* | 146.5* | 149.1* | 151.7* | 154.3* | 156.8* | 159.3* | 161.7* | 164.2* | 166.7* | 169.2* | 171.6* | 174.0* | 176.3* | 178.5* | 180.6* | 182.7* | 184.7* | 186.7* | 188.6* | 190.4* | 192.1* | 193.7* | 195.3* | 196.9* | 198.5* | 200.1* | 201.7* | 203.2* | 204.7* | 206.1* | 207.5* | 208.7* | 209.6* | 210.3* | 211.1* | 212.0* | 212.8* | \n| Year-over-Year (%) | - | +2.4 | +2.3 | +2.3 | +2.2 | +2.2 | +2.1 | +2.0 | +1.9 | +1.9 | +1.8 | +1.7 | +1.7 | +1.6 | +1.6 | +1.6 | +1.5 | +1.5 | +1.5 | +1.5 | +1.4 | +1.3 | +1.2 | +1.2 | +1.1 | +1.1 | +1.1 | +1.0 | +1.0 | +0.9 | +0.8 | +0.8 | +0.8 | +0.8 | +0.8 | +0.8 | +0.8 | +0.7 | +0.7 | +0.7 | +0.6 | +0.4 | +0.4 | +0.4 | +0.4 | +0.4 | \nPosition in World Ranking\n| Rank | Country | Millions | Year | \n|---|---|---|---|\n| 5 | Pakistan | 255.2 | 2025 est. | \n| 6 | Nigeria | 237.5 | 2025 est. | \n| 7 | Brazil | 212.8 | 2025 est. | \n| 8 | Bangladesh | 175.7 | 2025 est. | \n| 9 | Russia | 143.5 | 2025 est. | \nFrequently Asked Questions\nRelated Pages\nTotal Population in Other Countries\n    Source:\n    World Bank\n    \n    \nData retrieved on 2026-12-01. Values and ranks, including those for past years, can change when the source revises its data or updates its estimates.\nExplanation\nTotal population is the most fundamental demographic indicator, serving as the baseline for market size, labor force, and economic potential assessment. India surpassed China as the world's most populous country in 2023 at ~1.44 billion, while China began its first population decline in 2022. Sub-Saharan Africa maintains high growth rates, with Nigeria projected to become the third largest by 2050. Japan's population continues declining at ~124 million. Always examine age structure alongside total figures.",
+            "chars": 2938,
+            "truncated": false,
+            "seconds": 1.02
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+            "title": "List of countries and dependencies by population - Wikipedia",
+            "text": "List of countries and dependencies by population\n- India (17.3%)\n- China (17.0%)\n- United States (4.10%)\n- Indonesia (3.50%)\n- Pakistan (2.90%)\n- Nigeria (2.70%)\n- Brazil (2.60%)\n- Bangladesh (2.10%)\n- Russia (1.80%)\n- Other countries (46.0%)\nAs of 2026[update], the most populous country in the world is India, followed closely by China, with both exceeding 1.4 billion. Over a third of the world population lives in those countries.\nMethod\nThis list includes sovereign states, inhabited dependent territories and, in some cases, constituent countries of sovereign states, with inclusion within the list being primarily based on the ISO standard ISO 3166-1. For instance, the United Kingdom is considered a single entity, while the constituent countries of the Kingdom of the Netherlands are considered separately. In addition, this list includes certain states with limited recognition not found in ISO 3166-1. Also given in a percentage is each country's population compared with the world population, which the United Nations estimated at 8.232 billion as of 2025.[1]\nFigures used in this chart are based on the most up-to-date estimates or projections by the national census authority, where available, and are usually rounded off. Where updated national data are not available, figures are based on the estimates or projections for 2024 by the Population Division of the United Nations Department of Economic and Social Affairs.\nBecause the compiled figures are not collected at the same time in every country, or at the same level of accuracy, the resulting numerical comparisons may create misleading conclusions. Furthermore, the addition of figures from all countries may not equal the world total.\nAreas that form integral parts of sovereign states, such as the countries of the United Kingdom, are counted as part of the sovereign states concerned. Not included are other entities that are not sovereign states, such as the European Union,[a] and independent territories that do not have permanent populations, such as the Chagos Archipelago and various countries' claims to Antarctica.[2]\nList\nNote: A numbered rank is assigned to the 197 states listed as sovereign in United Nations reports and lists, which includes the 193 member states of the United Nations, plus the 2 observer states to the United Nations General Assembly (Holy See/Vatican City and Palestine) and two non-member states (Cook Islands and Niue). Dependent territories and constituent countries that are parts of sovereign states are not assigned a numbered rank. In addition, sovereign states with limited recognition are also included, but not assigned a numbered rank.\n| List of countries and territories by total population |  |  |  |  |  | \n|---|---|---|---|---|---|\n| Location | Population | % of world | Date | Source (official or from the United Nations) | Notes | \n|---|---|---|---|---|---|\n| World | 8,232,000,000 | 100% | 13 Jun 2025 | UN projection[1][3] |  | \n| India | 1,429,404,000 | 17.2% | 1 Jul 2026 | Official projection[4] | [b] | \n| China | 1,404,890,000 | 17.0% | 31 Dec 2025 | Official estimate[5] | [c] | \n| United States | 341,784,857 | 4.1% | 1 Jul 2025 | Official estimate[6] | [d] | \n| Indonesia | 290,125,073 | 3.5% | 30 Jun 2026 | National annual projection[7] |  | \n| Pakistan | 241,499,431 | 2.9% | 1 Mar 2023 | 2023 census result[8] | [e] | \n| Nigeria | 223,800,000 | 2.7% | 1 Jul 2023 | Official projection[9] |  | \n| Brazil | 214,211,951 | 2.6% | 1 Jul 2026 | Official estimate[10] |  | \n| Bangladesh | 169,828,911 | 2.0% | 14 Jun 2022 | 2022 census result[11] | [f] | \n| Russia | 146,028,325 | 1.8% | 1 Jan 2025 | Official estimate[13] | [g] | \n| Mexico | 131,231,919 | 1.6% | 30 Jun 2026 | National quarterly estimate[14] |  | \n| Japan | 122,430,000 | 1.5% | 1 Nov 2026 | Monthly national estimate[15] |  | \n| Democratic Republic of the Congo | 116,452,162 | 1.4% | 1 Jul 2026 | UN projection[16] |  | \n| Philippines | 114,849,400 | 1.4% | 1 Jul 2026 | Official projection[17] |  | \n| Ethiopia | 111,652,998 | 1.3% | 1 Jul 2025 | National annual projection[18] |  | \n| Egypt | 108,613,296 | 1.3% | 1 Jan 2026 | Official estimate[19] |  | \n| Vietnam | 102,300,000 | 1.2% | 31 Dec 2025 | Official estimate[20] |  | \n| Iran | 87,134,000 | 1.1% | 21 Mar 2026 | Official estimate[21] |  | \n| Turkey | 86,092,168 | 1.0% | 31 Dec 2025 | Official estimate[22] |  | \n| Germany | 83,298,787 | 1.0% | 30 Jun 2026 | National quarterly estimate[23] |  | \n| Thailand | 70,250,751 | 0.8% | 2025 | Preliminary census results[24] |  | \n| Tanzania | 70,038,850 | 0.8% | 1 Jul 2026 | Official projection[25] | [h] | \n| United Kingdom | 69,487,000 | 0.8% | 30 Jun 2025 | Official estimate[26] | [i] | \n| France | 69,081,996 | 0.8% | 1 Jan 2026 | Yearly national estimate[27] | [j] | \n| South Africa | 63,522,380 | 0.8% | 30 Jun 2026 | Official estimate[28] |  | \n| Italy | 58,946,570 | 0.7% | 31 Aug 2026 | Monthly national estimate[29] |  | \n| Kenya | 54,227,015 | 0.7% | 1 Jul 2026 | Official projection[30] |  | \n| Colombia | 53,399,171 | 0.6% | 1 Jan 2026 | Official projection[31] |  | \n| Sudan | 53,282,719 | 0.6% | 1 Jul 2026 | UN projection[32] |  | \n| Myanmar | 51,375,327 | 0.6% | 15 Oct 2024 | 2024 census result[33] | [k] | \n| South Korea | 51,088,284 | 0.6% | 31 Jul 2026 | Monthly national estimate[35] |  | \n| Spain | 49,935,642 | 0.6% | 1 Oct 2026 | National quarterly estimate[36] |  | \n| Algeria | 47,400,000 | 0.6% | 1 Jan 2025 | National annual projection[37] |  | \n| Argentina | 46,466,688 | 0.6% | 1 Jul 2026 | National annual projection[38] |  | \n| Iraq | 46,118,793 | 0.6% | 21 Nov 2024 | 2024 census result[39] |  | \n| Uganda | 45,905,417 | 0.6% | 10 May 2024 | 2024 census result[40] |  | \n| Afghanistan | 43,844,000 | 0.5% | 1 Jul 2025 | UN projection[41][42] (see note) | [l] | \n| Canada | 41,798,407 | 0.5% | 1 Jul 2026 | National quarterly estimate[49] |  | \n| Uzbekistan | 39,047,321 | 0.5% | 15 Jan 2026 | 2026 census result[50] |  | \n| Angola | 38,778,554 | 0.5% | 1",
+            "chars": 60681,
+            "truncated": true,
+            "seconds": 1.32
+          },
+          {
+            "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+            "title": "Top 20 Countries by Population | 2025 UN WPP Forecast",
+            "text": "Top 20 Countries by Population: 2025 UN WPP Forecast\nLargest Countries by Population: 2025 UN WPP Snapshot\nThis ranking compares countries by total resident population in the 2025 target year. The metric is measured in people, ranked from largest to smallest, and based on comparable country-level values from the United Nations World Population Prospects 2024 population series.\nThe table is a compiled research dataset based on 2 sources: UN World Population Prospects 2024 for the numeric country values and World Bank population metadata as a concept cross-check for the resident mid-year population definition. Coverage is 20 countries with comparable values. All 20 rows are official UN forecast values for 2025; the table does not include custom modeled projections.\n1,463,870,000 people in the 2025 UN WPP population snapshot.\n71,619,900 people; rank 20 among the confirmed countries listed here.\nComparable UN WPP 2024 country-level values for the 2025 target year.\n0 official values; 20 official forecasts; 0 modeled projections.\nOverview\nThe top of the ranking is highly concentrated. India and China form a separate demographic tier: each is above 1.4 billion people, while the third-ranked United States is below 350 million. This gap matters because the first two countries shape global labour supply, education demand, food systems, energy use and consumer markets at a scale that no other country matches.\nThe second tier includes the United States, Indonesia, Pakistan, Nigeria and Brazil. These countries differ sharply in age structure, urbanisation, migration and income levels, so total population should not be read as economic strength by itself. It is a scale measure, not a measure of living standards, productivity or state capacity.\nAsia dominates the list by count and by total people, while Africa’s presence is concentrated in fast-growing large countries such as Nigeria, Ethiopia, Egypt and the Democratic Republic of the Congo. Europe appears mainly through Russia and Germany, and Latin America through Brazil and Mexico.\nTop 10 table\n| Rank | Country | Population | Source / Method note | \n|---|---|---|---|\n| 1 | India | 1,463,870,000 | official_forecast; UN WPP 2024 revision; target year 2025; Asia; country-level medium-variant population series. | \n| 2 | China | 1,416,100,000 | official_forecast; UN WPP 2024 revision; target year 2025; Asia; country-level medium-variant population series. | \n| 3 | United States | 347,276,000 | official_forecast; UN WPP 2024 revision; target year 2025; Northern America; country-level medium-variant population series. | \n| 4 | Indonesia | 285,721,000 | official_forecast; UN WPP 2024 revision; target year 2025; Asia; country-level medium-variant population series. | \n| 5 | Pakistan | 255,220,000 |  | \n| 6 | Nigeria | 237,528,000 | official_forecast; UN WPP 2024 revision; target year 2025; Africa; country-level medium-variant population series. | \n| 7 | Brazil | 212,812,000 | official_forecast; UN WPP 2024 revision; target year 2025; Latin America & Caribbean; country-level medium-variant population series. | \n| 8 | Bangladesh | 175,687,000 |  | \n| 9 | Russia | 143,997,000 | official_forecast; UN WPP 2024 revision; target year 2025; Europe / Asia; country-level medium-variant population series. | \n| 10 | Ethiopia | 135,472,000 | official_forecast; UN WPP 2024 revision; target year 2025; Africa; country-level medium-variant population series. | \nAudit path: country-level 2025 total population values were taken from the UN WPP 2024 medium-variant population series, kept as people-count figures, ranked descending, and rounded only for display.\nChart: Top 20 countries in the 2025 UN WPP snapshot\nThe horizontal chart uses the same values as the ranking table. India and China are shown as the first tier; all other listed countries are far smaller in absolute population even when they are among the world’s largest national populations.\nChart reference values: India 1,463.9m; China 1,416.1m; United States 347.3m; Indonesia 285.7m; Pakistan 255.2m; Nigeria 237.5m; Brazil 212.8m; Bangladesh 175.7m; Thailand 71.6m.\nMethodology\nThe metric is total resident population for the 2025 target year. The unit is people. Countries are ranked by value in descending order, so larger population means a higher rank. Ranking formula: sort country-level population values from highest to lowest; assign rank 1 to the largest value; keep equal values in source order if a tie occurs. No modeled projection formula is applied in this table.\nMetric, unit and direction\nTotal resident population by country, measured as people. The table ranks larger national populations above smaller national populations.\nSource hierarchy\nNumeric values were taken from the UN WPP 2024 country-level population series for the 2025 target year. World Bank population metadata was used only as a concept cross-check for the mid-year resident population definition.\nStatus labels\nRows are marked official_forecast because the 2025 target year comes from the UN WPP 2024 projection framework. There are no direct official_value rows and no custom modeled_projection rows.\nCoverage and exclusions\nThe table includes 20 countries with comparable country-level values. It excludes territories, subnational areas, city populations and metro-area populations.\nRounding\nFull table values are displayed as people counts with thousands separators. Chart labels are shortened to millions for readability; ranking is based on the numeric table values.\nMissing values and conflicts\nCountries are included only when the country name, 2025 population value, unit, source, status label and regional note are clear enough for comparison. Conflicts are not averaged; the UN WPP value is the ranking source.\nPopulation values are not real-time counts for most countries. International population estimates combine census inputs, vital registration, survey evidence and demographic assumptions about fertility, mortality and migration. Values may be revised",
+            "chars": 13443,
+            "truncated": true,
+            "seconds": 0.81
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://population.un.org/wpp/",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.58
+          },
+          {
+            "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf",
+            "error": "PDF not supported",
+            "seconds": 2.06
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "Nigeria has the larger population. The 2025 estimates are about 237.5 million for Nigeria and 212.8 million for Brazil, a difference of roughly 25 million [5].",
+        "citations": [
+          {
+            "source": 5,
+            "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+            "quote": "Nigeria | 237,528,000",
+            "verified": true
+          },
+          {
+            "source": 5,
+            "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+            "quote": "Brazil | 212,812,000",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 4.4,
+          "llm_calls": 2,
+          "input_tokens": 1104,
+          "output_tokens": 70,
+          "searches": 1,
+          "cost_usd": 0.003908
+        },
+        "fetch": {
+          "seconds": 2.1,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 3.3,
+          "llm_calls": 1,
+          "input_tokens": 9774,
+          "output_tokens": 92,
+          "searches": 0,
+          "cost_usd": 0.020468
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Nigeria has the larger population. The 2025 estimates are about 237.5 million for Nigeria and 212.8 million for Brazil, a difference of roughly 25 million [5].",
+    "citations": [
+      {
+        "source": 5,
+        "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+        "quote": "Nigeria | 237,528,000",
+        "verified": true
+      },
+      {
+        "source": 5,
+        "url": "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/",
+        "quote": "Brazil | 212,812,000",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.unfpa.org/data/world-population/NG",
+    "https://www.worldometers.info/world-population/population-by-country/",
+    "https://www.bizstats-dashboard.com/en/macro/indicator/population_total/BRA/",
+    "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+    "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 10878,
+    "cached_input_tokens": 0,
+    "output_tokens": 162,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.024376,
+    "summary": "~$0.02438 (10,878 in / 162 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 4.4,
+    "fetch": 2.1,
+    "answer": 3.3,
+    "total": 9.7
+  },
+  "stages": {
+    "search": {
+      "seconds": 4.4,
+      "llm_calls": 2,
+      "input_tokens": 1104,
+      "output_tokens": 70,
+      "searches": 1,
+      "cost_usd": 0.003908
+    },
+    "fetch": {
+      "seconds": 2.1,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 3.3,
+      "llm_calls": 1,
+      "input_tokens": 9774,
+      "output_tokens": 92,
+      "searches": 0,
+      "cost_usd": 0.020468
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Nigeria Brazil population comparison 2025 population UN estimates"
+    ],
+    "urls_fetched": [
+      "https://www.unfpa.org/data/world-population/NG",
+      "https://www.worldometers.info/world-population/population-by-country/",
+      "https://www.bizstats-dashboard.com/en/macro/indicator/population_total/BRA/",
+      "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+      "https://statranker.org/population/world-population-ranking-2025-top-200-countries-by-population-size/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://population.un.org/wpp/",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_summary_of_results_final.pdf",
+        "error": "PDF not supported"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "Nigeria has the larger population. The 2025 estimates are about 237.5 million for Nigeria and 212.8 million for Brazil, a difference of roughly 25 million [5].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.024376,
+    "total_seconds": 9.7
+  }
+}

@@ -219,3 +219,33 @@ Newest entries at the bottom.
   - Headless test (jsdom in Node, replaying a captured event stream, including a simulated mid-run failure): no JS errors; all metrics, badges and verified quotes render; injected `<b>` in an error message is shown as text.
   - Found and fixed: several quotes from the same source produced duplicate source cards; the "Working on…" spinner stayed visible after a failure.
 - **Decision:** FastAPI + plain HTML/JS with NDJSON streaming. Built before stage 7 at the user's request; the critic's events will slot into the same pipeline view.
+
+## D24. Critic agent and a second search round (2026-12-09)
+- **Problem:** Some runs end with too little evidence. Baseline q12: every page blocked, so "can't answer". The first draft can also answer only part of the question, or cite a quote that doesn't really support its claim.
+- **Options considered:** (a) no loop; (b) a deterministic trigger only (search again when 0 pages were fetched); (c) an LLM critic that reviews each draft and can request one more round; (d) a critic that re-reads all page text (more thorough, but ~5k extra tokens per run).
+- **What we built:** (b) + (c), capped at `MAX_ROUNDS = 2`.
+  - `agents/critic_agent.py`: one JSON-mode call that reads the question, the draft, the draft's quotes with their verified flags, the source titles and the failed domains (~1k tokens, not the page text). It returns `sufficient` / `insufficient` plus what is missing and up to 2 query ideas. It must judge completeness and support, not truth. An unparseable reply counts as `sufficient` so errors can't cause loops.
+  - If round 1 fetched no pages, the critic is skipped and round 2 starts straight away.
+  - Round 2's search agent gets feedback (what is missing, the critic's queries, queries already tried, sites that blocked us) and skips URLs already tried. The answer is rewritten from **all** pages (`MAX_PAGES_FOR_ANSWER = 8`); the critic never runs on the last round.
+  - `answer_sources` in the run log maps citation numbers to URLs across rounds, and the scorer uses it.
+  - Limits: `MAX_TOKENS_PER_RUN` raised from 30k to 50k; page budget = 5 × rounds.
+  - `run_eval --max-rounds N` allows on/off comparisons.
+- **Tests before the eval:** (A) simulated round 1 with no downloads → critic skipped, round 2 told "these sites blocked downloads: oscars.org…", correct answer with 1/1 verified quote. (B) simulated "insufficient" → round 2 searched for the gap, and the final answer cited source [5] (a round-2 page), verified. Frontend replay with two rounds: no JS errors.
+- **What we measured** (two batches back to back, same model and questions):
+
+  | Metric | Critic off (max 1 round) | **Critic on (max 2 rounds)** |
+  |---|---|---|
+  | LLM judge | 93% (14 correct / 0 partial / 1 incorrect) | **97%** (14 / 1 / 0) |
+  | Evidence recall | 93% | **100%** |
+  | Gold domain fetched | 80% | **100%** |
+  | Citation support | 100% | 100% |
+  | Runs with a 2nd round | 0% | 33% (5/15) |
+  | Avg pages | 4.3 | 5.9 |
+  | Avg cost / question | $0.0217 | **$0.0317 (+46%)** |
+  | Avg time / question | 25 s | 47 s (the gateway was slow during both batches) |
+
+  - **Same-run comparison** (the judge applied to the round-1 drafts of the 5 two-round runs, so search luck is removed): round 2 turned **2 incorrect drafts into correct answers**. q12 was saved by the no-pages trigger; q15's draft said "sources don't establish it" and the critic caught that. Without round 2 this batch would have scored about 90% instead of 97%.
+  - q02 and q09 were already correct, but their quotes didn't fully support the claim ("the listed match was the final", "Bush was president then"). The critic flagged exactly that, and round 2 added supporting sources. q13 got a round it didn't need.
+  - **Critic precision:** of 4 LLM-triggered rounds, 1 changed correctness, 2 improved support, 1 was unnecessary. It missed q14's partial (the berry/legal detail), which isn't a support problem.
+  - **Noise:** the same no-critic configuration scored 97% (v2) and 93% (this repeat); q12 failed again here (every candidate blocked). Single-batch differences of ±1 question are noise, which is why the same-run draft comparison is the stronger evidence.
+- **Decision:** Keep the critic on (`MAX_ROUNDS = 2`) by default. It fixes the failure cases we observed at +46% cost. The no-pages trigger alone is free and would capture q12 but not q15. A cheaper option for later: only run the critic when the draft flags insufficient evidence or a quote fails verification.

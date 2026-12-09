@@ -1,0 +1,398 @@
+{
+  "run_id": "20261209-154002-647419",
+  "started_at": "2026-12-09T15:40:02",
+  "question": "Which film won Best Picture at the 2026 Academy Awards?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q12"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards"
+        ],
+        "candidates": [
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 2,
+            "title": "98TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ...",
+            "url": "https://press.oscars.org/news/98th-oscarsr-shortlists-12-award-categories-announced",
+            "snippet": "Nominations for the 98th Academy Awards will be announced on Thursday, January 22, 2026. Twenty-four categories will be awarded at the 98th ...",
+            "date": "Dec 16, 2025"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 3,
+            "title": "98th Oscars and Academy Key Dates",
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "snippet": "Best Picture and RAISE form, Wednesday, September 10, 2025. Submission deadline for International Feature Film, Wednesday, October 1, 2025. Student Academy ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 4,
+            "title": "98TH OSCARS® NOMINATIONS ANNOUNCED | Academy Press Office",
+            "url": "https://press.oscars.org/news/98th-oscarsr-nominations-announced",
+            "snippet": "Twenty-four categories will be awarded at the 98th Oscars. Each category has five nominees, except for Best Picture, which has 10. Active ...",
+            "date": "Jan 22, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 5,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "The Academy honors Glenn Close, Floyd Norman, Ridley Scott, Christine Vachon and Pamela Koffler at the 2026 Governors Awards. More. Image. Reece Feldman ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 6,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 7,
+            "title": "MORE STARS TAPPED TO PRESENT AT THE 98TH OSCARS®: WILL ...",
+            "url": "https://press.oscars.org/news/more-stars-tapped-present-98th-oscarsr-will-arnett-priyanka-chopra-jonas-robert-downey-jr-anne",
+            "snippet": "Will Arnett, · Priyanka Chopra Jonas, · Robert Downey Jr., · Anne Hathaway, · Paul Mescal, and · Gwyneth Paltrow will present at the 98th Oscars®, ...",
+            "date": "Mar 5, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 8,
+            "title": "Home - Academy Awards Search | Academy of Motion Picture Arts ...",
+            "url": "https://awardsdatabase.oscars.org/",
+            "snippet": "The Academy Awards Database contains the official record of past Academy Award winners and nominees. The data is complete through the 2025 (98th) Academy Awards ...",
+            "date": null
+          }
+        ],
+        "selected_count": 1,
+        "all_results": [
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 2,
+            "title": "98TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ...",
+            "url": "https://press.oscars.org/news/98th-oscarsr-shortlists-12-award-categories-announced",
+            "snippet": "Nominations for the 98th Academy Awards will be announced on Thursday, January 22, 2026. Twenty-four categories will be awarded at the 98th ...",
+            "date": "Dec 16, 2025"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 3,
+            "title": "98th Oscars and Academy Key Dates",
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "snippet": "Best Picture and RAISE form, Wednesday, September 10, 2025. Submission deadline for International Feature Film, Wednesday, October 1, 2025. Student Academy ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 4,
+            "title": "98TH OSCARS® NOMINATIONS ANNOUNCED | Academy Press Office",
+            "url": "https://press.oscars.org/news/98th-oscarsr-nominations-announced",
+            "snippet": "Twenty-four categories will be awarded at the 98th Oscars. Each category has five nominees, except for Best Picture, which has 10. Active ...",
+            "date": "Jan 22, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 5,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "The Academy honors Glenn Close, Floyd Norman, Ridley Scott, Christine Vachon and Pamela Koffler at the 2026 Governors Awards. More. Image. Reece Feldman ...",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 6,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 7,
+            "title": "MORE STARS TAPPED TO PRESENT AT THE 98TH OSCARS®: WILL ...",
+            "url": "https://press.oscars.org/news/more-stars-tapped-present-98th-oscarsr-will-arnett-priyanka-chopra-jonas-robert-downey-jr-anne",
+            "snippet": "Will Arnett, · Priyanka Chopra Jonas, · Robert Downey Jr., · Anne Hathaway, · Paul Mescal, and · Gwyneth Paltrow will present at the 98th Oscars®, ...",
+            "date": "Mar 5, 2026"
+          },
+          {
+            "query": "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards",
+            "rank": 8,
+            "title": "Home - Academy Awards Search | Academy of Motion Picture Arts ...",
+            "url": "https://awardsdatabase.oscars.org/",
+            "snippet": "The Academy Awards Database contains the official record of past Academy Award winners and nominees. The data is complete through the 2025 (98th) Academy Awards ...",
+            "date": null
+          }
+        ],
+        "notes": "The Academy’s official 2026 ceremony page directly lists the Best Picture winner.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.oscars.org 2026 Oscars best picture winner 98th Academy Awards\"}",
+            "result_preview": "[R1] The 98th Academy Awards | 2026 | oscars.org (Mar 15, 2026)\n     Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [],
+        "failures": [
+          {
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "error": "HTTP 403",
+            "seconds": 0.3
+          },
+          {
+            "url": "https://press.oscars.org/news/98th-oscarsr-shortlists-12-award-categories-announced",
+            "error": "HTTP 403",
+            "seconds": 0.22
+          },
+          {
+            "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+            "error": "HTTP 403",
+            "seconds": 0.32
+          },
+          {
+            "url": "https://press.oscars.org/news/98th-oscarsr-nominations-announced",
+            "error": "HTTP 403",
+            "seconds": 0.21
+          },
+          {
+            "url": "https://www.oscars.org/",
+            "error": "HTTP 403",
+            "seconds": 0.31
+          },
+          {
+            "url": "https://www.oscars.org/oscars",
+            "error": "HTTP 403",
+            "seconds": 0.28
+          },
+          {
+            "url": "https://press.oscars.org/news/more-stars-tapped-present-98th-oscarsr-will-arnett-priyanka-chopra-jonas-robert-downey-jr-anne",
+            "error": "HTTP 403",
+            "seconds": 0.2
+          },
+          {
+            "url": "https://awardsdatabase.oscars.org/",
+            "error": "HTTP 403",
+            "seconds": 0.2
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "I couldn't retrieve any usable web pages, so I can't answer this.",
+        "citations": [],
+        "insufficient_evidence": true,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 6.9,
+          "llm_calls": 2,
+          "input_tokens": 9513,
+          "output_tokens": 80,
+          "searches": 1,
+          "cost_usd": 0.012557
+        },
+        "fetch": {
+          "seconds": 0.3,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 0.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "I couldn't retrieve any usable web pages, so I can't answer this.",
+    "citations": [],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "answer_sources": [],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 9513,
+    "cached_input_tokens": 4352,
+    "output_tokens": 80,
+    "llm_calls": 2,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 0,
+    "cost_usd": 0.012557,
+    "summary": "~$0.01256 (9,513 in / 80 out tokens, 2 LLM calls, 1 searches, 0 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.9,
+    "fetch": 0.3,
+    "answer": 0.0,
+    "total": 7.2
+  },
+  "stages": {
+    "search": {
+      "seconds": 6.9,
+      "llm_calls": 2,
+      "input_tokens": 9513,
+      "output_tokens": 80,
+      "searches": 1,
+      "cost_usd": 0.012557
+    },
+    "fetch": {
+      "seconds": 0.3,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 0.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site:oscars.org 2026 Oscars best picture winner 98th Academy Awards"
+    ],
+    "urls_fetched": [],
+    "urls_failed": [
+      {
+        "url": "https://www.oscars.org/oscars/ceremonies/2026",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://press.oscars.org/news/98th-oscarsr-shortlists-12-award-categories-announced",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/oscars/98th-oscars-and-academy-key-dates",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://press.oscars.org/news/98th-oscarsr-nominations-announced",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/oscars",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://press.oscars.org/news/more-stars-tapped-present-98th-oscarsr-will-arnett-priyanka-chopra-jonas-robert-downey-jr-anne",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://awardsdatabase.oscars.org/",
+        "error": "HTTP 403"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "I couldn't retrieve any usable web pages, so I can't answer this.",
+    "citations_verified": "0/0",
+    "cost_usd": 0.012557,
+    "total_seconds": 7.2
+  }
+}

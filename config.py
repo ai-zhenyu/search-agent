@@ -28,12 +28,13 @@ PRICES_PER_M_TOKENS = {
 SERPER_COST_PER_QUERY = 0.001    # ~$1 / 1k queries after free credits
 
 # --- Hard limits (per run) ---------------------------------------------------
-MAX_ROUNDS = 2
+MAX_ROUNDS = 2                   # search rounds; 1 = no critic (stage 6 behaviour)
 MAX_QUERIES_PER_ROUND = 3
 RESULTS_PER_QUERY = 8
-MAX_PAGES_FETCHED = 5
+MAX_PAGES_FETCHED = 5            # per round
+MAX_PAGES_FOR_ANSWER = 8         # pages from all rounds combined that the answer agent reads
 MAX_CHARS_PER_PAGE = 6000
-MAX_TOKENS_PER_RUN = 30_000
+MAX_TOKENS_PER_RUN = 50_000      # raised from 30k for 2 rounds (D24)
 MAX_OUTPUT_TOKENS_PER_CALL = 2000
 MAX_AGENT_STEPS = 6
 MAX_CANDIDATES = 8               # URLs the search agent may hand on (more than MAX_PAGES_FETCHED, to cover fetch failures)

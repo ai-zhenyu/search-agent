@@ -1,0 +1,775 @@
+{
+  "run_id": "20261209-154014-76662d",
+  "started_at": "2026-12-09T15:40:14",
+  "question": "Which is taller, the Burj Khalifa or the Shanghai Tower, and by how many metres?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "test": "ui-2rounds"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source"
+        ],
+        "candidates": [
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 4,
+            "title": "Burj Khalifa: The tallest building in the world",
+            "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+            "snippet": "At 828 m (2,716 ft 6 in) tall, the Burj is more than twice the height of the Empire State Building, and almost three times the size of the Eiffel Tower. 632-m ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 1,
+            "title": "Shanghai Tower",
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+            "snippet": "The Shanghai Tower [a] is a 128-story, 632-meter-tall (2,073-foot) Burj Khalifa's observation deck at 555 m (1823 ft). surpassing the record held by the Burj ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 5,
+            "title": "Shanghai Tower: 21 Fun Facts About China's Tallest Building",
+            "url": "https://www.shanghai-rentals.com/city-attractions/shanghai-tower-21-things-that-will-make-your-jaw-drop-about-chinas-tallest-building/",
+            "snippet": "At 632 metres (2,073 feet), the Shanghai Tower is China's tallest structure and ranks third globally, behind only the Burj Khalifa in Dubai (828m)",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 7,
+            "title": "Touching the sky Shanghai Tower, Shanghai (CN)",
+            "url": "https://www.geberit.com/en/insights/touching-the-sky",
+            "snippet": "At a height of 632 metres, Shanghai Tower is the second-tallest building in the world behind the Burj Khalifa in Dubai (AE).",
+            "date": "Feb 1, 2016"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 1,
+            "title": "Shanghai Tower",
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+            "snippet": "The Shanghai Tower [a] is a 128-story, 632-meter-tall (2,073-foot) Burj Khalifa's observation deck at 555 m (1823 ft). surpassing the record held by the Burj ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 2,
+            "title": "A Stunning Height Comparison! Have you ever wondered how the world's tallest towers compare in height? From the iconic Burj Khalifa in Dubai to the ambitious Jeddah Tower",
+            "url": "https://www.facebook.com/100093699292935/posts/worlds-tallest-towers-%EF%B8%8F-a-stunning-height-comparisonhave-you-ever-wondered-how-t/1018955621237738/",
+            "snippet": "Burj Khalifa – 828 m (UAE) Shanghai Tower – 632 m (China) This is an AI-generated illustrative visualization, This image is AI-generated and ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 3,
+            "title": "Can we start calling the Shanghai tower the tallest building in the world ? : r/skyscrapers",
+            "url": "https://www.reddit.com/r/skyscrapers/comments/1l3qedy/can_we_start_calling_the_shanghai_tower_the/",
+            "snippet": "Burj Khalifa and Merdeka are basically spires for the last 500 feet of their height, I crown Shanghai Tower as the true tallest skyscraper ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 4,
+            "title": "Burj Khalifa: The tallest building in the world",
+            "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+            "snippet": "At 828 m (2,716 ft 6 in) tall, the Burj is more than twice the height of the Empire State Building, and almost three times the size of the Eiffel Tower. 632-m ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 5,
+            "title": "Shanghai Tower: 21 Fun Facts About China's Tallest Building",
+            "url": "https://www.shanghai-rentals.com/city-attractions/shanghai-tower-21-things-that-will-make-your-jaw-drop-about-chinas-tallest-building/",
+            "snippet": "At 632 metres (2,073 feet), the Shanghai Tower is China's tallest structure and ranks third globally, behind only the Burj Khalifa in Dubai (828m)",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 6,
+            "title": "the official height to the top of the building, including spires but excluding antennas. At 828 m (2717 ft), Burj Khalifa still stands far above the r",
+            "url": "https://www.instagram.com/p/DYU6EG7DXef/?hl=en",
+            "snippet": "At 828 m (2,717 ft), Burj Khalifa still stands far above the rest, followed by Merdeka 118, Shanghai Tower, Makkah Royal Clock Tower, and Ping ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+            "rank": 7,
+            "title": "Touching the sky Shanghai Tower, Shanghai (CN)",
+            "url": "https://www.geberit.com/en/insights/touching-the-sky",
+            "snippet": "At a height of 632 metres, Shanghai Tower is the second-tallest building in the world behind the Burj Khalifa in Dubai (AE).",
+            "date": "Feb 1, 2016"
+          }
+        ],
+        "notes": "Guinness gives the Burj Khalifa as 828 m tall, while the Shanghai Tower is 632 m, so the Burj Khalifa is taller by 196 m.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source\"}",
+            "result_preview": "[R1] Shanghai Tower | en.wikipedia.org\n     The Shanghai Tower [a] is a 128-story, 632-meter-tall (2,073-foot) Burj Khalifa's observation deck at 555 m (1823 ft). surpassing the record held by the Bur"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+            "title": "Burj Khalifa: The tallest building in the world",
+            "text": "In the past twenty years, architecture and structural engineering has progressed so steeply that soaring skyscrapers have now become a staple feature in many of the world’s largest and wealthiest cities.\nBut there is an even loftier status that goes with boasting the tallest building in the world.\nIn March 1996 the Petronas Towers in Kuala Lumpur, Malaysia, overtook the Sears Tower's record as the world's Tallest office building. Stainless steel pinnacles 73.5 metres (241 ft) long placed atop the 88-storey towers brought their height to 451.9 metres (1,482 ft 8 in). Then, in 2003, Taiwan’s Taipei 101 (also known as the Taipei Financial Centre) took the title at a huge 508 metres (1,666 ft). Just one year later, construction on the Burj Khalifa began.\nIt was to form part of a new 2 km2 (490-acre) flagship development called Downtown Dubai at the 'First Interchange', near Dubai's main business district in the UAE.\nThe towering property was developed by Emaar Properties and the architects Skidmore, Owings & Merrill LLP, headed up by renowned American architect, Adrian Smith.\nReaching a breath-taking 828 m (2,716 ft 6 in) into the sky, this new skyscraper would soon be described as a ‘vertical city’ and become an icon of the modern world.\nAll over the globe, people were asking whether it was even possible to construct a building that high – and that was when the Burj was designed to be 'just' 518 metres tall, 10 metres taller than the Taipei.\nIt actually grew by a whopping 310 metres during the design process – aproximately the height of the Eiffel Tower in France.\nConstruction began on 21 September 2004, with the exterior of the structure completed on 1 October 2009.\nThe taller a building is the greater the effects of weather, but the neo-Futurist-style Burj Khalifa was designed with a complex Y-shaped cross section to reduce the effect of wind.\nEverything about the Burj is superlative and involves huge numbers: there were more than 12,000 people from all over the world who worked on the construction of the Burj Khalifa.\nAlmost 26,000 hand-cut glass panels were used in the exterior cladding of the building, which has residential, office and hotel use. It takes about three months to clean the structre from the top to the bottom!\nThe individual stalks that rise out around the central spire deflect most wind around the building. Chief structural engineer Bill Baker calls it 'confusing the wind'.\nThe monumental edifice officially opened on 4 January 2010 and was certified as the Tallest building on the planet.\n\"It’s a very impressive building with a very unique design,\" said Talal Omar, Country Manager of UAE, Guinness World Records, on announcing the record.\nAt 828 m (2,716 ft 6 in) tall, the Burj is more than twice the height of the Empire State Building, and almost three times the size of the Eiffel Tower.\nIn the course of confirming the Burj as the World’s tallest building, Guinness World Records also ratified a number of other lofty achievements for the ground-breaking structure.\nTo name a few, it has the Tallest elevator in a building (504 m; 1,654 ft), can boast the Most floors in a building (163) and the Highest restaurant from ground level (441.3 m; 1,447 ft 10 in).\nOne of the Burj’s most impressive features is the 555.7-metres-high (1,823 ft 1.9 in) high observation deck, which was formerly the highest in the world until China’s 632-m (2,073-ft) Shanghai Tower opened one at 561.3 metres (1,841 ft) in 2015.\nOn New Year's Eve 2015, Dubai’s most famous landmark hosted a spectacular display in which fireworks erupted from every side (and the top) of the 828-m (2,716-ft 6-in) skyscraper. In a little under 10 minutes, more than 1.6 tonnes (3,527 lb) of fireworks were released and a new record for Highest fireworks on a building was set.\nThe mighty structure has also served as the stage for many other record attempts, including the Highest BASE jump from a building and the Fastest time to climb the Burj Khalifa by bicycle (2 hr 20 min 38 sec).\nThe Burj’s record may be beaten by a Middle Eastern rival in the not-too-distant future.\nThe Jeddah Tower – formerly known as the Kingdom Tower – is currently under construction in Jeddah, Saudi Arabia, and is designed to reach 1,000 m (3,281 ft).\nAs the world’s first 1-km building, it will soar 170 m (550 ft) taller than the Burj Khalifa.\nIt has been designed by Adrian Smith, the same architect who designed the Burj. As of 31 December 2016, a total of 38 floors have been completed, and the central core containing elevator shafts and stairwells has reached level 49.",
+            "chars": 4586,
+            "truncated": false,
+            "seconds": 0.84
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+            "title": "Shanghai Tower - Wikipedia",
+            "text": "Shanghai Tower\n| Shanghai Tower |  | \n|---|---|\n| 上海中心大厦 Shànghǎi Zhōngxīn Dàshà |  | \n| Former names | Shanghai Center, Shanghai Center Tower | \n| General information |  | \n| Status | Completed | \n| Type | Mixed-use | \n| Location | 501 Yincheng Middle Rd, Lujiazui, Pudong, Shanghai, China | \n| Construction started | 1 November 2008 | \n| Completed | 31 August 2014 | \n| Opened | 1 February 2015 | \n| Cost | CN¥15.9 billion | \n| Owner | Shanghai Tower Construction and Development | \n| Height |  | \n| Architectural | 632 m (2,073 ft) | \n| Tip | 632 m (2,073 ft) | \n| Roof | 587.4 m (1,927 ft) | \n| Top floor | 583.5 m (1,914 ft) (Level 127) | \n| Observatory | 562 m (1,844 ft) (Level 121)[1] | \n| Technical details |  | \n| Floor count | 128 above ground 5 below ground 133 total floors | \n| Floor area | 380,000 m2 (4,090,300 sq ft) above grade 170 m2 (1,800 sq ft) below grade | \n| Lifts/elevators | 97 (mall included) | \n| Design and construction |  | \n| Architects | Marshall Strabala & Jun Xia (Gensler) TJAD | \n| Engineer | Thornton Tomasetti Cosentini Associates I.DEA Ecological Solutions | \n| Main contractor | Shanghai Construction Group | \n| Other information |  | \n| Public transit | Lujiazui station | \n| Website |  | \n| en.shanghaitower.com |  | \n| References |  | \n| [2][3][4][5][6][7][8] |  | \nThe Shanghai Tower[a] is a 128-story, 632-meter-tall (2,073-foot) megatall skyscraper located in Lujiazui, Pudong, Shanghai.[9] It is currently the tallest building in China, the world's third-tallest building by height to architectural top, and the world's second-tallest building by height to highest occupied floor.\nIt was the tallest and largest LEED-CS Platinum-certified building in the world from 2016 to 2025. It was also the second tallest-building by height to tip in the world from 2015 to 2021, until the completion of Merdeka 118 in Malaysia (which has fewer floors and is shorter when considered height to highest occupied floor, but exceeds the Shanghai Tower by having a much longer antenna spire). The Shanghai Tower also had the world's fastest elevators at a top speed of 20.5 meters per second (74 kilometers per hour; 46 miles per hour) until 2017,[10][11] when it was surpassed by the Guangzhou CTF Finance Center, with its top speed of 21 meters per second (76 km/h; 47 mph).[12]\nDesigned by the international design firm Gensler and owned by the Shanghai Municipal Government,[2] it is the tallest of the world's first triple-adjacent supertall buildings in Pudong, the other two being the Jin Mao Tower and the Shanghai World Financial Center. Its tiered construction, designed for high energy efficiency, provides nine separate zones divided between office, retail and leisure use.[5][7][13] The US-based Council on Tall Buildings and Urban Habitat cites it as \"one of the most sustainably advanced tall buildings in the world.\"[14]\nGroundbreaking and construction work on the tower began on 29 November 2008 and topped out on 4 August 2013.[9][15] The exterior was completed in summer 2015,[13][16] and work was considered complete in September 2014. Although the building was originally scheduled to open to the public in November 2014, the actual public-use date was shifted to February 2015. The observation deck was opened to visitors in July 2016; the period from July through September 2018 was termed a \"test run\" or \"commissioning\" period.[17][18]\nSince 26 April 2017, the sightseeing decks on the 118th and 119th floors (546 m and 552 m high respectively) have been fully open to the public.[19] By 2020, the opening of a further deck, dubbed the \"Top of Shanghai\" on the 121st floor at 562 m (1844 ft), made it the highest observation deck in the world, beating out the Burj Khalifa's observation deck at 555 m (1823 ft).[20] The J Hotel Shanghai Tower, opened on the 120th floor in 2021, became the world's highest luxury hotel by height above ground level.[21][22]\nHistory\n[edit]\nPlanning and funding\n[edit]\nPlanning models for the Lujiazui financial district dating back to 1993 show plans for a close group of three supertall skyscrapers.[23] The first of these, the Jin Mao Tower, was completed in 1999; the adjacent Shanghai World Financial Center (SWFC) opened in 2008.[24]\nThe Shanghai Tower is owned by Yeti Construction and Development, a consortium of state-owned development companies which includes Shanghai Chengtou Corp., Shanghai Lujiazui Finance & Trade Zone Development Co., and Shanghai Construction Group.[2][25] Funding for the tower's construction was obtained from shareholders, bank loans, and Shanghai's municipal government.[26] The tower had an estimated construction cost of US$2.4 billion.[7]\nConstruction\n[edit]\nIn 2008, the site – previously a driving range[27] – was prepared for construction.[28][29] A groundbreaking ceremony was held on 29 November 2008, after the tower had passed an environmental impact study.[30] The main construction contractor for the project was Shanghai Construction Group, a member of the consortium that owns the tower.[25]\nA repetitive slip-forming process was used to construct the tower's core floor by floor.[31] By late April 2011, the tower's steel reinforcement had risen to the 18th floor, while its concrete core had reached the 15th floor, and floor framing had been completed up to the fourth floor.[31] By late December 2011, the tower's foundations had been completed, and its steel construction had risen above the 30th floor.[32] In the first months of 2012, cracks began appearing in the roads near the tower's construction site. These were blamed on ground subsidence, which was likely caused by excessive groundwater extraction in the Shanghai area, rather than by the weight of the Shanghai Tower.[33]\nBy May 2012, the tower's core stood 250 meters (820 feet) high, while floors had been framed to a height of 200 meters (660 ft).[34] By early September 2012, the core had reached a height of 338 meters (1,109 ft).[35] By the end of 2012, the tower had reached the 90th f",
+            "chars": 31400,
+            "truncated": true,
+            "seconds": 0.47
+          },
+          {
+            "url": "https://www.shanghai-rentals.com/city-attractions/shanghai-tower-21-things-that-will-make-your-jaw-drop-about-chinas-tallest-building/",
+            "title": "Shanghai Tower: 21 Fun Facts About China's Tallest Building",
+            "text": "There are tall buildings. And then there is the Shanghai Tower.\nStanding at 632 metres above Lujiazui, it doesn’t just dominate the Shanghai skyline — it redefines what a building can be. It twists. It breathes. It powers itself. It houses a hotel so high that its guests sleep above the clouds. And it gets you to the top faster than Usain Bolt can run.\nIf you live in Shanghai — or you’re considering making it your home — the Shanghai Tower is one of those landmarks you’ll see every day from across the city. Here’s the story behind it. Fair warning: it gets weird in the best possible way.\nThe Basics (That Aren’t Basic At All)\n#1. It’s the tallest building in China — and third in the world. At 632 metres (2,073 feet), the Shanghai Tower is China’s tallest structure and ranks third globally, behind only the Burj Khalifa in Dubai (828m) and the Merdeka 118 in Kuala Lumpur (678m). For six years after its 2015 completion, it held the title of second-tallest in the world — until Malaysia’s Merdeka 118 edged it out in 2021.\n#2. It’s not one building. It’s nine buildings stacked on top of each other. The tower is structured as nine cylindrical “zones,” each effectively its own vertical neighbourhood, stacked one on top of the other and encased in that sweeping glass façade. Each zone has its own sky lobby, gardens, cafés, shops, and community spaces. It’s not a skyscraper — it’s a vertical city.\n#3. It took 7 years and 60,000 cubic metres of concrete to build. Construction began on 29 November 2008 and was completed in September 2015. Pouring the concrete foundation alone took 63 consecutive hours, using 450 mixer trucks and eight pumping stations running simultaneously across the city. The foundation mat is six metres thick, sitting on 947 bore piles driven deep into Shanghai’s soft alluvial ground.\n#4. Shanghai Tower cost $2.4 billion to build. Owned by the Shanghai city government, the project was funded through a combination of state investment, bank loans, and shareholders. Every square metre of that investment shows.\nThe Twist That Changed Everything\n#5. The building rotates 120 degrees as it rises — and that’s not just for looks. The Shanghai Tower’s most immediately striking feature is its corkscrew shape. As the building climbs from ground to crown, the outer glass façade completes a full 120-degree rotation. It looks extraordinary. But the twist isn’t aesthetic — it’s structural genius.\n#6. The twist reduces wind load by 24% — saving $58 million in steel. Shanghai sits in a typhoon-prone region. At 632 metres, the wind forces on a conventional rectangular building would be enormous. Gensler’s twisting design, which was verified through extensive wind tunnel testing simulating full typhoon-strength gusts, reduces the wind load hitting the building by approximately 24%. That reduction meant the tower needed 25% less structural steel than a conventional design of the same height — saving an estimated $58 million (around ¥389 million) in construction materials alone.\n#7. The design was inspired by a Chinese dragon. Lead architect Jun Xia at Gensler drew the spiral form partly from the imagery of a Chinese dragon ascending into the sky — a symbol of strength, prosperity, and upward momentum. It’s a building that tells a story before you even enter it.\n#8. The outer façade hangs from above, not from below. The outer glass skin — that sweeping, twisting second layer — is structurally independent from the inner building. Rather than sitting on floor plates, it is suspended from above, hanging downward like a curtain. It contains more than 20,000 curtain wall panels, including 7,000 unique bespoke shapes. No two panels are exactly alike.\nThe Elevator That Broke the World Record\n#9. The elevator gets you to floor 118 in 55 seconds. The Shanghai Tower has 106 elevators in total. The three high-speed shuttle elevators that carry visitors to the observation deck are the ones that make headlines. They travel at 20.5 metres per second — that’s 73.8 kilometres per hour. From the basement (B2) to the 118th floor observation deck at 546 metres, in 55 seconds.\n#10. That’s faster than Usain Bolt — but slower than a cheetah. When the record was set, Mitsubishi Electric (who manufactured the elevators) put the speed in perspective: 20.5 m/s is faster than Usain Bolt’s world-record sprint speed of about 12.4 m/s — but still comfortably slower than a cheetah at around 30 m/s. So: faster than the fastest human alive. Slower than a big cat. Somewhere in between is where you’ll be eating your breakfast in the elevator.\n#11. The elevator also holds the world record for the furthest-traveling single lift. At a total travel distance of 578.5 metres per trip, the Shanghai Tower’s elevators surpassed the previous record held by the Burj Khalifa. Three Guinness World Records in one building: world’s fastest elevator, tallest elevator in a building, and fastest double-deck elevator — all at once.\n#12. A coin can stand upright inside the elevator while it’s moving. At those speeds, you might expect a stomach-lurching, ear-popping experience. Instead, the ride is famously smooth. A sophisticated air pressure adjustment system prevents ears from popping and eliminates the sensation of G-force. The ride is so stable that visitors report being able to balance a coin on its edge inside the cabin during the full ascent.\nThe Greenest Skyscraper on Earth\n#13. The building has a second skin — and it saves energy like a thermos flask. Between the inner building and the outer twisting glass façade lies a gap — a buffer zone of air. In winter, this trapped air warms up and insulates the building, reducing heating costs. In summer, it dissipates heat before it reaches the interior, reducing cooling costs. The result is a reduction in energy consumption of up to 50% compared to a building without the double skin. It works like a thermos: holding warmth in when cold outside, keeping heat out when warm.\n#14. 270 wind turbines on the roo",
+            "chars": 12341,
+            "truncated": true,
+            "seconds": 3.48
+          },
+          {
+            "url": "https://www.geberit.com/en/insights/touching-the-sky",
+            "title": "Touching the sky",
+            "text": "Touching the sky\n                  Shanghai Tower, Shanghai (CN)\n              \nAt a height of 632 metres, Shanghai Tower is the second-tallest building in the world behind the Burj Khalifa in Dubai (AE).\nAlthough its immediate neighbours – Jin Mao Tower and the Shanghai World Financial Center – aren’t exactly pint-sized, the 2016 completed Shanghai Tower easily leaves them in its shadow. A characteristic feature of the third building in the world to be designated “megatall” is its winding shape, with the 120-degree rotation having the positive effect of reducing the wind load by 24 per cent.\nIn addition to a luxury five-star hotel, the mixed-use skyscraper is also home to conference rooms, restaurants, offices, exhibition facilities and a shopping centre. The building also features green oases – or sky gardens – on various levels. Three express lifts – which at 65 km/h hold the record as the fastest lifts in the world – whizz visitors to the 119th floor in next to no time, taking them to just below the observation decks on the 121st and the 123rd floor, where they can enjoy a breathtaking view of the hustle and bustle of the world’s most populous city down below.\nGeberit Know-how\nShanghai Tower features the actuator plate Sigma50 with water-saving dual flush, which was designed by Christoph Behling. While the base unit made of durable die-cast zinc is extremely robust, the actuator plate exudes a sense of lightness thanks to its frameless design. The Sigma50 is available with glass, plastic (both in various colours) or metal surfaces.",
+            "chars": 1561,
+            "truncated": false,
+            "seconds": 1.32
+          }
+        ],
+        "failures": [],
+        "unused": []
+      },
+      "answer": {
+        "text": "The Burj Khalifa is taller by 196 metres: it stands at 828 metres [1], compared with Shanghai Tower’s 632 metres [2].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+            "quote": "Reaching a breath-taking 828 m (2,716 ft 6 in) into the sky, this new skyscraper would soon be described as a ‘vertical city’ and become an icon of the modern world.",
+            "verified": true
+          },
+          {
+            "source": 2,
+            "url": "https://en.wikipedia.org/wiki/Shanghai_Tower",
+            "quote": "| Architectural | 632 m (2,073 ft) |",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "insufficient",
+        "missing": "the exact gap in metres",
+        "suggested_queries": [
+          "Burj Khalifa vs Shanghai Tower height difference"
+        ],
+        "reason": "simulated",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 5.5,
+          "llm_calls": 2,
+          "input_tokens": 913,
+          "output_tokens": 87,
+          "searches": 1,
+          "cost_usd": 0.003696
+        },
+        "fetch": {
+          "seconds": 3.5,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 6.9,
+          "llm_calls": 1,
+          "input_tokens": 4709,
+          "output_tokens": 126,
+          "searches": 0,
+          "cost_usd": 0.010678
+        },
+        "critic": {
+          "seconds": 0.0,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        }
+      }
+    },
+    {
+      "number": 2,
+      "search": {
+        "queries": [
+          "Burj Khalifa Shanghai Tower height difference 196 metres",
+          "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+          "official Burj Khalifa height 828 m Shanghai Tower height 632 m"
+        ],
+        "candidates": [
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 2,
+            "title": "The 100 Tallest Completed Buildings in the World in 2026",
+            "url": "https://www.skyscrapercenter.com/buildings",
+            "snippet": "1 Burj Khalifa Dubai 2010 828 m / 2,717 ft 163 Steel Over Concrete Office. Shanghai Tower Shanghai 2015 632 m / 2,073 ft 128 Concrete-Steel Composite Hotel",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 1,
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "snippet": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\" 2. Prediction ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 5,
+            "title": "RWDI",
+            "url": "https://www.skyscrapercenter.com/company/3928?100tallest=true",
+            "snippet": "Burj Khalifa 828 m / 2,717 ft 3 Shanghai Tower 632 m / 2,073 ft. Shanghai Tower Winner: Shanghai Tower 10 Year Award 2025 One World Trade Center Winner: One ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 6,
+            "title": "AECOM",
+            "url": "https://www.skyscrapercenter.com/company/4206?100tallest=true",
+            "snippet": "Height. 1, Burj Khalifa. 828 m / 2,717 ft. 2, Shanghai Tower. 632 m / 2,073 ft. 3, Ping An Finance Center. 599.1 m / 1,965 ft. 4, One World Trade Center. 541.3 ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 1,
+            "title": "Shanghai Tower vs Burj Khalifa: 7 Key Differences in Height and Design Explained",
+            "url": "https://www.explorewithshanghai.com/shanghai-tower-vs-burj-khalifa/",
+            "snippet": "The difference is about 196 meters, which is roughly the height of a 60-story building. ... Burj Khalifa is 828 meters tall, while Shanghai Tower is 632 meters.",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 2,
+            "title": "Burj Khalifa and Shanghai Tower Height Comparison",
+            "url": "https://juliacalatayud.com/articles/burj-khalifa-and-shanghai-tower-height-comparison",
+            "snippet": "Shanghai Tower rises to six hundred thirty-two meters, which equals approximately two thousand seventy-three feet. Difference 196 meters (644 ...",
+            "date": "5 days ago"
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 3,
+            "title": "Burj Khalifa vs. Shanghai Tower: Height comparison (828 m vs. 632 m)",
+            "url": "https://www.size-explorer.com/en/compare/buildings/burj+khalifa/shanghai+tower/",
+            "snippet": "Burj Khalifa is 196 m taller than Shanghai Tower. With a whole height of 829.8 m (2,722 ft, just over half a mile)",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 4,
+            "title": "The Shanghai Tower | Skyscraper Day",
+            "url": "https://www.skyscraperday.com/shanghai-tower/",
+            "snippet": "Only the Burj Khalifa is higher, by 196 m. Measured by highest occupied floor the order flips, because Dubai spends its top 240 m on a spire and Shanghai ...",
+            "date": null
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 1,
+            "title": "Shanghai Tower vs Burj Khalifa: 7 Key Differences in Height and Design Explained",
+            "url": "https://www.explorewithshanghai.com/shanghai-tower-vs-burj-khalifa/",
+            "snippet": "The difference is about 196 meters, which is roughly the height of a 60-story building. ... Burj Khalifa is 828 meters tall, while Shanghai Tower is 632 meters.",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 2,
+            "title": "Burj Khalifa and Shanghai Tower Height Comparison",
+            "url": "https://juliacalatayud.com/articles/burj-khalifa-and-shanghai-tower-height-comparison",
+            "snippet": "Shanghai Tower rises to six hundred thirty-two meters, which equals approximately two thousand seventy-three feet. Difference 196 meters (644 ...",
+            "date": "5 days ago"
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 3,
+            "title": "Burj Khalifa vs. Shanghai Tower: Height comparison (828 m vs. 632 m)",
+            "url": "https://www.size-explorer.com/en/compare/buildings/burj+khalifa/shanghai+tower/",
+            "snippet": "Burj Khalifa is 196 m taller than Shanghai Tower. With a whole height of 829.8 m (2,722 ft, just over half a mile)",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 4,
+            "title": "The Shanghai Tower | Skyscraper Day",
+            "url": "https://www.skyscraperday.com/shanghai-tower/",
+            "snippet": "Only the Burj Khalifa is higher, by 196 m. Measured by highest occupied floor the order flips, because Dubai spends its top 240 m on a spire and Shanghai ...",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 5,
+            "title": "Shanghai Tower (632 m) vs. Burj Khalifa (828 m)",
+            "url": "https://www.size-explorer.com/en/compare/buildings/shanghai+tower/burj+khalifa/",
+            "snippet": "How do Shanghai Tower and Burj Khalifa compare? Burj Khalifa is 196 m taller than Shanghai Tower. What are the key figures for Shanghai Tower and Burj Khalifa?",
+            "date": null
+          },
+          {
+            "query": "Burj Khalifa Shanghai Tower height difference 196 metres",
+            "rank": 6,
+            "title": "Coincidence?",
+            "url": "https://www.instagram.com/p/Dgh7efYt4NW/",
+            "snippet": "Burj Khalifa vs Shanghai Tower: 196 Metres Apart Which would you rather ride to the top, the Burj Khalifa or the Shanghai Tower? The numbers ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 1,
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "snippet": "These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\" 2. Prediction ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 2,
+            "title": "The 100 Tallest Completed Buildings in the World in 2026",
+            "url": "https://www.skyscrapercenter.com/buildings",
+            "snippet": "1 Burj Khalifa Dubai 2010 828 m / 2,717 ft 163 Steel Over Concrete Office. Shanghai Tower Shanghai 2015 632 m / 2,073 ft 128 Concrete-Steel Composite Hotel",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 3,
+            "title": "Shanghai",
+            "url": "https://www.skyscrapercenter.com/city/shanghai",
+            "snippet": "Height. 1, Shanghai Tower. 632 m / 2,073 ft. 2, Shanghai World Financial Center. 492 m / 1,614 ft. 3, North Bund Tower. 480 m / 1,575 ft. 4, Jin Mao Tower.",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 4,
+            "title": "Shanghai Tower",
+            "url": "https://www.skyscrapercenter.com/shanghai/shanghai-tower/56",
+            "snippet": "632 m / 2,073 ft 2. Height is measured from the level of the lowest, significant, open-air, pedestrian entrance to the highest occupied floor within the ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 5,
+            "title": "RWDI",
+            "url": "https://www.skyscrapercenter.com/company/3928?100tallest=true",
+            "snippet": "Burj Khalifa 828 m / 2,717 ft 3 Shanghai Tower 632 m / 2,073 ft. Shanghai Tower Winner: Shanghai Tower 10 Year Award 2025 One World Trade Center Winner: One ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 6,
+            "title": "AECOM",
+            "url": "https://www.skyscrapercenter.com/company/4206?100tallest=true",
+            "snippet": "Height. 1, Burj Khalifa. 828 m / 2,717 ft. 2, Shanghai Tower. 632 m / 2,073 ft. 3, Ping An Finance Center. 599.1 m / 1,965 ft. 4, One World Trade Center. 541.3 ...",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 7,
+            "title": "Jensen Hughes",
+            "url": "https://www.skyscrapercenter.com/company/10080",
+            "snippet": "Burj Khalifa, Dubai Shanghai Tower, all heights shown in italics/red are estimated heights. Burj Khalifa 828 m / 2,717 ft 3 Shanghai Tower 632 m / 2,073 ft",
+            "date": null
+          },
+          {
+            "query": "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+            "rank": 8,
+            "title": "Boundary Layer Wind Tunnel Laboratory",
+            "url": "https://www.skyscrapercenter.com/company/8393?100tallest=true",
+            "snippet": "Buildings ; 1, Burj Khalifa · Dubai. 2010. 828 m / 2,717 ft ; 2, Shanghai Tower · Shanghai. 2015. 632 m / 2,073 ft ; 3, Makkah Royal Clock Tower · Mecca. 2012. 601 ...",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 1,
+            "title": "List of tallest buildings",
+            "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+            "snippet": "The 828-metre-tall (2,717 ft) Burj Khalifa in Dubai has been the tallest building since 2009. at 828 m (2,717 ft). Shanghai Tower 632 2,073 128 (+ 5 below ...",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 2,
+            "title": "A Stunning Height Comparison! Have you ever wondered how the world's tallest towers compare in height? From the iconic Burj Khalifa in Dubai to the ambitious Jeddah Tower",
+            "url": "https://www.facebook.com/100093699292935/posts/worlds-tallest-towers-%EF%B8%8F-a-stunning-height-comparisonhave-you-ever-wondered-how-t/1018955621237738/",
+            "snippet": "At 828 metres, Burj Khalifa remains the world's tallest completed building. Shanghai Tower at 632 metres,",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 3,
+            "title": "What Is the Tallest Building in the World? - Skyscraper Day",
+            "url": "https://www.skyscraperday.com/tallest-building-in-the-world/",
+            "snippet": "The Burj Khalifa stands 828 m (2717 ft) and has 163 floors. Construction began in 2013, stopped in 2018 as such.",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 4,
+            "title": "the official height to the top of the building, including spires but excluding antennas. At 828 m (2717 ft), Burj Khalifa still stands far above the r",
+            "url": "https://www.instagram.com/p/DYU6EG7DXef/?hl=en",
+            "snippet": "At 828 m (2,717 ft), Burj Khalifa still stands far above the rest, followed by Merdeka 118, Shanghai Tower, Makkah Royal Clock Tower, and Ping ...",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 5,
+            "title": "Burj Khalifa: The tallest building in the world",
+            "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+            "snippet": "At 828 m (2,716 ft 6 in) tall, the Burj is more than twice the height of the Empire State Building, and almost three times the size of the Eiffel Tower. China' ...",
+            "date": null
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 6,
+            "title": "Big, bigger, biggest: The 10 tallest structures in the world",
+            "url": "https://www.allplan.com/blog/10-highest-buildings/category/architecture/",
+            "snippet": "At a height of 828 meters, the Burj Khalifa is currently the undisputed tallest skyscraper in the world. Shanghai Tower in China At 632 meters, ...",
+            "date": "Sep 10, 2025"
+          },
+          {
+            "query": "official Burj Khalifa height 828 m Shanghai Tower height 632 m",
+            "rank": 7,
+            "title": "World's 10 Tallest Buildings: Burj Khalifa at 828m and More | randomly_curious.official",
+            "url": "https://www.facebook.com/100072671190964/videos/how-tall-can-human-engineering-go-from-the-iconic-empire-state-building-to-the-r/1167849562282985/",
+            "snippet": "",
+            "date": null
+          }
+        ],
+        "notes": "Authoritative Skyscraper Center results list the Burj Khalifa at 828 m and Shanghai Tower at 632 m, establishing the exact 196 m difference.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"Burj Khalifa Shanghai Tower height difference 196 metres\"}",
+            "result_preview": "[R1] Shanghai Tower vs Burj Khalifa: 7 Key Differences in Height and Design Explained | explorewithshanghai.com\n     The difference is about 196 meters, which is roughly the height of a 60-story build"
+          },
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height\"}",
+            "result_preview": "[R6] Tallest 20 in 2020 – Then and Now | skyscrapercenter.com\n     These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters"
+          },
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\": \"official Burj Khalifa height 828 m Shanghai Tower height 632 m\"}",
+            "result_preview": "[R14] List of tallest buildings | en.wikipedia.org\n     The 828-metre-tall (2,717 ft) Burj Khalifa in Dubai has been the tallest building since 2009. at 828 m (2,717 ft). Shanghai Tower 632 2,073 128 "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.skyscrapercenter.com/buildings",
+            "title": "The 100 Tallest Completed Buildings in the World in 2026",
+            "text": "Use the filters below to create a tallest buildings list. To create detailed lists and outputs, use the Explore Data tool.\nFull definitions can be found in the CVU Height Criteria.\n| Rank | Name | City |  |  | Floors |  |  | \n|---|---|---|---|---|---|---|---|\n| 1 | Burj Khalifa | Dubai | 2010 | 828 m / 2,717 ft | 163 | Steel Over Concrete | Office / Residential / Hotel | \n| 2 | Menara Merdeka Maybank | Kuala Lumpur | 2023 | 679 m / 2,227 ft | 118 | Concrete-Steel Composite | Hotel / Serviced Apartments / Office | \n| 3 | Shanghai Tower | Shanghai | 2015 | 632 m / 2,073 ft | 128 | Concrete-Steel Composite | Hotel / Office | \n| 4 | Makkah Royal Clock Tower | Mecca | 2012 | 601 m / 1,972 ft | 120 | Steel Over Concrete | Serviced Apartments / Hotel / Retail | \n| 5 | Ping An Finance Center | Shenzhen | 2017 | 599 m / 1,965 ft | 115 | Concrete-Steel Composite | Office | \n| 6 | Lotte World Tower | Seoul | 2017 | 555 m / 1,819 ft | 123 | Concrete-Steel Composite | Hotel / Residential / Office / Retail | \n| 7 | One World Trade Center | New York City | 2014 | 541 m / 1,776 ft | 94 | Concrete-Steel Composite | Office | \n| 8 | Guangzhou CTF Finance Centre | Guangzhou | 2016 | 530 m / 1,739 ft | 111 | Composite | Hotel / Residential / Office | \n| 8 | Tianjin CTF Finance Centre | Tianjin | 2019 | 530 m / 1,739 ft | 97 | Concrete-Steel Composite | Hotel / Serviced Apartments / Office | \n| 10 | CITIC Tower | Beijing | 2018 | 528 m / 1,731 ft | 109 | Concrete-Steel Composite | Office | \n| 11 | TAIPEI 101 | Taipei | 2004 | 508 m / 1,667 ft | 101 | Composite | Office | \n| 12 | Shanghai World Financial Center | Shanghai | 2008 | 492 m / 1,614 ft | 101 | Concrete-Steel Composite | Hotel / Office | \n| 13 | International Commerce Centre | Hong Kong | 2010 | 484 m / 1,588 ft | 108 | Concrete-Steel Composite | Hotel / Office | \n| 14 | Wuhan Greenland Center | Wuhan | 2023 | 476 m / 1,560 ft | 101 | Concrete-Steel Composite | Hotel / Serviced Apartments / Office | \n| 15 | Central Park Tower | New York City | 2020 | 472 m / 1,550 ft | 98 | All-Concrete | Residential / Retail | \n| 16 | Lakhta Center | St. Petersburg | 2019 | 462 m / 1,516 ft | 87 | Concrete-Steel Composite | Office | \n| 17 | Vincom Landmark 81 | Ho Chi Minh City | 2018 | 461 m / 1,513 ft | 81 | Concrete-Steel Composite | Hotel / Residential | \n| 18 | International Land-Sea Center | Chongqing | 2026 | 458 m / 1,503 ft | 98 | Concrete-Steel Composite | Hotel / Office | \n| 19 | The Exchange 106 | Kuala Lumpur | 2019 | 454 m / 1,488 ft | 95 | Concrete-Steel Composite | Office | \n| 20 | Changsha IFS Tower T1 | Changsha | 2018 | 452 m / 1,483 ft | 94 | Concrete-Steel Composite | Hotel / Office | \n| 21 | Petronas Twin Tower 1 | Kuala Lumpur | 1998 | 452 m / 1,483 ft | 88 | Concrete-Steel Composite | Office | \n| 21 | Petronas Twin Tower 2 | Kuala Lumpur | 1998 | 452 m / 1,483 ft | 88 | Concrete-Steel Composite | Office | \n| 23 | Suzhou IFS | Suzhou | 2019 | 450 m / 1,476 ft | 95 | Concrete-Steel Composite | Hotel / Office / Serviced Apartments | \n| 23 | Zifeng Tower | Nanjing | 2010 | 450 m / 1,476 ft | 66 | Concrete-Steel Composite | Hotel / Office | \n| 25 | Wuhan Tower | Wuhan | 2019 | 443 m / 1,454 ft | 88 | Concrete-Steel Composite | Hotel / Residential / Office | \n| 26 | Willis Tower | Chicago | 1974 | 442 m / 1,451 ft | 108 | All-Steel | Office | \n| 27 | KK100 | Shenzhen | 2011 | 442 m / 1,449 ft | 98 | Concrete-Steel Composite | Hotel / Office | \n| 28 | Guangzhou International Finance Center | Guangzhou | 2010 | 439 m / 1,439 ft | 101 | Concrete-Steel Composite | Hotel / Office | \n| 29 | 111 West 57th Street | New York City | 2021 | 435 m / 1,428 ft | 84 | Steel Over Concrete | Residential | \n| 30 | Greenland Shandong International Financial Center | Jinan | 2026 | 428 m / 1,404 ft | 88 | Concrete-Steel Composite | Hotel / SOHO / Office | \n| 31 | One Vanderbilt Avenue | New York City | 2020 | 427 m / 1,401 ft | 62 | Concrete-Steel Composite | Office | \n| 32 | 432 Park Avenue | New York City | 2015 | 426 m / 1,397 ft | 85 | All-Concrete | Residential | \n| 33 | Marina 101 | Dubai | 2017 | 425 m / 1,394 ft | 101 | All-Concrete | Residential / Hotel | \n| 34 | Trump International Hotel & Tower | Chicago | 2009 | 423 m / 1,389 ft | 98 | All-Concrete | Residential / Hotel | \n| 35 | JPMorganChase Tower | New York City | 2025 | 423 m / 1,388 ft | 61 | Concrete-Steel Composite | Office | \n| 36 | Minying International Trade Center T2 | Dongguan | 2021 | 423 m / 1,386 ft | 85 | Concrete-Steel Composite | Office | \n| 37 | Jin Mao Tower | Shanghai | 1999 | 421 m / 1,380 ft | 88 | Concrete-Steel Composite | Hotel / Office | \n| 38 | Zijin Financial Building | Nanjing | 2025 | 417 m / 1,367 ft | 88 | Concrete-Steel Composite | Hotel / Office | \n| 39 | Princess Tower | Dubai | 2012 | 413 m / 1,356 ft | 101 | Steel Over Concrete | Residential | \n| 40 | Al Hamra Tower | Kuwait City | 2011 | 413 m / 1,354 ft | 80 | All-Concrete | Office | \n| 41 | Two International Finance Centre | Hong Kong | 2003 | 412 m / 1,352 ft | 88 | Concrete-Steel Composite | Office | \n| 42 | LCT The Sharp Landmark Tower | Busan | 2019 | 412 m / 1,350 ft | 101 | All-Concrete | Hotel / Residential | \n| 43 | Ningbo Center Tower 1 | Ningbo | 2025 | 409 m / 1,342 ft | 80 | Concrete-Steel Composite | Hotel / Residential / Office | \n| 44 | Guangxi China Resources Tower | Nanning | 2020 | 403 m / 1,321 ft | 86 | Concrete-Steel Composite | Hotel / Office | \n| 45 | Guiyang International Financial Center T1 | Guiyang | 2020 | 401 m / 1,316 ft | 79 | Concrete-Steel Composite | Hotel / Office | \n| 46 | Iconic Tower | Cairo | 2024 | 394 m / 1,292 ft | 77 | Concrete-Steel Composite | Hotel / Residential / Office | \n| 47 | China Merchants Bank Global Headquarters Main Tower | Shenzhen | 2025 | 393 m / 1,289 ft | 77 | Composite | Office | \n| 48 | China Resources Tower | Shenzhen | 2018 | 393 m / 1,288 ft | 68 | Concrete-Steel Composite | Office | \n| 49 | 23 Marina | Dubai | 2012 | 392 m / 1,287 ft | 88 | All-Conc",
+            "chars": 11710,
+            "truncated": true,
+            "seconds": 1.27
+          },
+          {
+            "url": "https://www.skyscrapercenter.com/tallest-in-2020",
+            "title": "Tallest 20 in 2020 – Then and Now",
+            "text": "In 2012, CTBUH published a research paper titled Tallest 20 in 2020: Era of the Megatall – The Projected World’s Tallest 20 Skyscrapers in the Year 2020. Though it was only eight years ago, the pace of change in the tall building world at the time was such that 2020 seemed like a distant lodestar in the future – but it has now arrived. The CTBUH Research and Editorial teams reviewed the projections we made in 2012, the assumptions that guided them, and the roller-coaster reality of what has come hence.\nPrediction: \"By 2020, we can expect that at least eight megatall buildings (of 600 meters’ or greater height) will exist worldwide.\"\nReality: \"In the second quarter of 2020, there are three megatall buildings in existence. These are the Burj Khalifa, Dubai (828 meters); Shanghai Tower, Shanghai (632 meters); and Makkah Royal Clock Tower Hotel (601 meters), Mecca.\"\nPrediction: \"We can predict that in a mere two decades (2000-2020), the height of the ‘World’s Tallest Building’ will have more than doubled.\"\nReality: The World’s Tallest Building(s) in 2000 were the Petronas Twin Towers in Kuala Lumpur, which rise to 452 meters, each. In 2020, the Burj Khalifa remains the World’s Tallest Building at 828 meters (and has been since 2010), which is 1.8 times the height of the Petronas Twin Towers.\nPrediction: \"China will have 10 of the 20 world’s tallest buildings in 2020.\"\nReality: In 2020, China has 13 of the world’s 20 tallest buildings. The building boom was even more robust than predicted in 2012.\nPrediction: \"South Korea could potentially have three of the world’s 20 tallest buildings in 2020.\"\nReality: South Korea has one of the world’s 20 tallest buildings in 2020, Lotte World Center in Seoul (555 meters). It is currently the world’s fifth-tallest building.\nPrediction: \"Saudi Arabia will have two of the 20 world’s tallest buildings in 2020.\"\nReality: Saudi Arabia has one of the world’s 20 tallest buildings, the Makkah Royal Clock Tower.\nPrediction: \"The United Arab Emirates will have two of the 20 world’s tallest buildings in 2020.\"\nReality: The United Arab Emirates has the world’s tallest building, Burj Khalifa (828 meters), in Dubai.\nPrediction: \"Asia will house 70 percent of the world’s 20 tallest buildings in 2020 (14); the Middle East will have 25 percent (5) and North America will have just one building, or 5 percent, and the only one in the western hemisphere.\"\nReality: Asia in fact has 80 percent (16) of the world’s 20 tallest buildings. The Middle East has 10 percent (2); Europe has 5 percent (1); and North America has 5 percent (1).\nPrediction: \"South and Southeast Asia, including Indonesia, India and Vietnam, seem ready to become one of the next centers of skyscraper construction.\"\nReality: In general terms, the statement is borne out. In 2010, Indonesia had 39 buildings over 150 meters completed. Between 2012 and 2020, 69 more such buildings were constructed, and in 2020, 21 more were under construction. In India, 13 buildings over 150 meters were in existence. Between 2012 and 2020, 58 buildings in that range were built, and in 2020, 17 more were under construction. In Vietnam, only one building of 150 meters’ or greater height had been constructed by 2010. Between 2012 and 2020, 28 such buildings were built, and by 2020, five more were under construction.",
+            "chars": 3327,
+            "truncated": false,
+            "seconds": 1.07
+          },
+          {
+            "url": "https://www.skyscrapercenter.com/company/3928?100tallest=true",
+            "title": "Learn more about the Council on Vertical Urbanism",
+            "text": "Member Since: 1986\nMember Offices: Brisbane, Guelph, Kuala Lumpur, London, Melbourne, Miami, Milan, Milton Keynes, New York City, Philadelphia, Shanghai, Singapore, Sydney, Thiruvananthapuram, Toronto, Vancouver\nWebsite: http://www.rwdi.com/\nRWDI’s 50-year legacy is built on finding innovative solutions to complex engineering challenges. Our performance centered approach combines innovative thinking, collaborative problem solving, and a passion for expanding the boundaries of the possible to achieve results. We’ve built a team of over 800 engineers, scientists, and sustainability specialists over 30 offices across North America, Europe, and the Asia-Pacific region. With deep technical expertise, we drive success on ambitious building, industry, and infrastructure projects – enhancing performance, resiliency, and efficiency. Our goal is simple: to help clients overcome any design or operational challenge to meet ambitious goals while ensuring projects exist in harmony with their natural environment.\nEngineering - Other; Sustainability; Wind Design\n| RANK | Name |                      Status                     Completed Architecturally Topped Out Structurally Topped Out Under Construction On Hold Proposed Vision Never Completed Demolished Competition Entry Canceled Proposed Renovation Under Renovation Renovated Under Demolition | Height | \n|---|---|---|---|\n| 1 | Jeddah Tower |  | 1,000 m / 3,281 ft | \n| 2 | Burj Khalifa |  | 828 m / 2,717 ft | \n| 3 | Shanghai Tower |  | 632 m / 2,073 ft | \n| 4 | Ping An Finance Center |  | 599.1 m / 1,965 ft | \n| 5 | Lotte World Tower |  | 554.5 m / 1,819 ft | \n| 6 | One World Trade Center |  | 541.3 m / 1,776 ft | \n| 7 | Guangzhou CTF Finance Centre |  | 530 m / 1,739 ft | \n| 8 | CITIC Tower |  | 527.7 m / 1,731 ft | \n| 9 | TAIPEI 101 |  | 508 m / 1,667 ft | \n| 10 | International Commerce Centre |  | 484 m / 1,588 ft | \nCVU Toronto Chapter, 2013 – Present\nCVU Expert Chinese Translation Committee, 2014 – Present\nCVU MEP Systems Committee, 2018 – Present\n04 June 2025\nUS-Based Contractor will Manage 1000+ Meter Jeddah Tower Project\nConstruction of the long-stalled Jeddah Tower—set to surpass 1,000 meters in height—has officially resumed, with U.S.-based Turner appointed as project manager. Turner previously managed the...\n21 January 2025\nShanghai Tower Will Light Up to Celebrate the Spring Festival\nOn 4 December 2024, the United Nations Educational, Scientific and Cultural Organization (UNESCO) inscribed the Spring Festival, the social practices of the Chinese people in...\n15 September 2023\nFirms Race to Finish the World’s Tallest Tower in Jeddah\nThe company responsible for constructing the Jeddah Tower in Saudi Arabia has restarted work on the project and has compiled a list of contractors who...\nMotioneering (2000)\n| RANK | Name | Completion | Height | Floors | Function |  | \n|---|---|---|---|---|---|---|\n| 1 | Jeddah Tower | Jeddah | 2028 | 1,000 m / 3,281 ft | 167 | Residential / Serviced Apartments / Hotel / Office | \n| 2 | Burj Khalifa | Dubai | 2010 | 828 m / 2,717 ft | 163 | Office / Residential / Hotel | \n| 3 | Wuhan Greenland Center | Wuhan | - | 636 m / 2,087 ft | 126 | Hotel / Residential / Office | \n| 4 | Shanghai Tower | Shanghai | 2015 | 632 m / 2,073 ft | 128 | Hotel / Office | \n| 5 | Ping An Finance Center | Shenzhen | 2017 | 599 m / 1,965 ft | 115 | Office | \n| 6 | Lotte World Tower | Seoul | 2017 | 555 m / 1,819 ft | 123 | Hotel / Residential / Office / Retail | \n| 7 | One World Trade Center | New York City | 2014 | 541 m / 1,776 ft | 94 | Office | \n| 8 | Guangzhou CTF Finance Centre | Guangzhou | 2016 | 530 m / 1,739 ft | 111 | Hotel / Residential / Office | \n| 9 | CITIC Tower | Beijing | 2018 | 528 m / 1,731 ft | 109 | Office | \n| 10 | Dalian Greenland Center | Dalian | - | 518 m / 1,699 ft | 88 | Hotel / Residential / Office | \n| 11 | TAIPEI 101 | Taipei | 2004 | 508 m / 1,667 ft | 101 | Office | \n| 12 | International Commerce Centre | Hong Kong | 2010 | 484 m / 1,588 ft | 108 | Hotel / Office | \n| 13 | Chengdu Greenland Tower | Chengdu | 2029 | 468 m / 1,535 ft | 101 | Hotel / Office | \n| 14 | R&F Guangdong Building | Tianjin | - | 468 m / 1,535 ft | 91 | Residential / Hotel / Office | \n| 15 | Lakhta Center | St. Petersburg | 2019 | 462 m / 1,516 ft | 87 | Office | \n| 16 | Petronas Twin Tower 1 | Kuala Lumpur | 1998 | 452 m / 1,483 ft | 88 | Office | \n| 16 | Petronas Twin Tower 2 | Kuala Lumpur | 1998 | 452 m / 1,483 ft | 88 | Office | \n| 18 | Suzhou IFS | Suzhou | 2019 | 450 m / 1,476 ft | 95 | Hotel / Office / Serviced Apartments | \n| 19 | Wuhan Tower | Wuhan | 2019 | 443 m / 1,454 ft | 88 | Hotel / Residential / Office | \n| 20 | World One | Mumbai | - | 442 m / 1,450 ft | 117 | Residential | \n| 21 | 111 West 57th Street | New York City | 2021 | 435 m / 1,428 ft | 84 | Residential | \n| 22 | 432 Park Avenue | New York City | 2015 | 426 m / 1,397 ft | 85 | Residential | \n| 23 | Trump International Hotel & Tower | Chicago | 2009 | 423 m / 1,389 ft | 98 | Residential / Hotel | \n| 24 | Princess Tower | Dubai | 2012 | 413 m / 1,356 ft | 101 | Residential | \n| 25 | Two International Finance Centre | Hong Kong | 2003 | 412 m / 1,352 ft | 88 | Office | \n| 26 | 23 Marina | Dubai | 2012 | 392 m / 1,287 ft | 88 | Residential | \n| 27 | 30 Hudson Yards | New York City | 2019 | 387 m / 1,270 ft | 73 | Office | \n| 28 | PIF Tower | Riyadh | 2021 | 385 m / 1,263 ft | 72 | Office | \n| 29 | Shun Hing Square | Shenzhen | 1996 | 384 m / 1,260 ft | 69 | Office | \n| 30 | Burj Mohammed Bin Rashid | Abu Dhabi | 2014 | 381 m / 1,251 ft | 88 | Residential | \n| 31 | Federation Tower | Moscow | 2016 | 374 m / 1,226 ft | 93 | Residential / Office | \n| 32 | The Address Boulevard | Dubai | 2017 | 370 m / 1,214 ft | 73 | Residential / Hotel / Retail | \n| 33 | Almas Tower | Dubai | 2008 | 360 m / 1,181 ft | 68 | Office | \n| 34 | Hanking Center | Shenzhen | 2018 | 359 m / 1,177 ft | 65 | Office | \n| 35 | Greenland Group Suzhou Center | Suzhou | 2026 | 358 m / 1,175 f",
+            "chars": 8556,
+            "truncated": true,
+            "seconds": 2.41
+          },
+          {
+            "url": "https://www.skyscrapercenter.com/company/4206?100tallest=true",
+            "title": "Learn more about the Council on Vertical Urbanism",
+            "text": "Member Since: 1992\nMember Offices: Hong Kong, London, Los Angeles, Melbourne, New York City, Paris, Shanghai\nWebsite: http://www.aecom.com/\nAt AECOM, we believe infrastructure creates opportunity for everyone – uplifting communities, improving access and sustaining our planet. We’re committed to managing our business with the upmost responsibility and to always strive for better — be that reducing emissions, creating social value or diversifying our senior leadership and workforce. We understand both the urgency of the challenges facing our society and our responsibility to act in an impactful and enduring way. We’re leading the change towards a more sustainable and equitable future, partnering with those who want to make a positive difference in the world. We’re listening to clients and the communities we serve in order to improve lives and livelihoods, and to create sustainable legacies for generations to come. Thinking without limits is what keeps us at the vanguard. Ideas have no borders, and this ethos is embedded in our culture. The full scope of our global expertise is available to anyone who needs it, w\nConstruction; Cost Management; Engineering - Other; Mechanical/Electrical/Plumbing; Project Management; Site Design; Structural Design; Sustainability; Technology; Urban Planning; Vertical Transportation\n| RANK | Name |                      Status                     Completed Architecturally Topped Out Structurally Topped Out Under Construction On Hold Proposed Vision Never Completed Demolished Competition Entry Canceled Proposed Renovation Under Renovation Renovated Under Demolition | Height | \n|---|---|---|---|\n| 1 | Burj Khalifa |  | 828 m / 2,717 ft | \n| 2 | Shanghai Tower |  | 632 m / 2,073 ft | \n| 3 | Ping An Finance Center |  | 599.1 m / 1,965 ft | \n| 4 | One World Trade Center |  | 541.3 m / 1,776 ft | \n| 5 | Tianjin CTF Finance Centre |  | 530 m / 1,739 ft | \n| 6 | Lakhta Center |  | 462 m / 1,516 ft | \n| 7 | Jin Mao Tower |  | 420.5 m / 1,380 ft | \n| 8 | CITIC Plaza |  | 390.2 m / 1,280 ft | \n| 9 | 30 Hudson Yards |  | 387.1 m / 1,270 ft | \n| 10 | Shun Hing Square |  | 384 m / 1,260 ft | \nCVU Australia Chapter, 2018 – Present\nCVU Future Leaders Committee, Australia, 2018 – Present\nCVU United Kingdom Chapter, 2023 – Present\n21 January 2025\nShanghai Tower Will Light Up to Celebrate the Spring Festival\nOn 4 December 2024, the United Nations Educational, Scientific and Cultural Organization (UNESCO) inscribed the Spring Festival, the social practices of the Chinese people in...\n08 October 2024\nOriginal Architects Tapped to Lead Interior Redesign of Iconic Chicago Skyscraper\nOn 1 October, it was announced that Skidmore, Owings & Merrill (SOM) has been brought on to lead the architectural redesign and redevelopment of the...\n08 March 2022\nFormer John Hancock Center Seeking Medical Tenants in Chicago\nChicago-based real estate firm Hearn is looking for medical providers to move into the former John Hancock Center, now formally known as 875 North Michigan...\nAECOM Tishman Construction (2010)\nCityMark Architects and Engineers\nDavis Langdon (2013)\nDavis Langdon & Everest (2011)\nEDAW (2009)\nMaunsell Consultants Asia Ltd.\nJohn A. Blume and Associates (1970)\nHuber Hunt & Nichols (2014)\nTishman Construction (2010)\nBlythe-Sanderson Group Pty Ltd\nEckbo, Dean, Austin and Williams\nEckbo, Dean and Williams (1964)\nCansult (2006)\nKPK Group (2012)\n| RANK | Name | Completion | Height | Floors | Function |  | \n|---|---|---|---|---|---|---|\n| 1 | Burj Khalifa | Dubai | 2010 | 828 m / 2,717 ft | 163 | Office / Residential / Hotel | \n| 2 | Shanghai Tower | Shanghai | 2015 | 632 m / 2,073 ft | 128 | Hotel / Office | \n| 3 | Ping An Finance Center | Shenzhen | 2017 | 599 m / 1,965 ft | 115 | Office | \n| 4 | One World Trade Center | New York City | 2014 | 541 m / 1,776 ft | 94 | Office | \n| 5 | Tianjin CTF Finance Centre | Tianjin | 2019 | 530 m / 1,739 ft | 97 | Hotel / Serviced Apartments / Office | \n| 6 | Lakhta Center | St. Petersburg | 2019 | 462 m / 1,516 ft | 87 | Office | \n| 7 | Jin Mao Tower | Shanghai | 1999 | 421 m / 1,380 ft | 88 | Hotel / Office | \n| 8 | CITIC Plaza | Guangzhou | 1996 | 390 m / 1,280 ft | 80 | Office | \n| 9 | 30 Hudson Yards | New York City | 2019 | 387 m / 1,270 ft | 73 | Office | \n| 10 | Shun Hing Square | Shenzhen | 1996 | 384 m / 1,260 ft | 69 | Office | \n| 11 | Nanning Logan Century 1 | Nanning | 2018 | 381 m / 1,251 ft | 82 | Hotel / Office | \n| 12 | 1 Corporate Avenue | Wuhan | 2021 | 376 m / 1,234 ft | 73 | Office | \n| 13 | Bank of America Tower | New York City | 2009 | 366 m / 1,200 ft | 55 | Office | \n| 14 | Spring City 66 | Kunming | 2019 | 349 m / 1,145 ft | 61 | Office | \n| 15 | The Center | Hong Kong | 1998 | 346 m / 1,135 ft | 73 | Office | \n| 16 | 875 North Michigan Avenue | Chicago | 1969 | 344 m / 1,128 ft | 100 | Residential / Office | \n| 17 | One Shenzhen Bay Tower 7 | Shenzhen | 2018 | 341 m / 1,120 ft | 71 | Residential / Hotel / Office | \n| 18 | Tianjin World Financial Center | Tianjin | 2011 | 337 m / 1,105 ft | 75 | Office | \n| 19 | DAMAC Heights | Dubai | 2018 | 335 m / 1,099 ft | 88 | Residential | \n| 20 | Shimao International Plaza | Shanghai | 2006 | 333 m / 1,094 ft | 60 | Hotel / Office / Retail | \nAverage Building Age*\n16 Years\nMost Common Function*\nOffice (42%)\nMost Common Material*\nConcrete (59%)\n* Based on 150 m+ buildings currently in the database\nNOTE: Construction start time is not available for all buildings. The average construction time is only displayed if there is three or more buildings with construction start and complete data in that year.\nCreate your own charts using the Explore Data tool.\n02 September 2020\nEdge, among the highest outdoor sky decks in the Western Hemisphere, announced that it reopened to the public on 2 September 2020 at Noon. The...\n30 July 2020\nHistory does not want for dizzying fantasies of tall buildings. From the Tower of Babel onwards, humanity has dreamed of ever-more wondrous skyscrapers, whether we..",
+            "chars": 7221,
+            "truncated": true,
+            "seconds": 5.46
+          },
+          {
+            "url": "https://www.explorewithshanghai.com/shanghai-tower-vs-burj-khalifa/",
+            "title": "Shanghai Tower vs Burj Khalifa: 7 Key Differences in Height and Design Explained",
+            "text": "Shanghai Tower vs Burj Khalifa: Key Differences in Height and DesignShanghai Tower vs Burj Khalifa\nShanghai Tower vs Burj Khalifa is one of the most searched skyscraper comparisons in the world. Both buildings represent the pinnacle of modern engineering, but only one holds the title of the tallest building on Earth.\nIf you’re planning a trip to Shanghai, you may also want to check how to visit the tower and book your Shanghai Tower tickets before comparing it with global icons like Burj Khalifa.\nWhich Is Taller? (Featured Snippet)\nBurj Khalifa is taller than Shanghai Tower.\n- Burj Khalifa height: 828 meters (2,717 ft)\n- Shanghai Tower height: 632 meters (2,073 ft)\nBurj Khalifa in Dubai has held the title of the tallest building in the world since 2010, surpassing all other skyscrapers, including Shanghai Tower.\nHeight Comparison\nWhen comparing Shanghai Tower vs Burj Khalifa, the height difference is significant.\n- Burj Khalifa: 828 meters\n- Shanghai Tower: 632 meters\nThe difference is about 196 meters, which is roughly the height of a 60-story building.\nShanghai Tower is currently the tallest building in China and the second tallest in the world. If you’re visiting Shanghai, combining a skyline experience with a Shanghai travel guide can help you plan your itinerary efficiently.\nFloors Comparison\nAnother important factor in the Shanghai Tower vs Burj Khalifa comparison is the number of floors.\n- Burj Khalifa: 163 floors\n- Shanghai Tower: 128 floors\nBurj Khalifa not only exceeds in height but also has more usable floors. However, Shanghai Tower compensates with advanced space efficiency and modern infrastructure.\nIf you’re exploring Shanghai attractions, you can easily combine your visit with other experiences like What to Do in Shanghai Disneyland for a full-day itinerary.\nDesign Differences\nThe design philosophy behind Shanghai Tower vs Burj Khalifa is completely different.\nShanghai Tower Design\n- Twisting cylindrical structure\n- Designed to reduce wind load by 24%\n- Double-skin glass facade for energy efficiency\n- Focus on sustainability and green architecture\nBurj Khalifa Design\n- Inspired by Islamic architecture (Hymenocallis flower)\n- Tiered, spiraling structure\n- Built primarily for maximum height achievement\n- Luxury-focused interiors and observation decks\nShanghai Tower emphasizes environmental performance, while Burj Khalifa focuses on iconic global recognition.\nIf you’re planning transport within the city, understanding the Shanghai metro guide can make reaching the tower much easier.\nWhich Building Is More Impressive?\nThe answer depends on what you value.\n- If you care about height and global records → Burj Khalifa wins\n- If you prefer modern design and sustainability → Shanghai Tower stands out\nShanghai Tower offers one of the fastest elevators in the world and a futuristic experience. Meanwhile, Burj Khalifa delivers unmatched prestige and views from the highest observation deck.\nFor travelers deciding whether Shanghai is worth visiting, including landmarks like Shanghai Tower and attractions like Disneyland, see Is Shanghai Disney worth it for a broader perspective.\nTravel Tip: Visiting Shanghai Tower\nIf you’re planning to visit:\n- Book Shanghai Tower tickets in advance to avoid queues\n- Visit during sunset for the best skyline views\n- Combine with Lujiazui attractions for a full experience\nFAQ\nIs Shanghai Tower taller than Burj Khalifa?\nNo, Shanghai Tower is not taller than Burj Khalifa. Burj Khalifa is 828 meters tall, while Shanghai Tower is 632 meters.\nWhich building has more floors?\nBurj Khalifa has more floors, with 163 floors compared to Shanghai Tower’s 128 floors.\nCan tourists visit the Shanghai Tower?\nYes, visitors can access observation decks by purchasing Shanghai Tower tickets, which offer panoramic views of Shanghai.\nIs Shanghai Tower worth visiting?\nYes, Shanghai Tower is one of the top attractions in Shanghai, known for its design, speed elevators, and skyline views.\nConclusion\nShanghai Tower vs Burj Khalifa highlights two different approaches to skyscraper design: one focused on sustainability and innovation, the other on height and global dominance.\nBoth are must-see landmarks, but if you’re traveling in China, Shanghai Tower is far more accessible and integrates seamlessly into a broader Shanghai itinerary.",
+            "chars": 4320,
+            "truncated": false,
+            "seconds": 0.75
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://juliacalatayud.com/articles/burj-khalifa-and-shanghai-tower-height-comparison",
+            "error": "HTTP 403",
+            "seconds": 0.06
+          },
+          {
+            "url": "https://www.size-explorer.com/en/compare/buildings/burj+khalifa/shanghai+tower/",
+            "error": "HTTP 403",
+            "seconds": 0.06
+          }
+        ],
+        "unused": [
+          "https://www.skyscraperday.com/shanghai-tower/"
+        ]
+      },
+      "answer": {
+        "text": "The Burj Khalifa is taller by 196 metres (828 m − 632 m) [5].",
+        "citations": [
+          {
+            "source": 5,
+            "url": "https://www.skyscrapercenter.com/buildings",
+            "quote": "| 1 | Burj Khalifa | Dubai | 2010 | 828 m / 2,717 ft | 163 | Steel Over Concrete | Office / Residential / Hotel |",
+            "verified": true
+          },
+          {
+            "source": 5,
+            "url": "https://www.skyscrapercenter.com/buildings",
+            "quote": "| 3 | Shanghai Tower | Shanghai | 2015 | 632 m / 2,073 ft | 128 | Concrete-Steel Composite | Hotel / Office |",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 57.2,
+          "llm_calls": 2,
+          "input_tokens": 1925,
+          "output_tokens": 160,
+          "searches": 3,
+          "cost_usd": 0.00845
+        },
+        "fetch": {
+          "seconds": 5.5,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 5.3,
+          "llm_calls": 1,
+          "input_tokens": 15614,
+          "output_tokens": 132,
+          "searches": 0,
+          "cost_usd": 0.024522
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The Burj Khalifa is taller by 196 metres (828 m − 632 m) [5].",
+    "citations": [
+      {
+        "source": 5,
+        "url": "https://www.skyscrapercenter.com/buildings",
+        "quote": "| 1 | Burj Khalifa | Dubai | 2010 | 828 m / 2,717 ft | 163 | Steel Over Concrete | Office / Residential / Hotel |",
+        "verified": true
+      },
+      {
+        "source": 5,
+        "url": "https://www.skyscrapercenter.com/buildings",
+        "quote": "| 3 | Shanghai Tower | Shanghai | 2015 | 632 m / 2,073 ft | 128 | Concrete-Steel Composite | Hotel / Office |",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+    "https://en.wikipedia.org/wiki/Shanghai_Tower",
+    "https://www.shanghai-rentals.com/city-attractions/shanghai-tower-21-things-that-will-make-your-jaw-drop-about-chinas-tallest-building/",
+    "https://www.geberit.com/en/insights/touching-the-sky",
+    "https://www.skyscrapercenter.com/buildings",
+    "https://www.skyscrapercenter.com/tallest-in-2020",
+    "https://www.skyscrapercenter.com/company/3928?100tallest=true",
+    "https://www.skyscrapercenter.com/company/4206?100tallest=true"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 23161,
+    "cached_input_tokens": 4224,
+    "output_tokens": 505,
+    "llm_calls": 6,
+    "unpriced_llm_calls": 0,
+    "searches": 4,
+    "pages_fetched": 9,
+    "cost_usd": 0.047346,
+    "summary": "~$0.04735 (23,161 in / 505 out tokens, 6 LLM calls, 4 searches, 9 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 62.7,
+    "fetch": 9.0,
+    "answer": 12.2,
+    "critic": 0.0,
+    "total": 83.8
+  },
+  "stages": {
+    "search": {
+      "seconds": 62.7,
+      "llm_calls": 4,
+      "input_tokens": 2838,
+      "output_tokens": 247,
+      "searches": 4,
+      "cost_usd": 0.012146
+    },
+    "fetch": {
+      "seconds": 9.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 12.2,
+      "llm_calls": 2,
+      "input_tokens": 20323,
+      "output_tokens": 258,
+      "searches": 0,
+      "cost_usd": 0.0352
+    },
+    "critic": {
+      "seconds": 0.0,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Burj Khalifa height 828 metres Shanghai Tower height 632 metres official source",
+      "Burj Khalifa Shanghai Tower height difference 196 metres",
+      "site:skyscrapercenter.com Burj Khalifa 828 Shanghai Tower 632 height",
+      "official Burj Khalifa height 828 m Shanghai Tower height 632 m"
+    ],
+    "urls_fetched": [
+      "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+      "https://en.wikipedia.org/wiki/Shanghai_Tower",
+      "https://www.shanghai-rentals.com/city-attractions/shanghai-tower-21-things-that-will-make-your-jaw-drop-about-chinas-tallest-building/",
+      "https://www.geberit.com/en/insights/touching-the-sky",
+      "https://www.skyscrapercenter.com/buildings",
+      "https://www.skyscrapercenter.com/tallest-in-2020",
+      "https://www.skyscrapercenter.com/company/3928?100tallest=true",
+      "https://www.skyscrapercenter.com/company/4206?100tallest=true",
+      "https://www.explorewithshanghai.com/shanghai-tower-vs-burj-khalifa/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://juliacalatayud.com/articles/burj-khalifa-and-shanghai-tower-height-comparison",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.size-explorer.com/en/compare/buildings/burj+khalifa/shanghai+tower/",
+        "error": "HTTP 403"
+      }
+    ],
+    "rounds": 2,
+    "critic_verdicts": [
+      "insufficient"
+    ],
+    "answer": "The Burj Khalifa is taller by 196 metres (828 m − 632 m) [5].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.047346,
+    "total_seconds": 83.8
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "run_id": "20261209-154403-cc61ad",
+  "started_at": "2026-12-09T15:44:03",
+  "question": "Is a tomato a fruit or a vegetable?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-154048",
+    "qid": "q14"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site:britannica.com tomato fruit vegetable botanical culinary"
+        ],
+        "candidates": [
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 1,
+            "title": "Is a Tomato a Fruit or a Vegetable?",
+            "url": "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+            "snippet": "Tomatoes are fruits that are considered vegetables by nutritionists. Botanically, a fruit is a ripened flower ovary and contains seeds. ...",
+            "date": "Nov 26, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 4,
+            "title": "Why are tomatoes, peppers, pumpkins, and cucumbers botanically fruits?",
+            "url": "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+            "snippet": "Botanically, tomatoes, peppers, pumpkins, and cucumbers are classified as fruits because they are the ripened ovaries of flowering plants that contain seeds.12",
+            "date": null
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 2,
+            "title": "Tomato | Description, Cultivation, & History",
+            "url": "https://www.britannica.com/plant/tomato",
+            "snippet": "Tomato, flowering plant of the nightshade family, cultivated extensively for its edible fruits. The fruits are commonly eaten raw, served as ...",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 3,
+            "title": "Vegetable | Description, Types, Farming, & Examples",
+            "url": "https://www.britannica.com/topic/vegetable",
+            "snippet": "The fruits commonly considered vegetables by virtue of their use include cucumbers, eggplant, okra, sweet corn, squash, peppers, and tomatoes.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 5,
+            "title": "List of culinary fruits | Alphabetical, Common Name, & Scientific Name",
+            "url": "https://www.britannica.com/topic/list-of-culinary-fruits-2151495",
+            "snippet": "List of culinary fruits, ordered alphabetically by common name.",
+            "date": "Nov 14, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 6,
+            "title": "Currant tomato | fruit",
+            "url": "https://www.britannica.com/plant/currant-tomato",
+            "snippet": "Tomato, (Solanum lycopersicum), flowering plant of the nightshade family (Solanaceae), cultivated extensively for its edible fruits.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 7,
+            "title": "List of vegetables | Root, Leafy & Cruciferous",
+            "url": "https://www.britannica.com/topic/list-of-vegetables-2157271",
+            "snippet": "The fruits commonly considered vegetables by virtue of their use include cucumbers, eggplant, okra, sweet corn, squash, peppers, and tomatoes.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 8,
+            "title": "Fruit | Definition, Description, Types, Importance, Dispersal, Examples, & ...",
+            "url": "https://www.britannica.com/science/fruit-plant-reproductive-body",
+            "snippet": "In a botanical sense, a fruit is the fleshy or dry ripened ovary of a flowering plant, enclosing the seed or seeds. Apricots, bananas, and ...",
+            "date": "Nov 14, 2026"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 1,
+            "title": "Is a Tomato a Fruit or a Vegetable?",
+            "url": "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+            "snippet": "Tomatoes are fruits that are considered vegetables by nutritionists. Botanically, a fruit is a ripened flower ovary and contains seeds. ...",
+            "date": "Nov 26, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 2,
+            "title": "Tomato | Description, Cultivation, & History",
+            "url": "https://www.britannica.com/plant/tomato",
+            "snippet": "Tomato, flowering plant of the nightshade family, cultivated extensively for its edible fruits. The fruits are commonly eaten raw, served as ...",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 3,
+            "title": "Vegetable | Description, Types, Farming, & Examples",
+            "url": "https://www.britannica.com/topic/vegetable",
+            "snippet": "The fruits commonly considered vegetables by virtue of their use include cucumbers, eggplant, okra, sweet corn, squash, peppers, and tomatoes.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 4,
+            "title": "Why are tomatoes, peppers, pumpkins, and cucumbers botanically fruits?",
+            "url": "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+            "snippet": "Botanically, tomatoes, peppers, pumpkins, and cucumbers are classified as fruits because they are the ripened ovaries of flowering plants that contain seeds.12",
+            "date": null
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 5,
+            "title": "List of culinary fruits | Alphabetical, Common Name, & Scientific Name",
+            "url": "https://www.britannica.com/topic/list-of-culinary-fruits-2151495",
+            "snippet": "List of culinary fruits, ordered alphabetically by common name.",
+            "date": "Nov 14, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 6,
+            "title": "Currant tomato | fruit",
+            "url": "https://www.britannica.com/plant/currant-tomato",
+            "snippet": "Tomato, (Solanum lycopersicum), flowering plant of the nightshade family (Solanaceae), cultivated extensively for its edible fruits.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 7,
+            "title": "List of vegetables | Root, Leafy & Cruciferous",
+            "url": "https://www.britannica.com/topic/list-of-vegetables-2157271",
+            "snippet": "The fruits commonly considered vegetables by virtue of their use include cucumbers, eggplant, okra, sweet corn, squash, peppers, and tomatoes.",
+            "date": "Nov 4, 2026"
+          },
+          {
+            "query": "site:britannica.com tomato fruit vegetable botanical culinary",
+            "rank": 8,
+            "title": "Fruit | Definition, Description, Types, Importance, Dispersal, Examples, & ...",
+            "url": "https://www.britannica.com/science/fruit-plant-reproductive-body",
+            "snippet": "In a botanical sense, a fruit is the fleshy or dry ripened ovary of a flowering plant, enclosing the seed or seeds. Apricots, bananas, and ...",
+            "date": "Nov 14, 2026"
+          }
+        ],
+        "notes": "Britannica directly explains that tomatoes are botanical fruits but are treated as vegetables in culinary use.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.britannica.com tomato fruit vegetable botanical culinary\"}",
+            "result_preview": "[R1] Is a Tomato a Fruit or a Vegetable? | britannica.com (Nov 26, 2026)\n     Tomatoes are fruits that are considered vegetables by nutritionists. Botanically, a fruit is a ripened flower ovary and co"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+            "title": "Is a Tomato a Fruit or a Vegetable? | Britannica",
+            "text": "- Related Topics:\n- Tomato\nIs a tomato a fruit or a vegetable?\nThe age-old question actually has an answer—it’s both! Tomatoes are fruits that are considered vegetables by nutritionists. Botanically, a fruit is a ripened flower ovary and contains seeds. Tomatoes, plums, zucchinis, and melons are all edible fruits, but things like maple “helicopters” and floating dandelion puffs are fruits too. For some reason, people got hung up on tomatoes, but the “fruit or vegetable” question could also work for any vegetable with seeds.\nNow, nutritionally, the term “fruit” is used to describe sweet and fleshy botanical fruits, and “vegetable” is used to indicate a wide variety of plant parts that are not so high in fructose. In many cultures, vegetables tend to be served as part of the main dish or side, whereas sweet fruits are typically snacks or desserts. Thus, roots, tubers, stems, flower buds, leaves, and certain botanical fruits, including green beans, pumpkins, and of course tomatoes, are all considered vegetables by nutritionists. There is no hard-and-fast rule that clearly designates a botanical fruit as a vegetable, but, given that tomatoes are generally not used in desserts and are closely related to other fruit-vegetables (e.g., eggplants and peppers), it is not too counterintuitive for tomatoes to be classified as vegetables.\nSo go ahead and call a tomato whatever you want—it’s super tasty either way.",
+            "chars": 1424,
+            "truncated": false,
+            "seconds": 0.32
+          },
+          {
+            "url": "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+            "title": "Why are tomatoes, peppers, pumpkins, and cucumbers botanically fruits? | Britannica",
+            "text": "Why are tomatoes, peppers, pumpkins, and cucumbers botanically fruits?\nBotanically, tomatoes, peppers, pumpkins, and cucumbers are classified as fruits because they are the ripened ovaries of flowering plants that contain seeds.12\nWhile these items are often treated as vegetables in culinary contexts, the botanical definition of a fruit focuses on the plant's reproductive structure rather than its flavor or use in a meal. In angiosperms, the ovary protects the developing seeds and aids in their dissemination. Because tomatoes, peppers, and members of the squash family (such as pumpkins and cucumbers) develop from a flower's ovary and serve as the vehicle for the plant's seeds, they meet the scientific criteria for fruit.1324\nIn contrast, vegetables like carrots or potatoes are considered vegetative parts of the plant—such as roots or stems—rather than the reproductive bodies produced after fertilization.3",
+            "chars": 918,
+            "truncated": false,
+            "seconds": 0.52
+          },
+          {
+            "url": "https://www.britannica.com/plant/tomato",
+            "title": "Tomato | Description, Cultivation, & History | Britannica",
+            "text": "Tomato\n- \n                    What is a tomato? The tomato (Solanum lycopersicum) is a flowering plant of the nightshade family, extensively cultivated for its edible fruit. While often labeled a vegetable for nutritional purposes, tomatoes are botanically fruits, specifically berries, varying in size from 1.5 to 7.5 cm (0.6 to 3 inches) or more. The wild tomato originated in the Andes Mountains of South America, mainly in Peru and Ecuador, and was likely first domesticated in pre-Columbian Mexico. The name \"tomato\" comes from the Náhuatl (Aztec) word tomatl. Though the fruits are typically red, scarlet, or yellow, green and purple varieties exist. Each tomato contains at least two cells of small seeds surrounded by a jellylike pulp. Tomatoes are a good source of vitamin C and the phytochemical lycopene. 3 Britannica SourcesCreated from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles.\n- \n                    Why is a tomato considered a fruit and not a vegetable? The classification of a tomato as a fruit rather than a vegetable is based on botanical definitions. Botanically speaking, a fruit is the ripened ovary of a flowering plant that contains seeds. Since tomatoes develop from the flower's ovary and contain seeds, they are, by this definition, a fruit. The term \"vegetable,\" in contrast, has no strict botanical definition. It generally refers to the edible portions of plants, such as roots, stems, or leaves. The classification often relies on culinary usage, where vegetables are typically served as part of a main course or side dish, while fruits are often used in desserts. 6 Britannica SourcesCreated from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles.\n- \n                    What part of the tomato plant do we eat? The part of the tomato plant that we commonly eat is the fruit. From a botanical perspective, a fruit is defined as a ripened flower ovary that contains seeds, which perfectly describes tomatoes. Although tomatoes are fruits, they are often labeled as vegetables for nutritional purposes. This is because, in the culinary world, the term \"fruit\" is typically used to describe sweet and fleshy botanical fruits, while \"vegetable\" is used to indicate a wide variety of plant parts that are not as high in fructose. 4 Britannica SourcesCreated from Britannica articles using AI. AI can make mistakes, so verify using Britannica articles.\n- \n                    How do tomatoes grow? Tomato plants have branched stems that spread and trail when bearing fruit, though some varieties are more compact. Their hairy, fragrant leaves can grow up to 45 cm long. The yellow flowers have five petals and hang in clusters. The fruits are berries containing small seeds surrounded by pulp and come in various colors and shapes. For proper growth, tomatoes need warm weather and plenty of sunlight and are often grown in greenhouses in colder regions. Staking, tying, or caging helps keep the plant upright and the fruits off the ground. Consistent watering is essential to prevent issues like blossom-end rot and cracking. Crop rotation, fungicides, pesticides, and resistant varieties help manage common pests and diseases. 1 Britannica Source\n- \n                    What nutrients are found in tomatoes? The tomato is labeled a vegetable for nutritional purposes, but it is botanically a fruit. Tomatoes are a good source of vitamin C and the phytochemical lycopene. Ripe, red tomatoes contain the following nutrients per 100 g:\n* Energy: 21 kcal\n* Water: 93.76 g\n* Carbohydrate: 4.64 g\n* Vitamin C: 19.1 mg\n* Thiamin: 0.059 mg\n* Riboflavin: 0.048 mg\n* Niacin: 0.628 mg\n* Vitamin A: 628 IU\n* Fat: 0.33 g\n* Protein: 0.85 g\n3 Britannica Sources\n- \n                    How are tomatoes used in different cuisines around the world? The tomato (Solanum lycopersicum) is a flowering plant widely cultivated for its edible fruit, which is commonly considered a vegetable for nutritional purposes. Tomatoes are consumed in diverse ways across various cuisines:\n*   They are eaten raw in salads or cooked as a vegetable.\n*   Tomatoes are key ingredients in many prepared dishes, and can be pickled.\n*   A large portion of the global tomato crop is processed into canned tomatoes, tomato juice, ketchup, puree, paste, or sun-dried tomatoes.\n*   In Italian gastronomy, tomatoes are used to make robust tomato sauces.\n2 Britannica Sources\nTomato, (Solanum lycopersicum), flowering plant of the nightshade family (Solanaceae), cultivated extensively for its edible fruits. Labelled as a vegetable for nutritional purposes, tomatoes are a good source of vitamin C and the phytochemical lycopene. The fruits are commonly eaten raw in salads, served as a cooked vegetable, used as an ingredient of various prepared dishes, and pickled. Additionally, a large percentage of the world’s tomato crop is used for processing; products include canned tomatoes, tomato juice, ketchup, puree, paste, and “sun-dried” tomatoes or dehydrated pulp.\nPhysical description and cultivation\nTomato plants are generally much branched, spreading 60–180 cm (24–72 inches) and somewhat trailing when fruiting, but a few forms are compact and upright. Leaves are more or less hairy, strongly odorous, pinnately compound, and up to 45 cm (18 inches) long. The five-petaled flowers are yellow, 2 cm (0.8 inch) across, pendant, and clustered. Fruits are berries that vary in diameter from 1.5 to 7.5 cm (0.6 to 3 inches) or more. They are usually red, scarlet, or yellow, though green and purple varieties do exist, and they vary in shape from almost spherical to oval and elongate to pear-shaped. Each fruit contains at least two cells of small seeds surrounded by jellylike pulp.\nThe plant requires relatively warm weather and much sunlight; it is grown chiefly in hothouses in cooler climates. Tomatoes are usually staked, tied, or caged to keep the stems and fruits off the ground, and consistent watering is necessary to",
+            "chars": 8228,
+            "truncated": true,
+            "seconds": 0.43
+          },
+          {
+            "url": "https://www.britannica.com/topic/vegetable",
+            "title": "Vegetable | Description, Types, Farming, & Examples | Britannica",
+            "text": "Vegetable\nWhat is a vegetable?\nWhat is the nutritional value of vegetables?\nWhat parts of plants are eaten as vegetables?\nWhat are the main types of vegetables?\nVegetable, in the broadest sense, any kind of plant life or plant product, namely “vegetable matter”; in common, narrow usage, the term vegetable usually refers to the fresh edible portions of certain herbaceous plants—roots, stems, leaves, flowers, fruit, or seeds. These plant parts are either eaten fresh or prepared in a number of ways, usually as a savory, rather than sweet, dish.\nA brief treatment of vegetables and vegetable farming follows. For in-depth treatment of vegetable cultivation, see vegetable farming. For treatment of the nutrient composition and processing of vegetables, see vegetable processing.\nVirtually all of the more important vegetables were cultivated among the ancient civilizations of either the Old or the New World and have long been noted for their nutritional importance. Most fresh vegetables are low in calories and have a water content in excess of 70 percent, with only about 3.5 percent protein and less than 1 percent fat. Vegetables are good sources of minerals, especially calcium and iron, and vitamins, principally A and C. Nearly all vegetables are rich in dietary fibre and antioxidants.\nVegetables are usually classified on the basis of the part of the plant that is used for food. The root vegetables include beets, carrots, radishes, sweet potatoes, and turnips. Stem vegetables include asparagus and kohlrabi. Among the edible tubers, or underground stems, are potatoes. The leaf and leafstalk vegetables include brussels sprouts, cabbage, celery, lettuce, rhubarb, and spinach. Among the bulb vegetables are garlic, leeks, and onions. The head, or flower, vegetables include artichokes, broccoli, and cauliflower. The fruits commonly considered vegetables by virtue of their use include cucumbers, eggplant, okra, sweet corn, squash, peppers, and tomatoes. Seed vegetables are usually legumes, such as peas and beans.\nModern vegetable farming ranges from small-scale production for local sale to vast commercial operations utilizing the latest advances in automation and technology. In addition, vegetables can be grown conventionally or using organic farming methods. Most vegetables are planted by seeding in the fields where they are to be grown, but occasionally they are germinated in a nursery or greenhouse and transplanted as seedlings to the field. During the growing season synthetic or organic herbicides, pesticides, and fungicides are commonly used to inhibit damage by weeds, insects, and diseases, respectively. Depending on the crop, harvesting operations are usually mechanized in well-developed countries, but the practice of harvesting by hand is still employed in some areas or is used in conjunction with machine operations. Another concern of the vegetable farmer is postharvest storage, which may require refrigerated facilities.\nVegetables may be washed, sorted, graded, cut, and packaged for sale as fresh products. Fresh vegetables are subject to quick aging and spoilage, but their storage life can be extended by such preservation processes as dehydration, canning, freezing, fermenting, or pickling.",
+            "chars": 3243,
+            "truncated": false,
+            "seconds": 0.41
+          },
+          {
+            "url": "https://www.britannica.com/plant/currant-tomato",
+            "title": "Currant tomato | fruit | Britannica",
+            "text": "currant tomato References currant tomato fruit Ask Anything Homework Help Written by The Information Architects of Encyclopaedia Britannica The Information Architects maintain a master list of the topics included in the corpus of Encyclopædia Britannica, and create and manage the relationships between them. The Information Architects of Encyclopaedia Britannica Britannica AI Ask Anything Learn about this topic in these articles: tomato / Physical description and cultivation The tiny currant tomato (S. pimpinellifolium) is a closely related species and has been used by breeders to hybridize several pest- and disease-resistant tomato varieties. Read More The tiny currant tomato (S. pimpinellifolium) is a closely related species and has been used by breeders to hybridize several pest- and disease-resistant tomato varieties. Read More",
+            "chars": 842,
+            "truncated": false,
+            "seconds": 0.31
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.britannica.com/topic/list-of-culinary-fruits-2151495",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.4
+          },
+          {
+            "url": "https://www.britannica.com/topic/list-of-vegetables-2157271",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.43
+          }
+        ],
+        "unused": [
+          "https://www.britannica.com/science/fruit-plant-reproductive-body"
+        ]
+      },
+      "answer": {
+        "text": "Both: a tomato is botanically a fruit, but it is considered a vegetable for nutritional purposes [1]. It qualifies as a fruit because it develops from a flower’s ovary and contains seeds [2].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+            "quote": "Tomatoes are fruits that are considered vegetables by nutritionists.",
+            "verified": true
+          },
+          {
+            "source": 2,
+            "url": "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+            "quote": "Botanically, tomatoes, peppers, pumpkins, and cucumbers are classified as fruits because they are the ripened ovaries of flowering plants that contain seeds.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "sufficient",
+        "missing": "",
+        "suggested_queries": [],
+        "reason": "The cited sources support both the botanical classification and the culinary or nutritional use of “vegetable,” and the answer addresses both parts of the question.",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 5.1,
+          "llm_calls": 2,
+          "input_tokens": 5247,
+          "output_tokens": 84,
+          "searches": 1,
+          "cost_usd": 0.004065
+        },
+        "fetch": {
+          "seconds": 0.5,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 3.8,
+          "llm_calls": 1,
+          "input_tokens": 7408,
+          "output_tokens": 123,
+          "searches": 0,
+          "cost_usd": 0.00802
+        },
+        "critic": {
+          "seconds": 1.9,
+          "llm_calls": 1,
+          "input_tokens": 529,
+          "output_tokens": 53,
+          "searches": 0,
+          "cost_usd": 0.001588
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Both: a tomato is botanically a fruit, but it is considered a vegetable for nutritional purposes [1]. It qualifies as a fruit because it develops from a flower’s ovary and contains seeds [2].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+        "quote": "Tomatoes are fruits that are considered vegetables by nutritionists.",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+        "quote": "Botanically, tomatoes, peppers, pumpkins, and cucumbers are classified as fruits because they are the ripened ovaries of flowering plants that contain seeds.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+    "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+    "https://www.britannica.com/plant/tomato",
+    "https://www.britannica.com/topic/vegetable",
+    "https://www.britannica.com/plant/currant-tomato"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 13184,
+    "cached_input_tokens": 8576,
+    "output_tokens": 260,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.013674,
+    "summary": "~$0.01367 (13,184 in / 260 out tokens, 4 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.1,
+    "fetch": 0.5,
+    "answer": 3.8,
+    "critic": 1.9,
+    "total": 11.4
+  },
+  "stages": {
+    "search": {
+      "seconds": 5.1,
+      "llm_calls": 2,
+      "input_tokens": 5247,
+      "output_tokens": 84,
+      "searches": 1,
+      "cost_usd": 0.004065
+    },
+    "fetch": {
+      "seconds": 0.5,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 3.8,
+      "llm_calls": 1,
+      "input_tokens": 7408,
+      "output_tokens": 123,
+      "searches": 0,
+      "cost_usd": 0.00802
+    },
+    "critic": {
+      "seconds": 1.9,
+      "llm_calls": 1,
+      "input_tokens": 529,
+      "output_tokens": 53,
+      "searches": 0,
+      "cost_usd": 0.001588
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site:britannica.com tomato fruit vegetable botanical culinary"
+    ],
+    "urls_fetched": [
+      "https://www.britannica.com/story/is-a-tomato-a-fruit-or-a-vegetable",
+      "https://www.britannica.com/plant/Why-are-tomatoes-peppers-pumpkins-and-cucumbers-botanically-fruits",
+      "https://www.britannica.com/plant/tomato",
+      "https://www.britannica.com/topic/vegetable",
+      "https://www.britannica.com/plant/currant-tomato"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.britannica.com/topic/list-of-culinary-fruits-2151495",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.britannica.com/topic/list-of-vegetables-2157271",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [
+      "sufficient"
+    ],
+    "answer": "Both: a tomato is botanically a fruit, but it is considered a vegetable for nutritional purposes [1]. It qualifies as a fruit because it develops from a flower’s ovary and contains seeds [2].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.013674,
+    "total_seconds": 11.4
+  }
+}

@@ -90,11 +90,27 @@ class SearchAgentOutput:
 
 
 @dataclass
+class Critique:
+    """The critic agent's review of a draft answer."""
+    verdict: str                          # "sufficient" | "insufficient"
+    missing: str = ""                     # what the draft lacks (guides the next search round)
+    suggested_queries: list[str] = field(default_factory=list)
+    reason: str = ""
+    parse_ok: bool = True
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
 class Round:
-    """One search -> fetch pass. Stage 7's critic may add more rounds."""
+    """One search -> fetch -> answer (-> critic) pass. The critic may trigger another round."""
     number: int
     search: SearchAgentOutput
     fetch: FetchAgentOutput
+    answer: Answer | None = None          # draft written from all pages gathered so far
+    critique: Critique | None = None      # None if the critic didn't run (last round, or no pages)
+    usage: dict = field(default_factory=dict)   # per agent, for this round
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -110,6 +126,7 @@ class RunResult:
     meta: dict = field(default_factory=dict)          # e.g. {"batch": ..., "qid": ...} for eval runs
     rounds: list[Round] = field(default_factory=list)
     answer: Answer | None = None
+    answer_sources: list[str] = field(default_factory=list)   # URLs of sources [1]..[n] the final answer saw
     usage: dict = field(default_factory=dict)        # Budget.to_dict()
     seconds: dict = field(default_factory=dict)      # time per stage
     stages: dict = field(default_factory=dict)       # per agent: llm_calls, tokens, searches, cost_usd, seconds

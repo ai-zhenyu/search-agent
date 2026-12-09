@@ -1,0 +1,479 @@
+{
+  "run_id": "20261209-153949-4860bb",
+  "started_at": "2026-12-09T15:39:49",
+  "question": "Who was the president of the United States when the Hubble Space Telescope was launched?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q09"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+          "site:whitehouse.gov George H. W. Bush 1989 1993 president"
+        ],
+        "candidates": [
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 2,
+            "title": "The 1990s: International Flair and Understanding the Solar System",
+            "url": "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+            "snippet": "NASA's first Great Observatory, the Hubble Space Telescope, was processed at Kennedy and launched April 24, 1990, aboard shuttle Discovery.",
+            "date": null
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 1,
+            "title": "George H.W. Bush",
+            "url": "https://www.whitehouse.gov/presidents/george-h-w-bush/",
+            "snippet": "Elected to the White House in 1988, President Bush managed the successful end of the Cold War, the reunification of Germany, and victory in the first Gulf War.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 1,
+            "title": "Hubble Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+            "snippet": "Space Shuttle Discovery successfully launched Hubble on April 24, 1990, as part of the STS-31 mission. NASA had spent approximately $4.7 billion",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 3,
+            "title": "Not Yet Imagined: A Study of Hubble Space Telescope Operations",
+            "url": "https://www.nasa.gov/wp-content/uploads/2020/12/not_yet_imagined_tagged.pdf",
+            "snippet": "Christopher Gainor's Not Yet Imagined documents the history of NASA's Hubble. Space Telescope (HST) from launch in 1990 through 2020. ... Tuesday, 24 April 1990.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 4,
+            "title": "Hubble Space Telescope",
+            "url": "http://www.spacetoday.org/DeepSpace/Telescopes/GreatObservatories/Hubble/Hubble.html",
+            "snippet": "Hubble Space Telescope was launched in 1990 as the first in the series. Hubble observes in visible light, but also has an infrared camera and a spectrometer.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 5,
+            "title": "Blasts From the Past: This day in history — April 25",
+            "url": "https://www.jsonline.com/story/life/green-sheet/2016/04/25/blasts-from-the-past-this-day-in-history-april-25/84959548/",
+            "snippet": "On April 25, 1990, the Hubble Space Telescope was deployed in orbit from the space shuttle Discovery. President George W. Bush ordered a ...",
+            "date": "Apr 25, 2016"
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 6,
+            "title": "Space Exploration Initiative (SEI)",
+            "url": "https://www.nasa.gov/history/sei/",
+            "snippet": "On July 20, 1989, President George H. W. Bush announced plans for the Space Exploration Initiative (SEI). On the 20th anniversary of the Apollo ...",
+            "date": "Oct 17, 2024"
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 7,
+            "title": "Timeline - Key dates in U.S. space shuttle program",
+            "url": "https://www.reuters.com/article/world/timeline-key-dates-in-us-space-shuttle-program-idUSTRE76K1K8/",
+            "snippet": "April 24, 1990 - After years of delay, the Hubble Space Telescope is carried into orbit aboard shuttle Discovery. Two months later, NASA finds ...",
+            "date": "Jul 21, 2011"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 1,
+            "title": "Hubble Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+            "snippet": "Space Shuttle Discovery successfully launched Hubble on April 24, 1990, as part of the STS-31 mission. NASA had spent approximately $4.7 billion",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 2,
+            "title": "The 1990s: International Flair and Understanding the Solar System",
+            "url": "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+            "snippet": "NASA's first Great Observatory, the Hubble Space Telescope, was processed at Kennedy and launched April 24, 1990, aboard shuttle Discovery.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 3,
+            "title": "Not Yet Imagined: A Study of Hubble Space Telescope Operations",
+            "url": "https://www.nasa.gov/wp-content/uploads/2020/12/not_yet_imagined_tagged.pdf",
+            "snippet": "Christopher Gainor's Not Yet Imagined documents the history of NASA's Hubble. Space Telescope (HST) from launch in 1990 through 2020. ... Tuesday, 24 April 1990.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 4,
+            "title": "Hubble Space Telescope",
+            "url": "http://www.spacetoday.org/DeepSpace/Telescopes/GreatObservatories/Hubble/Hubble.html",
+            "snippet": "Hubble Space Telescope was launched in 1990 as the first in the series. Hubble observes in visible light, but also has an infrared camera and a spectrometer.",
+            "date": null
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 5,
+            "title": "Blasts From the Past: This day in history — April 25",
+            "url": "https://www.jsonline.com/story/life/green-sheet/2016/04/25/blasts-from-the-past-this-day-in-history-april-25/84959548/",
+            "snippet": "On April 25, 1990, the Hubble Space Telescope was deployed in orbit from the space shuttle Discovery. President George W. Bush ordered a ...",
+            "date": "Apr 25, 2016"
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 6,
+            "title": "Space Exploration Initiative (SEI)",
+            "url": "https://www.nasa.gov/history/sei/",
+            "snippet": "On July 20, 1989, President George H. W. Bush announced plans for the Space Exploration Initiative (SEI). On the 20th anniversary of the Apollo ...",
+            "date": "Oct 17, 2024"
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 7,
+            "title": "Timeline - Key dates in U.S. space shuttle program",
+            "url": "https://www.reuters.com/article/world/timeline-key-dates-in-us-space-shuttle-program-idUSTRE76K1K8/",
+            "snippet": "April 24, 1990 - After years of delay, the Hubble Space Telescope is carried into orbit aboard shuttle Discovery. Two months later, NASA finds ...",
+            "date": "Jul 21, 2011"
+          },
+          {
+            "query": "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+            "rank": 8,
+            "title": "Hubble Space Telescope: 1990-2007",
+            "url": "https://www.wired.com/2004/02/hubble-space-telescope-1990-2007/",
+            "snippet": "Conceived in 1962 and completed in 1985, Hubble did not see the light of distant stars until 1990, due to delays caused by another shuttle ...",
+            "date": "Feb 11, 2004"
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 1,
+            "title": "George H.W. Bush",
+            "url": "https://www.whitehouse.gov/presidents/george-h-w-bush/",
+            "snippet": "Elected to the White House in 1988, President Bush managed the successful end of the Cold War, the reunification of Germany, and victory in the first Gulf War.",
+            "date": null
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 2,
+            "title": "2026-Economic-Report-of-the-President.pdf",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/2026-Economic-Report-of-the-President.pdf",
+            "snippet": "Susan Dudley served as President George W. Bush's Administrator of the Office of Information and Regulatory Affairs. 1983 1988 1993 1998 2003 ...",
+            "date": "Apr 13, 2026"
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 3,
+            "title": "ONDCP-RFI-2021-07-07-Public-Comments. ...",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2025/03/ONDCP-RFI-2021-07-07-Public-Comments.pdf",
+            "snippet": "A review of media from June 1991 through June 1992 underscores … the public debate against George Bush.",
+            "date": "Jul 7, 2021"
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 4,
+            "title": "It should be noted that some federal agencies, particularly DOI, have NOI ...",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2017/11/CEQ-FY2018-150-Prod6_2020.12.23-update_Redacted-optimized_Part3.pdf",
+            "snippet": "Improving and streamlining the NEPA process is an important element of the Trump administration's regulatory reform agenda as mandated in EO 13807.",
+            "date": null
+          },
+          {
+            "query": "site:whitehouse.gov George H. W. Bush 1989 1993 president",
+            "rank": 5,
+            "title": "FW: CEQ's agenda",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2017/11/CEQ-FY2018-150-Prod6_2020.12.23-update_Redacted-optimized_Part1.pdf",
+            "snippet": "Abstract: On August 15, 2017, President Trump issued Executive Order 13807, titled Establishing. Discipline and Accountability in the Environment Review and ...",
+            "date": null
+          }
+        ],
+        "notes": "NASA confirms Hubble launched on April 24, 1990, and the White House page identifies George H. W. Bush as president.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA\"}",
+            "result_preview": "[R1] Hubble Space Telescope | en.wikipedia.org\n     Space Shuttle Discovery successfully launched Hubble on April 24, 1990, as part of the STS-31 mission. NASA had spent approximately $4.7 billion\n[R2"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.whitehouse.gov George H. W. Bush 1989 1993 president\"}",
+            "result_preview": "[R9] George H.W. Bush | whitehouse.gov\n     Elected to the White House in 1988, President Bush managed the successful end of the Cold War, the reunification of Germany, and victory in the first Gulf W"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+            "title": "The 1990s: International Flair and Understanding the Solar System - NASA",
+            "text": "Part 5 in Kennedy Space Center’s History series\nIn the 1990s, the number of space shuttle missions doubled that of the ’80s, enabling everyday wonder, rather than rare scientific study.\nThe shuttle program was in full-swing and proved to be Earth’s bridge to space, serving the U.S., Russia and our other international partners.\nThroughout the ’90s, the agency enhanced our knowledge of the world around us through the first three of four Great Observatories, proved that humans could handle long-duration spaceflight through the Shuttle-Mir Program, began to assemble the International Space Station and launched additional planetary missions, allowing us to explore further.\n“During the mid-shuttle program, we had a well-oiled machine with a clearly defined mission, and it was our job to keep it flying safely,” said Jay Honeycutt, Kennedy’s center director from January 1995 to March 1997. “When people look back at that time, I hope they see an era of high performance in a challenging environment, safely executed by a motivated workforce who really enjoyed doing what they were doing.”\nNASA’s first Great Observatory, the Hubble Space Telescope, was processed at Kennedy and launched April 24, 1990, aboard shuttle Discovery. Hubble has been attributed with expanding our understanding of star birth and death, and has transitioned black holes from scientific theory to fact. Since Hubble launched, it has gone through numerous maintenance and servicing missions, including the replacement of its optic lens.\nThe Compton Gamma Ray Observatory, a 17-ton satellite, was the heaviest payload to have flown in space at the time of its launch April 5, 1991, aboard shuttle Atlantis. This mission collected data on high-radiation sources called gamma rays, characterized by their extremely high energies.\nThe third was the Chandra X-ray Observatory, launched into a high Earth orbit aboard shuttle Columbia on July 23, 1999. Chandra was designed to study black holes, supernovas and dark matter in greater detail than previously possible to increase our understanding of the origin, evolution and destiny of the universe.\nIt wasn’t until the ’90s that the space shuttle was used for the primary mission for which it was designed, the assembly and outfitting of a space station.\nThe construction of Kennedy’s Space Station Processing Facility, or SSPF, began in April 1991. One of the special attributes of the facility was the ability to perform multi-element integrated testing, saving the agency billions of dollars that would have been spent transporting hardware.\nOn June 17, 1992, U.S. President George H.W. Bush and Russian President Boris Yeltsin signed an agreement allowing the U.S. to use the Russian space station, Mir, to enhance our knowledge of long-duration missions. The agreement, which became known as the Shuttle-Mir Program, was later expanded to include 10 shuttle flights to Mir with extended stays on the station by U.S. astronauts.\nIn fall 1994, the Russian-built Mir-2 Docking Module was the first flight hardware to be processed through the SSPF.\nDuring the three-year program, the shuttle docked with Mir nine times. It was a good precursor to the assembly of the International Space Station because it introduced NASA astronauts to living and working in space on long-duration missions.\nThe first U.S.-built piece of hardware to be processed through the facility was the Unity module in June 1997. Since then, all payloads sent to the station aboard the space shuttle were processed in the SSPF.\nBy the end of the ’90s, a Russian Proton rocket and two shuttle missions assembled the core of the space station and outfitted it with necessary supplies. The first station assembly mission began Nov. 20, 1998, with the launch of the Zarya control module atop a Russian rocket. Zarya provided the station battery power and fuel storage. The launch of shuttle Endeavour followed Dec. 4 to deliver the Unity node. The STS-88 crew captured Zarya and mated it with Unity, and the new station emerged.\nShuttle Discovery launched May 27, 1999, with the STS-96 crew to deliver and outfit the fledgling station with the logistics and supplies necessary to give the international research laboratory a strong beginning.\nAlthough the Space Shuttle Program and the International Space Station were the primary focus of human spaceflight at Kennedy, two important planetary missions were launched on expendable launch vehicles from neighboring Cape Canaveral Air Force Station. The Mars Pathfinder with the Sojourner micro-rover launched Dec. 2, 1996, arriving on the Martian surface July 4, 1997. Sojourner, the first rover to explore the surface of the Red Planet, lasted 12 times its life expectancy of seven days and returned 550 images of the surrounding area.\nCassini, a joint venture between NASA, the European Space Agency, or ESA, and the Italian Space Agency, advanced our knowledge of Saturn, its rings, moons and magnetic environment. Cassini launched Oct. 15, 1997, on a seven-year journey to the ringed planet. One of the primary targets was Titan, Saturn’s largest moon. A probe provided by ESA descended to Titan’s surface to directly sample the atmosphere and provide the first view of its surface.\nThe Launch Services Program, originally known as Unmanned Launch Operations and then Expendable Launch Vehicle Operations, became an official program at Kennedy in October 1998. The program took the separate and distinct work of three NASA centers and combined it under one cohesive organization that serves the agency by procuring, managing and launching awe-inspiring scientific missions.\nThe ’90s were a very dynamic time at Kennedy. Three center directors saw Kennedy through numerous programs of national and international importance. Though the Kennedy team had a variety of missions and focuses, one theme was constant: Each of the center directors proudly proclaim that Kennedy had and still has the best team around.\n“Despite the challenging environment, the Ke",
+            "chars": 6321,
+            "truncated": true,
+            "seconds": 0.89
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+            "title": "Hubble Space Telescope - Wikipedia",
+            "text": "Hubble Space Telescope\n| Hubble Space Telescope |  | \n|---|---|\n| Mission type | Astronomy | \n|---|---|\n| Operator | STScI | \n| COSPAR ID | 1990-037B | \n| SATCAT no. | 20580 | \n| Website | science.nasa.gov/mission/hubble | \n| Mission duration | 36 years, 7 months, 14 days (ongoing)[1] | \n| Spacecraft properties |  | \n| Manufacturer |  | \n| Launch mass | 11,110 kg (24,490 lb)[2] | \n| Dimensions | 13.2 m × 4.2 m (43 ft × 14 ft)[2] | \n| Power | 2800 W | \n| Start of mission |  | \n| Launch date | April 24, 1990, 12:33:51 UTC[3] | \n| Rocket | Space Shuttle Discovery (STS-31) | \n| Launch site | Kennedy, LC-39B | \n| Contractor | Rockwell International | \n| Deployment date | April 25, 1990[2] | \n| Entered service | May 20, 1990[2] | \n| End of mission |  | \n| Decay date | 2030s (estimated)[4] | \n| Orbital parameters |  | \n| Reference system | Geocentric orbit[5] | \n| Regime | Low Earth orbit | \n| Eccentricity | approx. 0.0002 | \n| Periapsis altitude | 470.0 km (292.0 mi) (as of 2026[update]) | \n| Apoapsis altitude | 475.0 km (295.2 mi) (as of 2026[update]) | \n| Inclination | 28.47° | \n| Period | 94.0 minutes | \n| Main telescope |  | \n| Type | Ritchey–Chrétien reflector | \n| Diameter | 2.4 m (7 ft 10 in)[6] | \n| Focal length | 57.6 m (189 ft)[6] | \n| Focal ratio | f/24 | \n| Collecting area | 4.0 m2 (43 sq ft)[7] | \n| Wavelengths |  | \n| Large Strategic Science Missions Astrophysics Division |  | \n| Instruments |  | \n|---|---|\n| NICMOS | Near Infrared Camera and Multi-Object Spectrometer | \n| ACS | Advanced Camera for Surveys | \n| WFC3 | Wide Field Camera 3 | \n| COS | Cosmic Origins Spectrograph | \n| STIS | Space Telescope Imaging Spectrograph | \n| FGS | Fine Guidance Sensor | \nThe Hubble Space Telescope (HST or Hubble) is a space telescope that was launched into low Earth orbit in 1990 on STS-31 and remains in operation. It is regarded as one of the largest and most versatile space telescopes, renowned as a vital research tool and as a public relations boon for astronomy. The Hubble Space Telescope is named after astronomer Edwin Hubble and is one of NASA's Great Observatories. The Space Telescope Science Institute (STScI) selects Hubble's targets and processes the resulting data, while the Goddard Space Flight Center (GSFC) controls the spacecraft.[8]\nHubble features a 2.4 m (7 ft 10 in) mirror, and its five main instruments observe in the ultraviolet, visible, and near-infrared regions of the electromagnetic spectrum. Hubble's orbit outside the distortion of Earth's atmosphere allows it to capture extremely high-resolution images with substantially lower background light than ground-based telescopes. It has recorded some of the most detailed visible light images, such as the Gigapixels of Andromeda, which allows a view into deep space. Many Hubble observations have led to breakthroughs in astrophysics, such as determining the rate of expansion of the universe. The Hubble Space Telescope was funded and built in the 1970s by NASA with contributions from the European Space Agency. Its intended launch was in 1983, but the project was beset by technical delays, budget problems, and the 1986 Challenger disaster.\nHubble was launched on STS-31 in 1990, but its main mirror had been ground incorrectly, resulting in spherical aberration that compromised the telescope's capabilities. The optics were corrected to their intended quality by a servicing mission, STS-61, in 1993. Hubble is the only telescope designed to be maintained in space by astronauts. Five Space Shuttle missions repaired, upgraded, and replaced systems on the telescope, including all five of the main instruments. The fifth mission was initially canceled on safety grounds following the Columbia disaster (2003), but after NASA administrator Michael D. Griffin approved it, the servicing mission was completed in 2009. Hubble completed 30 years of operation in April 2020[1] and is predicted to last until 2030 to 2040.[4] NASA issued a Request for Information on October 29, 2026[9][10] - \"to verify reasonableness and feasibility\" for extending the scientific life of HST until its proposed replacement, Habitable Worlds Observatory (HWO) is possibly operational in the 2040s.[11]\nHubble is the visible light telescope in NASA's Great Observatories program; other parts of the spectrum are covered by the Compton Gamma Ray Observatory, the Chandra X-ray Observatory, and the Spitzer Space Telescope (which covers the infrared bands).[12] The mid-IR-to-visible band successors to the Hubble telescope are the James Webb Space Telescope (JWST), which was launched on December 25, 2021, and the Nancy Grace Roman Space Telescope which was launched on August 30, 2026.[13][14][15][16]\nConcept, design and aim\n[edit]\nProposals and precursors\n[edit]\nIn 1923, Hermann Oberth, considered a father of modern rocketry along with Robert H. Goddard and Konstantin Tsiolkovsky, published Die Rakete zu den Planetenräumen (\"The Rocket into Planetary Space\"), which mentioned how a telescope could be propelled into Earth orbit by a rocket.[17]\nThe history of the Hubble Space Telescope can be traced to 1946, to astronomer Lyman Spitzer's paper \"Astronomical advantages of an extraterrestrial observatory\".[18] In it, he discussed the two main advantages that a space-based observatory would have over ground-based telescopes. First, the angular resolution (the smallest separation at which objects can be clearly distinguished) would be limited only by diffraction, rather than by the turbulence in the atmosphere, which causes stars to twinkle, known to astronomers as seeing. At that time ground-based telescopes were limited to resolutions of 0.5–1.0 arcseconds, compared to a theoretical diffraction-limited resolution of about 0.05 arcsec for an optical telescope with a mirror 2.5 m (8 ft 2 in) in diameter. Second, a space-based telescope could observe infrared and ultraviolet light, which are strongly absorbed by the atmosphere of Earth.[18]\nSpitzer devoted much of his career to pushing ",
+            "chars": 148264,
+            "truncated": true,
+            "seconds": 1.23
+          },
+          {
+            "url": "http://www.spacetoday.org/DeepSpace/Telescopes/GreatObservatories/Hubble/Hubble.html",
+            "title": "Hubble Space Telescope",
+            "text": "| Hubble Space Telescope |  |  |  |  |  |  | \n| The first of NASA's Great Observatories for Space Astrophysics |  |  |  |  |  |  | \n| Hubble | Repairs | Science | History | Spectrum | Resources | Great Observatories | \n\"Not since Galileo turned his telescope toward the heavens in 1610 has any event so changed our understanding of the Universe as the deployment of the Hubble Space Telescope.\" – NASA\nAmerica's historic science icon is saved to explore another day...\nHubble Space Telescope is Repaired \nThe Beauty of Hubble » Hubble Is Not Alone »\nUPDATES: \nMay 2009 – Hubble is repaired! Space shuttle Atlantis and a crew of seven flew up to repair the Hubble Space Telescope, orbiting 350 miles above Earth. Their departure was May 11 and their return was May 24. The shuttle mission was unique in that not only was Atlantis ready to fly, but another shuttle was on the launch pad ready to rush to the rescue in case Atlantis suffered severe launch damage that might prevent a safe re-entry. No such damage occurred so the emergency second flight was not needed. As planned, Atlantis did not travel to the International Space Station. The extra precaution was a result of shuttle Columbia being destroyed and its seven astronauts killed during re-entry in 2003. During this mission, the astronauts took five spacewalks on consecutive days that left the telescope upgraded and ready to send back even more spectacular images than before well into the next decade. The STS-125 crew left the telescope to dazzle the world for years to come, with more scientific discoveries and stunning images possible because of its improved view that stretches from our Solar System to the edge of the Universe.\nThe 2009 upgrades included repair and replacement on these instruments and pieces of equipment:\n- Hubble's new panchromatic camera – Wide Field Camera 3 – allows astronomers to better observe galaxy evolution, dark matter and dark energy.\n- The Cosmic Origins Spectrograph is the most sensitive spectrograph ever flown on Hubble. The new instrument peers further into the Universe than ever before in the near and far ultraviolet ranges.\n- The Advanced Camera for Surveys was repaired. It is one of Hubble's primary cameras, which had stopped working back in 2007. It has been responsible for some of the most famous images from Hubble.\n- The Space Telescope Imaging Spectrograph has been inoperable after 2004. The now repaired instrument reveals information about planets, comets, stars and galaxies.\n- The Science Instrument Command and Data Handling System had failed in September 2008 and was replaced. The new unit allows full functioning for sending information and receiving commands.\n- The Fine Guidance Sensor 2 was replaced. It is one of three sensors that help point and lock the telescope on targets.\n- The Rate Sensor Units are six new gyroscopes that work with the Fine Guidance Sensors to precisely point the telescope.\n- The Battery Module Units were replaced. They power Hubble when the solar arrays are out of the Sun's reach.\nMay 2008 – Space shuttle Atlantis and a crew of seven will fly up to repair the Hubble Space Telescope, orbiting 350 miles above Earth, at the end of September or early October 2008. The shuttle mission will be unique in that not only must Atlantis be ready, but another shuttle must be on the launch pad ready to rush to the rescue in case Atlantis suffers severe launch damage that might prevent a safe re-entry. Unlike other shuttle crews, which travel to the International Space Station, the astronauts on the Hubble mission would have nowhere to seek shelter in the event of a gaping hole in their ship's thermal shield. In the case of a rescue, the Hubble astronauts would put on spacesuits and float out of their ship and into the other shuttle. The extra caution is a result of shuttle Columbia being destroyed and its seven astronauts killed during re-entry in 2003 because of a hole in the shuttle's left wing caused by chunk of fuel-tank foam insulation that broke off during liftoff. Meanwhile, NASA hopes to complete construction of the space station and retire the American shuttle fleet in 2010.\nNovember 2006 – Administrator Michael D. Griffin announced NASA will send astronauts in a space shuttle in Spring 2008 to repair the Hubble Space Telescope, which needs replacement batteries and gyroscopes to keep on working. The telescope has been stumbling along on just two of its original six gyroscopes that point and stabilize the satellite. One of its main instruments, a spectrograph, broke down in 2004. The Earth satellite's main camera stopped working for a time in Fall 2006. Of course, Hubble has been up there, working in Earth orbit since it was launched in 1990. The space shuttle fleet is to be retired in 2010 to be replaced by 2014 by a different kind of human transport known as the Crew Exploration Vehicle. After repairs in 2008, the Hubble Space Telescope should work until at least 2013 and remain in orbit until at least 2021.\nJune 2006 – The main camera aboard the Hubble Space Telescope – known as the Advanced Camera for Surveys – stopped working in June 2006. The camera is a third-generation instrument installed in the orbiting observatory satellite by a shuttle Columbia maintenance crew in 2002. The camera actually is three electronic cameras and a set of filters and dispersers detecting light across a range from ultraviolet to near infrared. Hubble also needs replacement batteries and gyroscopes to keep it working. Hubble was launched to Earth orbit in 1990.\nApril 2005 – NASA Administrator Michael D. Griffin asked engineers at Goddard Space Flight Center to begin preparations for another servicing mission to Hubble after he promised to reassess the fate of the servicing mission based on the success of the next one or two shuttle missions. Hubble servicing mission preparations would have to begin immediately to keep the possibility of a mission alive. If it were approved, a flight then could take ",
+            "chars": 19899,
+            "truncated": true,
+            "seconds": 0.69
+          },
+          {
+            "url": "https://www.nasa.gov/history/sei/",
+            "title": "Space Exploration Initiative - NASA",
+            "text": "NASA History Resource\nSpace Exploration Initiative (SEI)\nOn the 20th anniversary of the Apollo 11 mission landing on the Moon, July 20, 1989, George H.W. Bush called for construction of the Space Station Freedom, sending humans back to the Moon, and ultimately sending astronauts to Mars. This plan was known as the Space Exploration Initiative.\nSummary\nBy Steve Dick, Former NASA Chief Historian\nOn July 20, 1989, President George H. W. Bush announced plans for the Space Exploration Initiative (SEI). On the 20th anniversary of the Apollo 11 lunar landing mission, Bush delivered a speech on the steps of the Smithsonian’s National Air and Space Museum calling for construction of the Space Station Freedom, sending humans back to the Moon, and ultimately sending astronauts to Mars. In announcing his plans Bush specifically invoked history and exploration: “From the voyages of Columbus—to the Oregon Trail—to the journey to the Moon itself—history proves that we have never lost by pressing the limits of our frontiers.” He noted that in 1961 it took a crisis to accelerate the civilian space program, and that he was acting in 1989 not impelled by crisis but to seize an opportunity in the best tradition of American history. He proposed not a 10-year Apollo-style plan, but a long-range continuing commitment based on the three above elements, ending with “a journey into tomorrow—a journey to another planet—a manned mission to Mars.” The President noted it was humanity’s destiny to explore, and America’s destiny to lead. He ended by asking Vice President Quayle to lead the National Space Council in determining what was needed to carry out these missions in terms of money, manpower and technology.\nFollowing this announcement, NASA Administrator Richard Truly initiated a study of the options to achieve the President’s goals, headed by Johnson Space Center Director Aaron Cohen. On November 29, 1989, Truly briefed the National Space Council’s Blue Ribbon Panel on the resulting “90-Day Study.” The study estimated SEI’s long-term cost at approximately 500 billion dollars, a truly staggering figure, even spread over 20 to 30 years. The Vice President asked the National Academy of Sciences to assess the scope and content of the NASA study, as well as alternative approaches and technology issues. Although the Academy largely concurred with the NASA study, White House and Congressional reaction to the NASA plan was hostile, primarily due to the cost estimate. NASA was repeatedly rebuffed in its efforts to gain Congressional support for the plan. President Bush sought international partners, but the program was too expensive even for an international endeavor.\nIn August 1990, President Bush established a Committee, headed by Norm Augustine, to make recommendations for the space program. Among the recommendations in the Augustine report, released on December 17, 1990, was that NASA should focus on space and Earth science, while transitioning human exploration to a “go-as-you-pay” strategy. The President ordered NASA to implement these recommendations. Dan Goldin was brought in as the new NASA Administrator, and during his tenure near-term human exploration beyond Earth orbit was abandoned, and the “faster, better, cheaper” strategy was applied to space science robotic exploration. As a result the Clinton Administration’s 1996 National Space Policy officially removed human exploration from the national agenda.\nDocuments\nDocuments in Space Policy History\nThis collection of key documents directing U.S. space policy spans the birth of NASA with the National Aeronautics and Space Act of 1958 through recent Presidential Space Directives.\nSee the Collection",
+            "chars": 3691,
+            "truncated": false,
+            "seconds": 0.89
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.whitehouse.gov/presidents/george-h-w-bush/",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.69
+          },
+          {
+            "url": "https://www.nasa.gov/wp-content/uploads/2020/12/not_yet_imagined_tagged.pdf",
+            "error": "PDF not supported",
+            "seconds": 0.26
+          },
+          {
+            "url": "https://www.jsonline.com/story/life/green-sheet/2016/04/25/blasts-from-the-past-this-day-in-history-april-25/84959548/",
+            "error": "HTTP 402",
+            "seconds": 0.05
+          },
+          {
+            "url": "https://www.reuters.com/article/world/timeline-key-dates-in-us-space-shuttle-program-idUSTRE76K1K8/",
+            "error": "HTTP 401",
+            "seconds": 0.09
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "George H. W. Bush was president when the Hubble Space Telescope launched on April 24, 1990 [1][4].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+            "quote": "NASA’s first Great Observatory, the Hubble Space Telescope, was processed at Kennedy and launched April 24, 1990, aboard shuttle Discovery.",
+            "verified": true
+          },
+          {
+            "source": 4,
+            "url": "https://www.nasa.gov/history/sei/",
+            "quote": "On July 20, 1989, President George H. W. Bush announced plans for the Space Exploration Initiative (SEI).",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 7.8,
+          "llm_calls": 3,
+          "input_tokens": 6403,
+          "output_tokens": 117,
+          "searches": 2,
+          "cost_usd": 0.00795
+        },
+        "fetch": {
+          "seconds": 1.2,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 4.0,
+          "llm_calls": 1,
+          "input_tokens": 9493,
+          "output_tokens": 122,
+          "searches": 0,
+          "cost_usd": 0.01218
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "George H. W. Bush was president when the Hubble Space Telescope launched on April 24, 1990 [1][4].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+        "quote": "NASA’s first Great Observatory, the Hubble Space Telescope, was processed at Kennedy and launched April 24, 1990, aboard shuttle Discovery.",
+        "verified": true
+      },
+      {
+        "source": 4,
+        "url": "https://www.nasa.gov/history/sei/",
+        "quote": "On July 20, 1989, President George H. W. Bush announced plans for the Space Exploration Initiative (SEI).",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+    "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "http://www.spacetoday.org/DeepSpace/Telescopes/GreatObservatories/Hubble/Hubble.html",
+    "https://www.nasa.gov/history/sei/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 15896,
+    "cached_input_tokens": 8448,
+    "output_tokens": 239,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 4,
+    "cost_usd": 0.020131,
+    "summary": "~$0.02013 (15,896 in / 239 out tokens, 4 LLM calls, 2 searches, 4 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 7.8,
+    "fetch": 1.2,
+    "answer": 4.0,
+    "total": 13.1
+  },
+  "stages": {
+    "search": {
+      "seconds": 7.8,
+      "llm_calls": 3,
+      "input_tokens": 6403,
+      "output_tokens": 117,
+      "searches": 2,
+      "cost_usd": 0.00795
+    },
+    "fetch": {
+      "seconds": 1.2,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 4.0,
+      "llm_calls": 1,
+      "input_tokens": 9493,
+      "output_tokens": 122,
+      "searches": 0,
+      "cost_usd": 0.01218
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Hubble Space Telescope launched date April 24 1990 president George H. W. Bush NASA",
+      "site:whitehouse.gov George H. W. Bush 1989 1993 president"
+    ],
+    "urls_fetched": [
+      "https://www.nasa.gov/history/the-1990s-international-flair-and-understanding-the-solar-system/",
+      "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+      "http://www.spacetoday.org/DeepSpace/Telescopes/GreatObservatories/Hubble/Hubble.html",
+      "https://www.nasa.gov/history/sei/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.whitehouse.gov/presidents/george-h-w-bush/",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/2020/12/not_yet_imagined_tagged.pdf",
+        "error": "PDF not supported"
+      },
+      {
+        "url": "https://www.jsonline.com/story/life/green-sheet/2016/04/25/blasts-from-the-past-this-day-in-history-april-25/84959548/",
+        "error": "HTTP 402"
+      },
+      {
+        "url": "https://www.reuters.com/article/world/timeline-key-dates-in-us-space-shuttle-program-idUSTRE76K1K8/",
+        "error": "HTTP 401"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "George H. W. Bush was president when the Hubble Space Telescope launched on April 24, 1990 [1][4].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.020131,
+    "total_seconds": 13.1
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "run_id": "20261209-153835-ef05f3",
+  "started_at": "2026-12-09T15:38:35",
+  "question": "What is the official height of Mount Everest in metres according to the 2020 China-Nepal survey?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q01"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+          "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement"
+        ],
+        "candidates": [
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 3,
+            "title": "Nepal's Foreign Affairs",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Annual-Report-2078-Final-A_gh6tjas.pdf",
+            "snippet": "Presidents of Nepal and China exchanged messages of congratulations on the occasion of joint announcement of 8848.86 meters as new height of Mt. Sagarmatha ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 2,
+            "title": "Mountaineering in Nepal_Fact & Figures_2023_Latest 3_Final.indd",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Facts%202025%20Final_jktttlf.pdf",
+            "snippet": "Sagarmatha (Mt. Everest) 8848.86 m. becoming the first Nepali woman to do so.",
+            "date": null
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 4,
+            "title": "China and Nepal finally agree on Mount Everest's height after years of ...",
+            "url": "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+            "snippet": "The world's highest peak, which sits at Nepal's border with Tibet in the Himalayas, stands at 8848.86 meters (about 29032 feet), officials ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 1,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "After years of surveys and calculations, the countries said Tuesday that the world's highest peak now stands about 29032 feet above sea ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 6,
+            "title": "Mt. Everest is even higher than past measurements, say China, Nepal",
+            "url": "https://www.nxsmediawire.com/news/mt-everest-is-even-higher-than-past-measurements-say-china-nepal/",
+            "snippet": "The new height of the world's highest peak is 8,848.86 meters (29,031.7 feet), which is slightly more than Nepal's previous measurement and ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 8,
+            "title": "Nepal-China announced : Sagarmath's (Mount Everest) new ...",
+            "url": "https://nepalforeignaffairs.com/nepal-china-announced-sagarmaths-mount-everest-new-height-is-8848-86-metres/",
+            "snippet": "“Their finding of 29,035 feet [8,850 metres], plus-minus 6.5 feet [2 metres] more than the accepted height, was accepted by the American society ...",
+            "date": "Dec 9, 2020"
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 1,
+            "title": "MOUNTAINEERING IN NEPAL",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/MOUNTAINEERING%20IN%20NEPAL_Fact%20&%20figure%202026_x1d8iqn.pdf",
+            "snippet": "At the heart of this Himalayan landscape stands Mount Everest (Sagarmatha), a symbol of courage, endurance, and human aspiration, as well as a source of ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 4,
+            "title": "Nepal Tourism Board | National Tourism Organization of Nepal",
+            "url": "https://ntb.gov.np/",
+            "snippet": "Discover Nepal's beauty and culture through the Nepal Tourism Board. Your complete resource for accommodation, events, activities, and vacation preparation.",
+            "date": null
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 1,
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ...",
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "snippet": "After years of surveys and calculations, the countries said Tuesday that the world's highest peak now stands about 29032 feet above sea ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 2,
+            "title": "Nepal & China jointly announces new official height of Mount Everest",
+            "url": "https://www.youtube.com/watch?v=PvF8FNtt62Q",
+            "snippet": "Nepal & China jointly announces the revised height of Mount ... The new official height of Mount Everest has been announced to be 8848.86metres.",
+            "date": null
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 3,
+            "title": "Recently, China and Nepal announced that Mount Everest is 86 ...",
+            "url": "https://www.facebook.com/TimesofIndia/posts/recently-china-and-nepal-announced-that-mount-everest-is-86-cm-taller-than-the-8/10159344825032139/",
+            "snippet": "Recently, China and Nepal announced that Mount Everest is 86 cm taller than the 8,848 m accepted globally so far. So, how is original height calculated ...",
+            "date": null
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 4,
+            "title": "China and Nepal finally agree on Mount Everest's height after years of ...",
+            "url": "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+            "snippet": "The world's highest peak, which sits at Nepal's border with Tibet in the Himalayas, stands at 8848.86 meters (about 29032 feet), officials ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 5,
+            "title": "Breaking News: World heighest mountain, Mt. Everest's new height is ...",
+            "url": "https://www.facebook.com/indepthstorynepal/posts/breaking-news-world-heighest-mountain-mt-everests-new-height-is-884886-meters-as/205852634531677/",
+            "snippet": "After extensive GPS, satellite, and ground surveys, Nepal and China jointly announced Everest's official height in 2020 as 8,848.86 m (29,031.7 ...",
+            "date": null
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 6,
+            "title": "Mt. Everest is even higher than past measurements, say China, Nepal",
+            "url": "https://www.nxsmediawire.com/news/mt-everest-is-even-higher-than-past-measurements-say-china-nepal/",
+            "snippet": "The new height of the world's highest peak is 8,848.86 meters (29,031.7 feet), which is slightly more than Nepal's previous measurement and ...",
+            "date": "Dec 8, 2020"
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 7,
+            "title": "8848.86 metres The government of Nepal and China jointly announced ...",
+            "url": "https://www.facebook.com/geomaticsengineeringsociety/posts/884886-metresthe-government-of-nepal-and-china-jointly-announced-that-the-new-he/1302525756790405/",
+            "snippet": "8848.86 metres The government of Nepal and China jointly announced that the new height of Mt Everest is 8848.86 metres.",
+            "date": null
+          },
+          {
+            "query": "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+            "rank": 8,
+            "title": "Nepal-China announced : Sagarmath's (Mount Everest) new ...",
+            "url": "https://nepalforeignaffairs.com/nepal-china-announced-sagarmaths-mount-everest-new-height-is-8848-86-metres/",
+            "snippet": "“Their finding of 29,035 feet [8,850 metres], plus-minus 6.5 feet [2 metres] more than the accepted height, was accepted by the American society ...",
+            "date": "Dec 9, 2020"
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 1,
+            "title": "MOUNTAINEERING IN NEPAL",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/MOUNTAINEERING%20IN%20NEPAL_Fact%20&%20figure%202026_x1d8iqn.pdf",
+            "snippet": "At the heart of this Himalayan landscape stands Mount Everest (Sagarmatha), a symbol of courage, endurance, and human aspiration, as well as a source of ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 2,
+            "title": "Mountaineering in Nepal_Fact & Figures_2023_Latest 3_Final.indd",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Facts%202025%20Final_jktttlf.pdf",
+            "snippet": "Sagarmatha (Mt. Everest) 8848.86 m. becoming the first Nepali woman to do so.",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 3,
+            "title": "Nepal's Foreign Affairs",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Annual-Report-2078-Final-A_gh6tjas.pdf",
+            "snippet": "Presidents of Nepal and China exchanged messages of congratulations on the occasion of joint announcement of 8848.86 meters as new height of Mt. Sagarmatha ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 4,
+            "title": "Nepal Tourism Board | National Tourism Organization of Nepal",
+            "url": "https://ntb.gov.np/",
+            "snippet": "Discover Nepal's beauty and culture through the Nepal Tourism Board. Your complete resource for accommodation, events, activities, and vacation preparation.",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 5,
+            "title": "ENVIR O NMENT STA TISTICS",
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Compendium%20of%20Environment%20Statistics%20Nepal%202026_oumim6r.pdf",
+            "snippet": "covers an area of 147, 181 km², with elevations ranging from approximately 60 m above mean sea level southern Terai to 8,848.86 m amsl at the summit of Mount ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 6,
+            "title": "Comprehensive Insights in Vegetables of Nepal",
+            "url": "https://www.nast.gov.np/upload/e66443e81e8cc9c4fa5c099a1fb1bb87/files/Comprehensive_Insights_in_Vegetables_Book.pdf",
+            "snippet": "The book entitled Comprehensive Insights in Vegetables of Nepal has compilation of the tremendous wealth of knowledge regarding the vegetable in context of ...",
+            "date": null
+          },
+          {
+            "query": "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement",
+            "rank": 7,
+            "title": "Grade 7 English Teacher's Guide",
+            "url": "https://giwmscdntwo.gov.np/media/pdf_upload/Teacher's%20Guide%20Grade%20-%207%20English%20(2023)_okfun24.pdf",
+            "snippet": "This teacher's guide has been developed to assist teachers of Grade 7 English. Show a picture of a mountain (e.g., Mount Everest) and ask students if they can ...",
+            "date": null
+          }
+        ],
+        "notes": "These results directly report the jointly announced official height as 8,848.86 metres, with Nepal government sources prioritized.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2020 China Nepal joint survey official height Mount Everest metres 8848.86 government\"}",
+            "result_preview": "[R1] Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation ... | nprillinois.org (Dec 8, 2020)\n     After years of surveys and calculations, the countries said Tuesday that the world's"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement\"}",
+            "result_preview": "[R5] MOUNTAINEERING IN NEPAL | giwmscdnone.gov.np\n     At the heart of this Himalayan landscape stands Mount Everest (Sagarmatha), a symbol of courage, endurance, and human aspiration, as well as a so"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+            "title": "China and Nepal finally agree on Mount Everest’s height after years of dispute",
+            "text": "Getting your Trinity Audio player ready...\nThe world's highest peak, which sits at Nepal's border with Tibet in the Himalayas, stands at 8848.86 meters (about 29,032 feet), officials from both countries announced on December 8, 2020. This is less than a meter higher than the previously recognized height.",
+            "chars": 305,
+            "truncated": false,
+            "seconds": 0.77
+          },
+          {
+            "url": "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+            "title": "Everest Gets A Growth Spurt As China, Nepal Revise Official Elevation Upward",
+            "text": "The world's highest peak just grew a couple of feet overnight — on paper, at least.\nOn Tuesday, after years of fraught discussion and surveying work, China and Nepal announced a revision to the elevation of Mount Everest: Officials say the summit now stands precisely at 8,848.86 meters, or 29,031.69 feet above sea level.\nThat makes the official measurement more than 2 feet taller than the consensus had it on Monday.\n\"It is a historic day today,\" Nepali President Bidya Devi Bhandari said in a letter to Chinese President Xi Jinping, read aloud during a joint news conference Tuesday. \"Indeed, completing this important task with our own human resources and technical capacity is a significant achievement. While sharing this happy moment, I extend my sincere congratulations to the governments and peoples of both Nepal and China.\"\nNow, the change's significance may be lost on the uninitiated at first. After all, the difference between the old elevation and the new number rolled out Tuesday is less than a meter. This reporter's 4-month-old baby could just about span the difference by standing on her tippy-toes (if she could stand).\nYet the new measurement, which demanded a gargantuan, multiyear undertaking, seeks to settle an important — and stubbornly persistent — dispute about the height of the world's tallest peak, situated on the border of Nepal and Chinese-ruled Tibet.\nBack in 1856, the Survey of India estimated it to stand 29,002 feet above sea level — a widely accepted conclusion that held until 1955, when an Indian survey reestablished the number at 29,029 feet.\nThe decades since that consensus calculation, though, have racked up reasons to reevaluate the accepted height. A 2005 Chinese survey estimated it to be 29,017 feet, for instance, while another survey sponsored by the National Geographic Society several years earlier placed the number at 29,035 feet.\nAnd there's another factor at play: The actual mountain is moving, thanks to geological forces such as plate tectonics slowly thrusting it upward and the massive 2015 earthquake that possibly made it shorter.\nSo Chinese authorities and the Nepali Survey Department undertook an ambitious project to pin down the exact elevation of the highest point on Everest, also called Sagarmatha in Nepal and Chomolungma in Tibet. The two countries each dispatched a surveying team, equipped with GPS receivers, to brave the elements at the summit. From there, they spent months discussing and analyzing their findings.\nThe project culminated Tuesday with a ceremony broadcast remotely from both countries' capitals, during which each side revealed and formalized the new number by pressing a crystal ball simultaneously.\nCopyright 2021 NPR. To see more, visit https://www.npr.org.",
+            "chars": 2760,
+            "truncated": false,
+            "seconds": 0.45
+          },
+          {
+            "url": "https://nepalforeignaffairs.com/nepal-china-announced-sagarmaths-mount-everest-new-height-is-8848-86-metres/",
+            "title": "Nepal-China announced : Sagarmath’s (Mount Everest) new height is 8,848.86 metres",
+            "text": "NFA (KATHMANDU, 8 November 2020) – 8,848.86 metres in new official height of Sagarmatha (Mount Everest. It was announced on 8 December 2020 simultaneously in Kathmandu and Beijing amid a programme attended by Nepal’s Foreign Minister Pradeep Kumar Gyawali and his Chinese counterparty Wang Yi.\nThe new announcement puts an end to the decades-long debate on the height of the world’s tallest mountain.The precise height of Mount Everest had been contested ever since a group of British surveyors in India declared the height of Peak XV, as it was initially called, to be 8,778 metres in 1847.\nThe new height was announced as per the joint measurement efforts by Nepal and China, the two countries the 8,848.86-metre mountain straddles. This new height converts to 29,031. 69\n“This is a historic day,” Foreign Minister Gyawali said, making the much-awaited declaration on Tuesday. “The new height of Mt Everest is 8,848.86 metres.”\n“There have been several surveys conducted in the last 170 years by different countries but Nepal has never measured its own peak,” said Padma Kumari Aryal, minister for land management, cooperatives and poverty alleviation. “This survey will end debates on the height of Everest once and for all. This will be a commonly accepted height.”\nBetween 1849 and 1855, the Survey of India made observations from Dehradun, India base to Sonakhoda base in Bihar. During these triangulation observations, the Himalayan peaks of Nepal were also observed. At that time it was not known that this peak in the Himalayas was the highest in the world.\nDuring computations, the mean computed height of Peak XV came out to be 29,002 ft, or 8,839.80 metres, and it was later named after Sir George Everest, the ex surveyor-general of India.\nThe widely accepted height of 8,848 metres or 29,028 feet was determined by the Survey of India in 1954 from Bihar using the trigonometric method. It was the third survey conducted by India.\nThe second highest mountain in the world is K2, at 8,611 metres (28,251 ft) and is located in Pakistan. A Chinese survey in 1975 obtained the figure of 29,029.24 feet (8,848.11 metres), and an Italian survey, using satellite surveying techniques, worked out a value of 29,108 feet (8,872 metres) in 1987, but questions arose about the methods.\nIn 1999 an American survey, sponsored by the National Geographic Society and others, took precise measurements using a global positioning system, or GPS, equipment. Their finding of 29,035 feet (8,850 metres) was accepted by the society and by various specialists in the fields of geodesy and cartography.\nNepal had welcomed the revelations but continued to use the height of 8,848 metres determined in 1954.\n“Their finding of 29,035 feet [8,850 metres], plus-minus 6.5 feet [2 metres] more than the accepted height, was accepted by the American society and by various specialists in the fields of geodesy and cartography. But Nepal did not accept it,” said Ganesh Prasad Bhatta, former head of the government’s survey department.",
+            "chars": 3018,
+            "truncated": false,
+            "seconds": 1.03
+          },
+          {
+            "url": "https://ntb.gov.np/",
+            "title": "Nepal Tourism Board | National Tourism Organization of Nepal",
+            "text": "- \n                                                                        Places to go\n                                    \n- \n                                                                        Things to do\n                                    \n  - Adventure Nature Culture Wellness Others\n- \n                                                                        Festivals & Events\n                                    \n  - Festivals Event Calendar\n- \n                                                                        Plan Your Trip\n                                    \n  - Trip Ideas Travel Details Book Your Trip\n- About Us\n- Travel Update\nNepal Tourism Board\nNepal Tourism Board is a national tourism organization of Nepal established in 1998 by an Act of Parliament in the form of partnership between the Government of Nepal and private sector tourism industry to develop and market Nepal as an attractive tourist destination. The Board provides platform for vision-drawn leadership for Nepal’s tourism sector by integrating Government commitment with the dynamism of private sector.\n© 2026. Nepal Tourism Board. All rights reserved.\nSite by: Web Creation Nepal",
+            "chars": 1177,
+            "truncated": false,
+            "seconds": 2.44
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Annual-Report-2078-Final-A_gh6tjas.pdf",
+            "error": "PDF not supported",
+            "seconds": 4.37
+          },
+          {
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/Facts%202025%20Final_jktttlf.pdf",
+            "error": "PDF not supported",
+            "seconds": 5.86
+          },
+          {
+            "url": "https://www.nxsmediawire.com/news/mt-everest-is-even-higher-than-past-measurements-say-china-nepal/",
+            "error": "HTTP 403",
+            "seconds": 0.08
+          },
+          {
+            "url": "https://giwmscdnone.gov.np/media/pdf_upload/MOUNTAINEERING%20IN%20NEPAL_Fact%20&%20figure%202026_x1d8iqn.pdf",
+            "error": "PDF not supported",
+            "seconds": 4.49
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "The official height of Mount Everest according to the 2020 China-Nepal survey is 8,848.86 metres [1].",
+        "citations": [
+          {
+            "source": 1,
+            "url": "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+            "quote": "stands at 8848.86 meters (about 29,032 feet), officials from both countries announced on December 8, 2020.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 6.7,
+          "llm_calls": 3,
+          "input_tokens": 1986,
+          "output_tokens": 114,
+          "searches": 2,
+          "cost_usd": 0.007112
+        },
+        "fetch": {
+          "seconds": 5.9,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 2.8,
+          "llm_calls": 1,
+          "input_tokens": 1992,
+          "output_tokens": 88,
+          "searches": 0,
+          "cost_usd": 0.004864
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The official height of Mount Everest according to the 2020 China-Nepal survey is 8,848.86 metres [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+        "quote": "stands at 8848.86 meters (about 29,032 feet), officials from both countries announced on December 8, 2020.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+    "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+    "https://nepalforeignaffairs.com/nepal-china-announced-sagarmaths-mount-everest-new-height-is-8848-86-metres/",
+    "https://ntb.gov.np/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 3978,
+    "cached_input_tokens": 0,
+    "output_tokens": 202,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 4,
+    "cost_usd": 0.011976,
+    "summary": "~$0.01198 (3,978 in / 202 out tokens, 4 LLM calls, 2 searches, 4 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.7,
+    "fetch": 5.9,
+    "answer": 2.8,
+    "total": 15.3
+  },
+  "stages": {
+    "search": {
+      "seconds": 6.7,
+      "llm_calls": 3,
+      "input_tokens": 1986,
+      "output_tokens": 114,
+      "searches": 2,
+      "cost_usd": 0.007112
+    },
+    "fetch": {
+      "seconds": 5.9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 2.8,
+      "llm_calls": 1,
+      "input_tokens": 1992,
+      "output_tokens": 88,
+      "searches": 0,
+      "cost_usd": 0.004864
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "2020 China Nepal joint survey official height Mount Everest metres 8848.86 government",
+      "site:gov.np 8848.86 Mount Everest height 2020 Nepal China announcement"
+    ],
+    "urls_fetched": [
+      "https://www.mercurynews.com/2020/12/08/china-and-nepal-finally-agree-on-mount-everests-height-after-years-of-dispute/",
+      "https://www.nprillinois.org/generationlisten/2020-12-08/everest-gets-a-growth-spurt-as-china-nepal-revise-official-elevation-upward",
+      "https://nepalforeignaffairs.com/nepal-china-announced-sagarmaths-mount-everest-new-height-is-8848-86-metres/",
+      "https://ntb.gov.np/"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://giwmscdnone.gov.np/media/pdf_upload/Annual-Report-2078-Final-A_gh6tjas.pdf",
+        "error": "PDF not supported"
+      },
+      {
+        "url": "https://giwmscdnone.gov.np/media/pdf_upload/Facts%202025%20Final_jktttlf.pdf",
+        "error": "PDF not supported"
+      },
+      {
+        "url": "https://www.nxsmediawire.com/news/mt-everest-is-even-higher-than-past-measurements-say-china-nepal/",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://giwmscdnone.gov.np/media/pdf_upload/MOUNTAINEERING%20IN%20NEPAL_Fact%20&%20figure%202026_x1d8iqn.pdf",
+        "error": "PDF not supported"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "The official height of Mount Everest according to the 2020 China-Nepal survey is 8,848.86 metres [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.011976,
+    "total_seconds": 15.3
+  }
+}

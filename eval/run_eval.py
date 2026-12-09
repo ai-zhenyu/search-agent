@@ -33,11 +33,14 @@ def main() -> None:
     parser.add_argument("--ids", help="comma-separated question ids")
     parser.add_argument("--label", default="", help="what this batch tests")
     parser.add_argument("--parallel", type=int, default=config.EVAL_PARALLEL)
+    parser.add_argument("--max-rounds", type=int, help="override config.MAX_ROUNDS (1 = no critic)")
     args = parser.parse_args()
+    if args.max_rounds:
+        config.MAX_ROUNDS = args.max_rounds   # read at call time by the orchestrator and the budget
 
     questions = load_questions(args.ids.split(",") if args.ids else None)
     batch_id = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
-    print(f"Batch {batch_id}: {len(questions)} questions, {args.parallel} at a time")
+    print(f"Batch {batch_id}: {len(questions)} questions, {args.parallel} at a time, max rounds {config.MAX_ROUNDS}")
 
     start = time.perf_counter()
     run_ids = {}

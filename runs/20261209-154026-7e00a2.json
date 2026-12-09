@@ -1,0 +1,398 @@
+{
+  "run_id": "20261209-154026-7e00a2",
+  "started_at": "2026-12-09T15:40:26",
+  "question": "Which language has more native speakers, Spanish or English?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 1,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-153835",
+    "qid": "q15"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Spanish English native speakers Ethnologue 2025 484 390"
+        ],
+        "candidates": [
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 1,
+            "title": "What is the most spoken language?",
+            "url": "https://www.ethnologue.com/insights/most-spoken-language/",
+            "snippet": "Spanish 484M English 390M Hindi 345M Each dot is 2 million speakers, on the same scale in both charts. Source: Ethnologue.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 2,
+            "title": "Ranked: The World's Most Spoken Languages in 2025",
+            "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+            "snippet": "English is the most spoken language in 2025 with 1.5 billion total speakers. About 25% (390 million) speak English as a first language, Spanish ...",
+            "date": "Aug 2, 2025"
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 3,
+            "title": "List of languages by total number of speakers",
+            "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+            "snippet": "Ethnologue (2026). Ethnologue lists the following languages as having 50 million or more total speakers.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 4,
+            "title": "The world's top 10 spoken languages in 1996 versus 2025",
+            "url": "https://www.voronoiapp.com/demographics/The-worlds-top-10-spoken-languages-in-1996-versus-2025-7390",
+            "snippet": "Mandarin, Spanish, and English strengthened their speaker volumes, yet they accounted for a smaller share of humanity than before.",
+            "date": "Dec 18, 2025"
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 5,
+            "title": "Top 15 Most Spoken Languages In The World In 2025",
+            "url": "https://www.mondly.com/blog/most-spoken-languages-in-the-world/",
+            "snippet": "Spanish -> 484 million native speakers; 3. English -> 390 million native speakers; 4. Hindi -> 345 million native speakers; 5. Arabic -> 315 million native ...",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 6,
+            "title": "Global language learning statistics and trends",
+            "url": "https://preply.com/en/blog/global-language-learning-report/",
+            "snippet": "Mandarin Chinese sits in the number one spot of the top five with 990 million native speakers, outranking Spanish with 484 million and English with 390 million.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 8,
+            "title": "What are the top 200 most spoken languages?",
+            "url": "https://www.ethnologue.com/insights/ethnologue200/?cf=1&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRfaXAiOiIxNzcuMTU0LjE5MS4xMzQiLCJpc19jb250cmlidXRvciI6ZmFsc2UsImlzX2F1dGhlbnRpY2F0ZWQiOmZhbHNlLCJsZXZlbCI6IkZyZWUiLCJwcm9maWxlX25hbWUiOiIiLCJuZXR3b3JrX25hbWUiOiIiLCJyZWN1cmx5X2lkIjoiIiwidHlwZSI6IkZyZWUiLCJ1c2VyX2VtYWlsIjoiIiwiZXhwIjoxNzA1OTAzMzI0LCJpYXQiOjE3MDU4OTk3MjR9.ER8CvEeviVXBNX134mdx6Hjl1DqEjJVWUsnjRjsnUq8",
+            "snippet": "The Ethnologue 200 accounts for most of the world's population. Over 88% of people use one of these languages as their native tongue, and many hundreds of ...",
+            "date": null
+          }
+        ],
+        "selected_count": 1,
+        "all_results": [
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 1,
+            "title": "What is the most spoken language?",
+            "url": "https://www.ethnologue.com/insights/most-spoken-language/",
+            "snippet": "Spanish 484M English 390M Hindi 345M Each dot is 2 million speakers, on the same scale in both charts. Source: Ethnologue.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 2,
+            "title": "Ranked: The World's Most Spoken Languages in 2025",
+            "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+            "snippet": "English is the most spoken language in 2025 with 1.5 billion total speakers. About 25% (390 million) speak English as a first language, Spanish ...",
+            "date": "Aug 2, 2025"
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 3,
+            "title": "List of languages by total number of speakers",
+            "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+            "snippet": "Ethnologue (2026). Ethnologue lists the following languages as having 50 million or more total speakers.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 4,
+            "title": "The world's top 10 spoken languages in 1996 versus 2025",
+            "url": "https://www.voronoiapp.com/demographics/The-worlds-top-10-spoken-languages-in-1996-versus-2025-7390",
+            "snippet": "Mandarin, Spanish, and English strengthened their speaker volumes, yet they accounted for a smaller share of humanity than before.",
+            "date": "Dec 18, 2025"
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 5,
+            "title": "Top 15 Most Spoken Languages In The World In 2025",
+            "url": "https://www.mondly.com/blog/most-spoken-languages-in-the-world/",
+            "snippet": "Spanish -> 484 million native speakers; 3. English -> 390 million native speakers; 4. Hindi -> 345 million native speakers; 5. Arabic -> 315 million native ...",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 6,
+            "title": "Global language learning statistics and trends",
+            "url": "https://preply.com/en/blog/global-language-learning-report/",
+            "snippet": "Mandarin Chinese sits in the number one spot of the top five with 990 million native speakers, outranking Spanish with 484 million and English with 390 million.",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 7,
+            "title": "Why English is the most widely spoken language",
+            "url": "https://www.facebook.com/learnenglishwithkatie/posts/is-english-the-most-spoken-language-in-the-worldwe-were-talking-about-this-yeste/1500213891609069/",
+            "snippet": "Is English the most spoken language in the world?\n\nWe were talking about this yesterday in my Facebook group.\n\nIf you consider people's first language ...",
+            "date": null
+          },
+          {
+            "query": "Spanish English native speakers Ethnologue 2025 484 390",
+            "rank": 8,
+            "title": "What are the top 200 most spoken languages?",
+            "url": "https://www.ethnologue.com/insights/ethnologue200/?cf=1&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRfaXAiOiIxNzcuMTU0LjE5MS4xMzQiLCJpc19jb250cmlidXRvciI6ZmFsc2UsImlzX2F1dGhlbnRpY2F0ZWQiOmZhbHNlLCJsZXZlbCI6IkZyZWUiLCJwcm9maWxlX25hbWUiOiIiLCJuZXR3b3JrX25hbWUiOiIiLCJyZWN1cmx5X2lkIjoiIiwidHlwZSI6IkZyZWUiLCJ1c2VyX2VtYWlsIjoiIiwiZXhwIjoxNzA1OTAzMzI0LCJpYXQiOjE3MDU4OTk3MjR9.ER8CvEeviVXBNX134mdx6Hjl1DqEjJVWUsnjRjsnUq8",
+            "snippet": "The Ethnologue 200 accounts for most of the world's population. Over 88% of people use one of these languages as their native tongue, and many hundreds of ...",
+            "date": null
+          }
+        ],
+        "notes": "Ethnologue directly compares native speaker counts for Spanish and English, providing an authoritative source for the answer.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Spanish English native speakers Ethnologue 2025 484 390\"}",
+            "result_preview": "[R1] What is the most spoken language? | ethnologue.com\n     Spanish 484M English 390M Hindi 345M Each dot is 2 million speakers, on the same scale in both charts. Source: Ethnologue.\n[R2] Ranked: The"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.ethnologue.com/insights/most-spoken-language/",
+            "title": "What is the most spoken language?",
+            "text": "English (188 countries): Afghanistan, Albania, Algeria, American Samoa, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Bermuda, Bhutan, Botswana, Brazil, British Indian Ocean Territory, British Virgin Islands, Brunei, Bulgaria, Cambodia, Cameroon, Canada, Caribbean Netherlands, Cayman Islands, Chile, China, China—Hong Kong, China—Macao, Christmas Island, Cocos (Keeling) Islands, Colombia, Cook Islands, Costa Rica, Croatia, Curaçao, Cyprus, Czech Republic, Denmark, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Eritrea, Estonia, Ethiopia, Falkland Islands, Fiji, Finland, France, Gambia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guam, Guernsey, Guinea-Bissau, Guyana, Haiti, Honduras, Hungary, Iceland, India, Indonesia, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Lithuania, Luxembourg, Madagascar, Malawi, Malaysia, Maldives, Malta, Marshall Islands, Mauritius, Mexico, Micronesia, Monaco, Montenegro, Montserrat, Morocco, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Zealand, Nicaragua, Nigeria, Niue, Norfolk Island, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Panama, Papua New Guinea, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russia, Rwanda, Saint Barthelemy, Saint Helena, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Saint Vincent and the Grenadines, Samoa, São Tomé e Príncipe, Saudi Arabia, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Swaziland, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Timor-Leste, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turks and Caicos Islands, Tuvalu, U.S. Virgin Islands, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Vanuatu, Venezuela, Yemen, Zambia, Zimbabwe.\nMandarin Chinese (108 countries): Algeria, Angola, Argentina, Aruba, Australia, Austria, Bangladesh, Belgium, Belize, Bolivia, Brazil, Brunei, Bulgaria, Cambodia, Cameroon, Canada, Chad, Chile, China, China—Hong Kong, China—Macao, Christmas Island, Colombia, Costa Rica, Cuba, Cyprus, Czech Republic, Denmark, Djibouti, Dominican Republic, Ecuador, Egypt, Ethiopia, Fiji, Finland, France, Germany, Ghana, Greece, Guam, Hungary, India, Indonesia, Iran, Iraq, Ireland, Italy, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Laos, Lesotho, Libya, Luxembourg, Madagascar, Malaysia, Mali, Mauritius, Mongolia, Mozambique, Myanmar, Netherlands, New Zealand, Nicaragua, Nigeria, North Korea, Northern Mariana Islands, Norway, Pakistan, Papua New Guinea, Paraguay, Philippines, Poland, Portugal, Réunion, Romania, Russia, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Solomon Islands, South Korea, South Sudan, Spain, Sudan, Sweden, Switzerland, Taiwan, Tajikistan, Tanzania, Thailand, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam, Zambia, Zimbabwe.",
+            "chars": 3244,
+            "truncated": false,
+            "seconds": 0.56
+          },
+          {
+            "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+            "title": "Ranked: The World’s Most Spoken Languages in 2025",
+            "text": "This was originally posted on our Voronoi app. Download the app for free on iOS or Android and discover incredible data-driven charts from a variety of trusted sources.\nKey Takeaways\nEnglish is the most spoken language in 2025 with 1.5 billion total speakers.\nAbout 25% (390 million) speak English as a first language, but a staggering 1.1 billion use it as their second language.\nSecond-ranked Mandarin has 1.2 billion speakers but the first and second language split is reversed.\nThe world has never been more connected, and our linguistic map reflects that reality.\nThis visualization ranks the 25 languages with the largest total number of speakers in 2025, combining first and and second-language usage.\nThe data for this visualization comes from Ethnologue.\nEthnologue lists dialects separately instead of grouping them under a “macrolanguage.” This can lower totals for languages with many subdivisions (e.g., Chinese, Arabic, Punjabi, Swahili).\nℹ️ A “macrolanguage” is a group of closely related languages or dialects that are sometimes treated as a single language for certain purposes, like in library cataloging, while being treated as separate languages in other contexts, like in linguistic research.\nEnglish’s Global Reach Relies as a Second Language\nEnglish remains the undisputed lingua franca, but its lead is built on adoption rather than birth.\nRank\nLanguage\nTotal Speakers\n(In millions)\nFirst Language\nShare of\nFirst Language\nSecond Language\n1\n🇺🇸🇬🇧🇨🇦🇦🇺 English\n1,528\n390\n25.52%\n1,138\n2\n🇨🇳🇹🇼🇸🇬 Mandarin\n1,184\n990\n83.61%\n194\n3\n🇮🇳 Hindi\n609\n345\n56.65%\n264\n4\n🇪🇸🇲🇽 Spanish\n558\n484\n86.74%\n74\n5\n🇸🇦🇦🇪 Standard Arabic\n335\n0*\n0%\n335\n6\n🇫🇷🇨🇦 French\n312\n74\n23.72%\n238\n7\n🇧🇩🇮🇳 Bengali\n284\n242\n85.21%\n43\n8\n🇧🇷🇵🇹 Portuguese\n267\n250\n93.63%\n17\n9\n🇷🇺 Russian\n253\n145\n57.31%\n108\n10\n🇮🇩 Indonesian\n252\n75\n29.76%\n177\n11\n🇵🇰🇮🇳 Urdu\n246\n78\n31.71%\n168\n12\n🇩🇪 German\n134\n76\n56.72%\n58\n13\n🇯🇵 Japanese\n126\n124\n98.41%\n2\n14\n🇳🇬 Nigerian Pidgin\n121\n5\n4.13%\n116\n15\n🇪🇬 Egyptian Arabic\n119\n84\n70.59%\n35\n16\n🇮🇳 Marathi\n99\n83\n83.84%\n16\n17\n🇻🇳 Vietnamese\n97\n86\n88.66%\n11\n18\n🇮🇳 Telugu\n96\n83\n86.46%\n13\n19\n🇳🇬🇳🇪 Hausa\n94\n58\n61.70%\n36\n20\n🇹🇷 Turkish\n91\n85\n93.41%\n6\n21\n🇵🇰 Western Punjabi\n90\nNot reported\nn/a\nNot reported\n22\n🇹🇿🇰🇪 Swahili\n87\n4\n4.60%\n83\n23\n🇵🇭 Tagalog\n87\n33\n37.93%\n54\n24\n🇮🇳 Tamil\n86\n79\n91.86%\n8\n25\n🇭🇰🇲🇴 Yue Chinese\n86\n85\n98.84%\n1\nNote: *Standard Arabic is taught in schools, after a child has learnt their local Arabic dialect.\nOnly one in four English speakers learn it as a first language. The remaining 1.14 billion learned it for business, education, or entertainment.\nThis 75% share of second-language speakers illustrates how institutional support—from universities to social media platforms—keeps expanding English’s footprint.\nIn short, proficiency in English unlocks global opportunities, so demand feeds on itself.\nMandarin and Spanish Dominate Language Lists\nBy contrast, Mandarin’s 990 million first-language speakers make up 84% of its total. This Reflects China’s enormous population and Mandarin’s comparatively limited diffusion abroad.\nSpanish follows a similar pattern: 87% of its 558 million speakers learned it at home, concentrated across Latin America and Spain.\nThese figures underscore that large population bases, not international adoption, anchor Mandarin and Spanish near the top of the rankings.\nThe Rise of South Asian and African Languages\nAlso on the list of most spoken languages in 2025: Hindi (609 million speakers) and Bengali (284 million) highlight South Asia’s demographic boom, while Urdu’s 246 million users span Pakistan, India, and a far-flung diaspora.\nMeanwhile, Swahili and Nigerian Pidgin showcase Africa’s linguistic dynamism. Each has fewer than 10 million first-language speakers, yet exceeds 80 million total thanks to regional trade and media.\nℹ️ As Swahili is a macrolanguage, this number is for Tanzanian Swahili speakers only.\nAs these economies grow, their languages may follow English’s path—moving from local bridge tongues to global assets.",
+            "chars": 3978,
+            "truncated": false,
+            "seconds": 0.21
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+            "title": "List of languages by total number of speakers - Wikipedia",
+            "text": "List of languages by total number of speakers\nThis is a list of languages by total number of speakers.\nIt is difficult to define what constitutes a language as opposed to a dialect. For example, while Arabic is sometimes considered a single language centred on Modern Standard Arabic, other authors consider its mutually unintelligible varieties separate languages.[1] Similarly, Chinese is sometimes viewed as a single language because of a shared culture and common literary language, but sometimes considered multiple languages.[2] Conversely, colloquial registers of Hindi and Urdu are almost completely mutually intelligible and are sometimes classified as one language, Hindustani. Rankings of languages should therefore be used with caution, as it is not possible to devise a coherent set of linguistic criteria for distinguishing languages in a dialect continuum.[3]\nThere is no single criterion for how much knowledge is sufficient to be counted as a second-language (L2) speaker. For example, English has about 450 million native speakers but depending on the criterion chosen can be said to have as many as two billion speakers.[4]\nThere are also difficulties in obtaining reliable counts of speakers, which vary over time because of population change and language shift. In some areas, there are no reliable census data, the data are not current, or the census may not record languages spoken or may record them ambiguously. Speaker populations may be exaggerated for political reasons, or speakers of minority languages may be underreported in favor of a national language.[5]\nEthnologue (2026)\nEthnologue lists the following languages as having 50 million or more total speakers.[6] This section does not include entries that Ethnologue identifies as macrolanguages encompassing several varieties, such as Arabic, Lahnda, Persian, Malay, Pashto, and Chinese.\nThe World Factbook (2022)\nThe World Factbook, formerly produced by the US Central Intelligence Agency (CIA), estimated the ten most spoken languages (L1 + L2) in 2022 as follows:[9]\n| Most spoken languages, CIA, 2022[9] |  | \n|---|---|\n| Language | Percentage of world population (2022) | \n|---|---|\n| English | 18.8% | \n| Mandarin Chinese | 13.8% | \n| Hindi | 7.5% | \n| Spanish | 6.9% | \n| French | 3.4% | \n| Arabic | 3.4% | \n| Bengali | 3.4% | \n| Russian | 3.2% | \n| Portuguese | 3.2% | \n| Urdu | 2.9% | \nSee also\nExplanatory notes\n- ↑ Modern Standard Arabic (MSA) is not an L1. Arabic speakers first learn their respective local dialect. MSA is acquired through formal education.[8]\n- ↑ Tagalog and Filipino are defined as two different languages in the ISO 639 standard. Ethnologue considers that Filipino is a standardized variety of the Tagalog language with no speakers.\nReferences\n- ↑ Kaye, Alan S.; Rosenhouse, Judith (1997). \"Arabic Dialects and Maltese\". In Hetzron, Robert (ed.). The Semitic Languages. Routledge. pp. 263–311. ISBN 978-0-415-05767-7.\n- ↑ Norman, Jerry (1988). Chinese. Cambridge University Press. p. 2. ISBN 978-0-521-29653-3.\n- ↑ Paolillo, John C.; Das, Anupam (31 March 2006). \"Evaluating language statistics: the Ethnologue and beyond\" (PDF). UNESCO Institute of Statistics. pp. 3–5. Retrieved 17 November 2018.[dead link]\n- ↑ Crystal, David (March 2008). \"Two thousand million?\". English Today. 24: 3–6. doi:10.1017/S0266078408000023. S2CID 145597019.\n- ↑ Crystal, David (1988). The Cambridge Encyclopedia of Language. Cambridge University Press. pp. 286–287. ISBN 978-0-521-26438-9.\n- 1 2 \"What are the top 200 most spoken languages?\". Ethnologue. 2026. Retrieved 8 March 2026.\n- ↑ Nations, United. \"Official Languages\". United Nations. United Nations. Retrieved 2026-11-12.\n- ↑ Arabic, Standard at Ethnologue (27th ed., 2024)\n- 1 2 \"Most spoken languages in the World\". The World Factbook. CIA. Archived from the original on January 26, 2021. Retrieved 2022-01-01.",
+            "chars": 3872,
+            "truncated": false,
+            "seconds": 0.48
+          },
+          {
+            "url": "https://www.voronoiapp.com/demographics/The-worlds-top-10-spoken-languages-in-1996-versus-2025-7390",
+            "title": "The world's top 10 spoken languages in 1996 versus 2025",
+            "text": "Language matters to everyone in the world because it shapes how people communicate, preserve culture, access opportunities, and understand one another. By comparing the most widely spoken languages in 1996 and 2025, based upon native mother tongue speakers (‘L1’) using data from Ethnologue and Derivation, it is possible to see not only which languages gained or lost prominence, but also how demographic change and globalization have reshaped and rebalanced linguistic influence over time.\nIn 1996, the global language landscape was dominated by a relatively concentrated set of languages. The top ten languages together accounted for roughly 2.55 billion speakers at a time when the world population was about 5.8 billion. This meant that nearly 44% of humanity spoke one of just ten languages. Mandarin led decisively, followed by Spanish and English, while the rest of the list reflected a world still strongly organized around nation-states and regional spheres of influence.\nBy 2025, the picture shows both continuity and change. The combined number of speakers of the top ten languages grew to just over 3.1 billion, but the global population expanded even faster, reaching roughly 8.1 billion. As a result, the top ten now represent around 38% of the world’s population, a noticeable decline in their proportional dominance despite absolute growth. Mandarin, Spanish, and English strengthened their speaker volumes, yet they accounted for a smaller share of humanity than before.\nShifts within the rankings reinforce this trend. Hindi and Portuguese rose higher, while German and Wu dropped out, replaced by Punjabi and Vietnamese. These changes highlight how population growth in South and Southeast Asia is impacting linguistic balance and influence. Overall, the comparison shows a world where major languages continue to grow, whilst linguistic dominance is gradually weakening due to rapid population expansion and increasing diversity.\nFor further insight into high-level trends the world’s living languages, please visit our insight pages and glance through our language infographics. For an introduction to various linguistics and language-related topics, please visit our YouTube channel.",
+            "chars": 2206,
+            "truncated": false,
+            "seconds": 0.28
+          },
+          {
+            "url": "https://www.mondly.com/blog/most-spoken-languages-in-the-world/",
+            "title": "Top 15 Most Spoken Languages In The World",
+            "text": "Happy Easter in Different Languages & Easter Traditions\nCan the Easter bunny say “Happy Easter” in all these languages? 🐰 Let’s find out.\nThere are currently 8.2 billion people on Earth and 7000+ living languages worldwide. But what are the most spoken languages in the world?\nWith over 1.3 billion native and second language speakers, English seems to be the winner.\nWhen discussing the world’s most spoken languages, it’s crucial to understand two key metrics that can dramatically change the rankings:\nAliens speaking English in all the Hollywood movies doesn’t seem so far-fetched now, does it? Nevertheless, those aliens should better get Mondly and learn Chinese while they still can because English seems to lose ground pretty quickly.\nNow bearing in mind the ever-growing population of 8 billion + people, how many languages do you think are there in the world? Ethnologue, the dictionary of languages, claims there are more than 7000 known living languages worldwide. That’s one language for every 1.1 million people. Nonetheless, according to the UNESCO Atlas of the World’s Languages in Danger, there are some 240 languages with less than 20 speakers left. Considered critically endangered, these are basically the least spoken languages in the world.\nBut it’s the most spoken languages you’re interested in, so let’s get back to that. First, we are going to explore the top languages with the most native speakers. And second, the top most spoken languages by total number of speakers (native and non-native).\nHere are the languages with the most native speakers in the world according to data from Ethnologue.\nWith a total of 1.3 billion native speakers and counting, Chinese is the most spoken language in the world by number of native speakers. But what needs to be reminded is that Chinese is in fact a macrolanguage consisting of 13 dialect groups – Mandarin being the most widely spoken – and hundreds of local varieties. Other well-known examples include Wu and Cantonese with over 80 million speakers each.\nAll these languages are considered ‘Chinese’ due to a shared writing system. However, many of them are not 100% mutually intelligible so they can’t be considered a single language.\nAlong with English, Spanish is one of the most widely spoken languages in the world. With over 543 million speakers (native and non-native), Spanish is also the third most used language on the internet after English and Russian and one of the most taught foreign languages worldwide together with English and French. Additionally, Spanish is the primary language in 20 countries worldwide and one of the easiest languages to learn by a native English speaker.\nTaking everything into account, if English is your native language and you want to add a second language under your belt, Spanish surely is one of the best choices.\nWith around 369 million native speakers, English is widely considered the official language of business, travel, and opportunity. The same as Greek and Latin in Antiquity, English is today a lingua franca (a bridge language, a common language, a trade language, a vehicular language, or a link language).\nYou are reading this article in English right now, so you are probably either an English native speaker or you learned English as a second or third language in school.\nNot to be confused with Hindustani, which incorporates both Hindi and Urdu, Hindi is the official language of the Government of India, along with English.\nWhile some still argue that Hindi and Urdu are one language or two different dialects, it’s important to emphasize the fact that Hindi is written in the Devanagari script and uses more Sanskrit words, and Urdu is written in the Perso-Arabic script and uses more Arabic and Persian words.\nMaking contact with English has also enriched Hindi. Many English words, such as ‘button’, ‘pencil’, ‘college’, and ‘petrol’ are fully assimilated into the Hindi vocabulary.\nThe 21st edition of Ethnologue puts Arabic in fifth place with 315 million native speakers. Various online resources share this place between Arabic and Hindi, frequently putting Hindi first. But things are a little more complicated than that.\nThe same as Chinese, Arabic has multiple varieties spoken in countries of the Arab League, minorities in neighboring countries, and some parts of Asia, Africa, and Europe.\nIf we were to look at the figures for Modern Standard Arabic only, the total number of speakers would be around 274 million.\nThanks to the Portuguese traders and conquerors from the colonial period, Portuguese is now spread in many areas of the globe with a total of 232 million native speakers. It is also the only official language in 7 countries: Portugal, Brazil, Mozambique, Angola, Cape Verde, Guinea-Bissau, and São Tomé and Príncipe.\nIn addition, Portuguese is the second most spoken language in Latin America (after Spanish) and one of the ten most spoken languages in Africa. While many people claim it is mutually intelligible with Spanish, some even believe they are the same language. This is probably one of the most common language-related misconceptions.\nThe Bengali language is an Indo-Aryan language primarily spoken by the Bengalis in the Indian subcontinent. It is the official and most commonly spoken language in Bangladesh.\nRecently added to Mondly’s language portfolio, Bengali has developed over the course of more than 1,300 years and its literature is one of the most prolific and diverse literary traditions in Asia. Written from left to right, the Bengali script has a total of 50 letters, 11 vowels, and 39 consonants.\nThe language of tsars and tsarinas, of Tchaikovsky, Dostoevsky, and magical fairy tales occupies eighth place with 153 million native speakers. Russian is one of the six official UN languages and the official language of Russia, Belarus, Tajikistan, Kyrgyzstan, and Kazakhstan. It is also widely spoken as a second language and lingua franca in some parts of Asia and Eastern Europe. If you want to learn Russian",
+            "chars": 11031,
+            "truncated": true,
+            "seconds": 1.11
+          }
+        ],
+        "failures": [],
+        "unused": [
+          "https://preply.com/en/blog/global-language-learning-report/",
+          "https://www.ethnologue.com/insights/ethnologue200/?cf=1&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRfaXAiOiIxNzcuMTU0LjE5MS4xMzQiLCJpc19jb250cmlidXRvciI6ZmFsc2UsImlzX2F1dGhlbnRpY2F0ZWQiOmZhbHNlLCJsZXZlbCI6IkZyZWUiLCJwcm9maWxlX25hbWUiOiIiLCJuZXR3b3JrX25hbWUiOiIiLCJyZWN1cmx5X2lkIjoiIiwidHlwZSI6IkZyZWUiLCJ1c2VyX2VtYWlsIjoiIiwiZXhwIjoxNzA1OTAzMzI0LCJpYXQiOjE3MDU4OTk3MjR9.ER8CvEeviVXBNX134mdx6Hjl1DqEjJVWUsnjRjsnUq8"
+        ]
+      },
+      "answer": {
+        "text": "Spanish has more native speakers: the source reports 484 million first-language Spanish speakers compared with 390 million for English [2].",
+        "citations": [
+          {
+            "source": 2,
+            "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+            "quote": "First Language\nShare of\nFirst Language\nSecond Language\n1\n🇺🇸🇬🇧🇨🇦🇦🇺 English\n1,528\n390",
+            "verified": true
+          },
+          {
+            "source": 2,
+            "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+            "quote": "4\n🇪🇸🇲🇽 Spanish\n558\n484",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": null,
+      "usage": {
+        "search": {
+          "seconds": 7.5,
+          "llm_calls": 2,
+          "input_tokens": 9327,
+          "output_tokens": 84,
+          "searches": 1,
+          "cost_usd": 0.004686
+        },
+        "fetch": {
+          "seconds": 1.1,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 3.0,
+          "llm_calls": 1,
+          "input_tokens": 5015,
+          "output_tokens": 115,
+          "searches": 0,
+          "cost_usd": 0.01118
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "Spanish has more native speakers: the source reports 484 million first-language Spanish speakers compared with 390 million for English [2].",
+    "citations": [
+      {
+        "source": 2,
+        "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+        "quote": "First Language\nShare of\nFirst Language\nSecond Language\n1\n🇺🇸🇬🇧🇨🇦🇦🇺 English\n1,528\n390",
+        "verified": true
+      },
+      {
+        "source": 2,
+        "url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+        "quote": "4\n🇪🇸🇲🇽 Spanish\n558\n484",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.ethnologue.com/insights/most-spoken-language/",
+    "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+    "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "https://www.voronoiapp.com/demographics/The-worlds-top-10-spoken-languages-in-1996-versus-2025-7390",
+    "https://www.mondly.com/blog/most-spoken-languages-in-the-world/"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 14342,
+    "cached_input_tokens": 8320,
+    "output_tokens": 199,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.015866,
+    "summary": "~$0.01587 (14,342 in / 199 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 7.5,
+    "fetch": 1.1,
+    "answer": 3.0,
+    "total": 11.6
+  },
+  "stages": {
+    "search": {
+      "seconds": 7.5,
+      "llm_calls": 2,
+      "input_tokens": 9327,
+      "output_tokens": 84,
+      "searches": 1,
+      "cost_usd": 0.004686
+    },
+    "fetch": {
+      "seconds": 1.1,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 3.0,
+      "llm_calls": 1,
+      "input_tokens": 5015,
+      "output_tokens": 115,
+      "searches": 0,
+      "cost_usd": 0.01118
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Spanish English native speakers Ethnologue 2025 484 390"
+    ],
+    "urls_fetched": [
+      "https://www.ethnologue.com/insights/most-spoken-language/",
+      "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2025/",
+      "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+      "https://www.voronoiapp.com/demographics/The-worlds-top-10-spoken-languages-in-1996-versus-2025-7390",
+      "https://www.mondly.com/blog/most-spoken-languages-in-the-world/"
+    ],
+    "urls_failed": [],
+    "rounds": 1,
+    "critic_verdicts": [],
+    "answer": "Spanish has more native speakers: the source reports 484 million first-language Spanish speakers compared with 390 million for English [2].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.015866,
+    "total_seconds": 11.6
+  }
+}

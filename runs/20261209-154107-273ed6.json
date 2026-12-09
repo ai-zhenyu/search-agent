@@ -1,0 +1,464 @@
+{
+  "run_id": "20261209-154107-273ed6",
+  "started_at": "2026-12-09T15:41:07",
+  "question": "Is the Nile or the Amazon the longest river in the world?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_PAGES_FOR_ANSWER": 8,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 50000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-154048",
+    "qid": "q05"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Nile Amazon longest river in the world debate authoritative source length"
+        ],
+        "candidates": [
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 1,
+            "title": "Which river is longer, the Nile River or the Amazon River?",
+            "url": "https://www.britannica.com/place/Which-river-is-longer-the-Nile-River-or-the-Amazon-River",
+            "snippet": "The Nile River is widely considered the longest river in the world, with a length of approximately 4,132 miles (6,650 km).1.",
+            "date": null
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 2,
+            "title": "Amazon Longer Than Nile River, Scientists Say",
+            "url": "https://www.nationalgeographic.com/science/article/amazon-longer-than-nile-river",
+            "snippet": "The Nile stretches 4,160 miles (6,695 kilometers). \"Today, we can consider the Amazon the longest river in the world,\" study author Guido Gelli, ...",
+            "date": "Jun 18, 2007"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 6,
+            "title": "The Nile is the world's longest river? The Amazon would like a word.",
+            "url": "https://www.washingtonpost.com/world/2023/06/12/amazon-nile-longest-river/",
+            "snippet": "They have the Nile's 4,132 miles barely edging out the Amazon's 4,000. the Amazon is more than 1,000 miles longer — and 87 miles longer than ...",
+            "date": "Jun 12, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 3,
+            "title": "List of river systems by length",
+            "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+            "snippet": "Scientists debate whether the Amazon or the Nile is the longest river in the world. Traditionally, the Nile is considered longer, but recent information ...",
+            "date": null
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 4,
+            "title": "What is the World's Longest River? Amazon vs. Nile",
+            "url": "https://www.dongascience.com/en/news/61142",
+            "snippet": "According to the U.S. Geological Survey and the Encyclopædia Britannica, the Nile River is the longest at 6,650 km. However, Brazil's National ...",
+            "date": "Aug 12, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 7,
+            "title": "What's the world's longest river? New expedition aims to settle the debate once and for all",
+            "url": "https://www.abc12.com/news/what-s-the-world-s-longest-river-new-expedition-aims-to-settle-the-debate-once/article_eb585ba9-39c6-5231-aa76-6e417807faea.html",
+            "snippet": "“The discovery of the new source adds 77 kilometers (48 miles) to the length of the Amazon compared to the previously considered source,” he ...",
+            "date": "Sep 30, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 8,
+            "title": "What is the Longest River in the World?",
+            "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+            "snippet": "The longest river in the world, measured from its mouth to its most distant, year-round source, is likely the Amazon, which flows 4,345 ...",
+            "date": "Jul 9, 2014"
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 1,
+            "title": "Which river is longer, the Nile River or the Amazon River?",
+            "url": "https://www.britannica.com/place/Which-river-is-longer-the-Nile-River-or-the-Amazon-River",
+            "snippet": "The Nile River is widely considered the longest river in the world, with a length of approximately 4,132 miles (6,650 km).1.",
+            "date": null
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 2,
+            "title": "Amazon Longer Than Nile River, Scientists Say",
+            "url": "https://www.nationalgeographic.com/science/article/amazon-longer-than-nile-river",
+            "snippet": "The Nile stretches 4,160 miles (6,695 kilometers). \"Today, we can consider the Amazon the longest river in the world,\" study author Guido Gelli, ...",
+            "date": "Jun 18, 2007"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 3,
+            "title": "List of river systems by length",
+            "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+            "snippet": "Scientists debate whether the Amazon or the Nile is the longest river in the world. Traditionally, the Nile is considered longer, but recent information ...",
+            "date": null
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 4,
+            "title": "What is the World's Longest River? Amazon vs. Nile",
+            "url": "https://www.dongascience.com/en/news/61142",
+            "snippet": "According to the U.S. Geological Survey and the Encyclopædia Britannica, the Nile River is the longest at 6,650 km. However, Brazil's National ...",
+            "date": "Aug 12, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 5,
+            "title": "Amazon and Nile rivers compared in length and water volume",
+            "url": "https://www.facebook.com/geography01/posts/-the-battle-of-natures-giantsfor-centuries-the-nile-river-was-widely-recognized-/1211494407808907/",
+            "snippet": "the Amazon may extend up to approximately 4,345 miles (7,000 km), potentially surpassing the Nile in total length.",
+            "date": null
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 6,
+            "title": "The Nile is the world's longest river? The Amazon would like a word.",
+            "url": "https://www.washingtonpost.com/world/2023/06/12/amazon-nile-longest-river/",
+            "snippet": "They have the Nile's 4,132 miles barely edging out the Amazon's 4,000. the Amazon is more than 1,000 miles longer — and 87 miles longer than ...",
+            "date": "Jun 12, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 7,
+            "title": "What's the world's longest river? New expedition aims to settle the debate once and for all",
+            "url": "https://www.abc12.com/news/what-s-the-world-s-longest-river-new-expedition-aims-to-settle-the-debate-once/article_eb585ba9-39c6-5231-aa76-6e417807faea.html",
+            "snippet": "“The discovery of the new source adds 77 kilometers (48 miles) to the length of the Amazon compared to the previously considered source,” he ...",
+            "date": "Sep 30, 2023"
+          },
+          {
+            "query": "Nile Amazon longest river in the world debate authoritative source length",
+            "rank": 8,
+            "title": "What is the Longest River in the World?",
+            "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+            "snippet": "The longest river in the world, measured from its mouth to its most distant, year-round source, is likely the Amazon, which flows 4,345 ...",
+            "date": "Jul 9, 2014"
+          }
+        ],
+        "notes": "Britannica provides the widely accepted Nile ranking, while National Geographic and The Washington Post explain competing Amazon measurements and the ongoing dispute.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Nile Amazon longest river in the world debate authoritative source length\"}",
+            "result_preview": "[R1] Which river is longer, the Nile River or the Amazon River? | britannica.com\n     The Nile River is widely considered the longest river in the world, with a length of approximately 4,132 miles (6,"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nationalgeographic.com/science/article/amazon-longer-than-nile-river",
+            "title": "Amazon Longer Than Nile River, Scientists Say",
+            "text": "The scientists claim to have traced the river's source to a snow-capped mountain in southern Peru, adding a new twist in the swirling debate over the longest river label.\nThe Amazon is considered the world's largest river by volume, but scientists have believed it is slightly shorter than Africa's Nile.\nThe Brazilian scientists' 14-day expedition extended the Amazon's length by about 176 miles (284 kilometers), making it 65 miles (105 kilometers) longer than the Nile.\nAccording to the team's results, which have not been published, the Amazon is 4,225 miles (6,800 kilometers) long. The Nile stretches 4,160 miles (6,695 kilometers).\n\"Today, we can consider the Amazon the longest river in the world,\" study author Guido Gelli, director of science at the Brazilian Institute of Geography and Statistics, told London's Telegraphnewspaper.\nLong Rivalry\nThe Amazon and the Nile have been at the center of a centuries-old rivalry over the \"world's longest\" title.\nIn the 20th century, consensus gave the title to the Nile.\nDetermining the length of a river is tricky because scientists have to pinpoint both where the river begins and ends, Andrew Johnston, a geographer at the Smithsonian's National Air and Space Museum in Washington, D.C., told National Geographic News.\nThough Johnston was not a part of the research team, he is familiar with the Amazon mapping effort. He participated in related research in 2000, which was funded in part by the National Geographic Society. (National Geographic News is part of the National Geographic Society.)\n\"The mouth of the Amazon is so wide, it's hard to pick the exact spot at which to choose the end point with that kind of precision,\" he said.\n\"Personally, I would want to know a little bit more about how they came to that number before I was comfortable saying, 'Yes this is longer,'\" he added.\nConservation Awareness\nGlenn Switkes is the São Paulo-based Latin America coordinator for the conservation group International Rivers Network.\nThe debate over river length is trivial, he said, but he hopes the announcement will focus international attention on the Brazilian government's efforts to build more than 60 large dams on the Amazon's major tributaries.\n\"The Amazon continues to be by far the river system which sustains the most biodiversity and which continues to maintain a natural state throughout most of its course,\" he said.",
+            "chars": 2388,
+            "truncated": false,
+            "seconds": 0.1
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+            "title": "List of river systems by length - Wikipedia",
+            "text": "List of river systems by length\nThis is a list of the longest rivers on the Earth. It includes river systems over 1,000 kilometres (620 mi) in length.\nDefinition of length\n[edit]\nThere are many factors, such as the identification of the source,[1] the identification or the definition of the mouth, and the scale of measurement[2] of the river length between source and mouth, that determine the precise meaning of \"river length\". As a result, the length measurements of many rivers are only approximations (see also coastline paradox). In particular, there seems to exist disagreement as to whether the Nile[3] or the Amazon[4] is the world's longest river. The Nile has traditionally been considered longer, but in 2007 and 2008 some scientists claimed that the Amazon is longer[5][6][7] by measuring the river plus the adjacent Pará estuary and the longest connecting tidal canal.[8] A peer-reviewed article published 2009 in the International Journal of Digital Earth concludes that the Nile is longer.[9]\nEven when detailed maps are available, the length measurement is not always clear. A river may have multiple channels, or anabranches. The length may depend on whether the center or the edge of the river is measured. It may not be clear how to measure the length through a lake or reservoir. Seasonal and annual changes may alter both rivers and lakes. Other factors that can change the length of a river include cycles of erosion and flooding, dams, levees, and channelization. In addition, the length of meanders can change significantly over time due to natural or artificial cutoffs, when a new channel cuts across a narrow strip of land, bypassing a large river bend. For example, due to 18 cutoffs created between 1766 and 1885, the length of the Mississippi River from Cairo, Illinois, to New Orleans, Louisiana, was reduced by 351 kilometres (218 miles).[10]\nThese points make it difficult, if not impossible, to get an accurate measurement of the length of a river. The varying accuracy and precision also makes it difficult to make length comparisons between different rivers without a degree of uncertainty. There is no strictly agreed upon standard for dealing with the nuances of measuring rivers and as such the true length of a river is not necessarily a single, discrete, correct number, nor is it static.\nList of river systems longer than 1,000 km\n[edit]\nFor most rivers, different sources provide conflicting information on the length of a river system. The information in different sources is between parentheses.\n| Legend of colors used in main table, by continent |  |  |  |  |  | \n|---|---|---|---|---|---|\n| Continent color key |  |  |  |  |  | \n|---|---|---|---|---|---|\n| Africa | Asia | Australia | Europe | North America | South America | \n| Rank | River | Length (km) | Length (miles) | Drainage area (km2) [citation needed ] | Average discharge (m3/s) [citation needed ] | Outflow | Countries in the drainage basin [citation needed ] | \n|---|---|---|---|---|---|---|---|\n| 1. | Nile–White Nile–Kagera–Nyabarongo–Mwogo–Rukarara[n 1] | 6,650[3] (7,088)[9] | 4,130[3] (4,404)[9] | 3,254,555[12] | 2,490[13] | Mediterranean | Ethiopia, Eritrea, Sudan, Uganda, Tanzania, Kenya, Rwanda, Burundi, Egypt, Democratic Republic of the Congo, South Sudan | \n| 2. | Amazon–Ucayali–Tambo–Ene–Mantaro[n 1] | 6,400[4] (6,575)[9] | 3,976[4] (4,086)[9] | 7,000,000[4] | 230,000[14] | Atlantic Ocean | Brazil, Peru, Colombia | \n| 3. | Yangtze–Jinsha–Tongtian–Dangqu (Chang Jiang) | 6,300 (6,418) | 3,917 (3,988) | 1,970,000[15][16] | 31,900[17][18][19] | East China Sea | China | \n| 4. | Mississippi–Missouri–Jefferson–Beaverhead–Red Rock–Hell Roaring | 6,275 | 3,902 | 3,248,000 | 21,300[20][10] | Gulf of Mexico | United States (98.5%), Canada (1.5%) | \n| 5. | Yenisey–Angara–Selenga–Ider | 5,539 | 3,445 | 2,580,000[21] | 20,200[22] | Kara Sea | Russia (97%), Mongolia (2.9%) | \n| 6. | Yellow River (Huang He) | 5,464 | 3,395 | 752,546 | 2,571 | Bohai Sea | China | \n| 7. | Ob–Irtysh | 5,410 | 3,364 | 2,990,000[21] | 13,100[22] | Gulf of Ob | Russia, Kazakhstan, China, Mongolia | \n| 8. | Río de la Plata–Paraná–Rio Grande[23] | 4,880 | 3,030 | 3,182,064[24] | 27,225[24] | Río de la Plata | Brazil (46.7%), Argentina (27.7%), Paraguay (13.5%), Bolivia (8.3%), Uruguay (3.8%) | \n| 9. | Congo–Lualaba-Luvua-Luapula-Chambeshi (Zaïre) | 4,700 | 2,922 | 3,680,000 | 41,400[25] | Atlantic Ocean | Democratic Republic of the Congo, Central African Republic, Angola, Republic of the Congo, Tanzania, Cameroon, Zambia, Burundi, Rwanda | \n| 10. | Amur–Argun (Heilong Jiang) | 4,444 | 2,763 | 1,855,000 | 12,360[26] | Sea of Okhotsk | Russia, China, Mongolia | \n| 11. | Lena | 4,400 | 2,736 | 2,490,000[21] | 18,300[22] | Laptev Sea | Russia | \n| 12. | Mekong (Lancang Jiang) | 4,350 | 2,705 | 810,000 | 16,010[18] | South China Sea | China, Myanmar, Laos, Thailand, Cambodia, Vietnam | \n| 13. | Mackenzie–Slave–Peace–Finlay | 4,241 | 2,637 | 1,805,200[21] | 9,800[22] | Beaufort Sea | Canada | \n| 14. | Niger | 4,200 | 2,611 | 2,117,700[27] | 8,570[27] | Gulf of Guinea | Nigeria (26.6%), Mali (25.6%), Niger (23.6%), Algeria (7.6%), Guinea (4.5%), Cameroon (4.2%), Burkina Faso (3.9%), Côte d'Ivoire, Benin, Chad | \n| 15. | Brahmaputra–Yarlung Tsangpo | 3,969 | 2,466 | 712,035 | 27,000[28][29][30] | Ganges | India (58.0%), China (28.8%), Bangladesh (6.6%), Disputed India/China (4.2%), Bhutan (2.4%) | \n| 16. | Murray–Darling–Culgoa–Balonne–Condamine | 3,672[31] | 2,282 | 1,061,000 | 767 | Southern Ocean | Australia | \n| 17. | Tocantins–Araguaia | 3,650 | 2,270 | 950,000 | 17,600[32] | Atlantic Ocean (Marajó Bay), Amazon Delta | Brazil | \n| 18. | Volga | 3,645 | 2,266 | 1,380,000 | 8,380[33] | Caspian Sea | Russia | \n| 19. | Shatt al-Arab–Euphrates–Murat | 3,596 | 2,236 | 938,173[34] | 3,350[34] | Persian Gulf | Iraq, Turkey, Syria, Iran | \n| 20. | Madeira–Mamoré–Grande–Caine–Rocha | 3,380 | 2,100 | 1,485,200 | 31,200[32] | Amazon | Brazil, Bolivia, Peru | \n| 21. | Purús ",
+            "chars": 44379,
+            "truncated": true,
+            "seconds": 0.8
+          },
+          {
+            "url": "https://www.dongascience.com/en/news/61142",
+            "title": "What is the World's Longest River? Amazon vs. Nile",
+            "text": "Amazon River vs. Nile River. Scientists are reportedly setting out in kayaks to measure the rivers' lengths themselves in a quest to find the world's longest. So, which river is truly the longest in the world?\nGuinness World Records and the Encyclopædia Britannica recognize Africa's Nile River as the longest river in the world. However, some scientists claim that the Amazon River in Brazil is the longest. Why do their asserted river lengths differ?\n● Why River Lengths Differ\nWhich is the world's longest river? According to the U.S. Geological Survey and the Encyclopædia Britannica, the Nile River is the longest at 6,650 km. However, Brazil's National Institute for Space Research (INPE) claims the Amazon River is the longest at 6,992 km. Why are the lengths so different?\nA river's length is determined by the distance between its starting point (source) and its ending point (mouth). However, defining a river's source is a complex process. As a river flows to the sea, it splits into multiple branches (tributaries).\nScientists have differing opinions on whether to follow the large, wide central tributary or a smaller, narrower side tributary, and whether to only count tributaries that flow year-round or also include those that dry up during the dry season. The length of a river inevitably changes depending on which source and which tributaries are followed to the mouth.\nResearchers have long debated the lengths of the Nile and Amazon rivers. In the 18th century, explorers and geographers explored both rivers firsthand to find their sources and mouths and estimate their lengths. They used tools like the sextant (an instrument used to measure the altitude of the sun to determine a ship's current position while sailing on a river or sea) to find the latitude and longitude at measurement points and created maps to measure the distance between two points. However, the accuracy was very low because each map had a different scale (the ratio representing the actual distance on the ground reduced on the map), and the debate continued.\nIn the 2000s, the development of artificial satellites made it easier to measure river lengths. In 2008, a team led by Dr. Paulo Martini of Brazil's National Institute for Space Research (INPE) analyzed satellite images and announced that the Amazon River, at 6,992 km, was 140 km longer than the Nile.\nThe research team used images from NASA's Landsat satellite to map the paths of both rivers and then calculated the length from source to mouth. However, the very next year, in 2009, a team led by Dr. Liu Shaochuang of the Chinese Academy of Sciences produced opposite results.\nThey used images from the same satellite as the Brazilian team but measured under different conditions, concluding that the Nile was the longest at 7,088 km. The team argued that only tributaries flowing year-round should be recognized and that both rivers should be measured simultaneously in late autumn when water flow is most consistent. Scientists have still not found a standard that everyone can agree on. This is why the debate continues to this day.\nIn 2012, a research team from the Department of Archaeology at the University of California, Berkeley, embarked on an adventure to find the 'true' source of the Amazon River. After navigating hidden, small tributaries of the Amazon in a GPS-equipped kayak, they found a stream flowing down a mountain ridge. Where was the source they found?\n● Towards the End of a Hidden Tributary\nThe Amazon River has about 1,100 tributaries. On a map, you can see hundreds of tributaries starting from the Peruvian Andes, intertwining like a spider's web as they flow through the rainforest to the Atlantic Ocean. Professor Sung Young-bae of the Department of Geography Education at Korea University said, \"The Amazon has far more tributaries than the Nile and flows through a dense rainforest, unlike the Nile which flows through areas with fewer trees, making it difficult to find its source.\"\nFor a long time, the source of the Amazon was considered to be a valley on Nevado Mismi, at the head of the Apurímac River in south-central Peru. However, in 2014, the research team from UC Berkeley's Department of Archaeology announced the discovery of a new source. The team focused on the Mantaro River, a tributary north of the Apurímac. The Mantaro River joins the Apurímac to form the Ene River, which then flows into the Ucayali River and eventually out to the Atlantic.\nThe upper Mantaro River is divided into three main tributaries. The team used maps to trace each tributary back to its starting point, then navigated downstream in GPS-equipped kayaks from the start of each branch to the point where all three converged. Data analysis allowed them to identify the most distant of the three points, 'Rumi Cruz mountain,' as the source of the Mantaro River.\nDr. James Contos stated, \"Satellite images cannot reflect the real-time, ever-changing state of a river. By using GPS devices on-site and analyzing the data concurrently with satellite images, we can accurately measure a river's length.\"\nThe team found that by measuring the Amazon's length from the Mantaro River source, the river is about 77 km longer than previously known. Dr. James Contos noted, \"There are opinions that do not recognize the Mantaro as the source because it runs dry during the five-month dry season,\" but he argued, \"To determine the maximum length of the river, the source should be defined as the most distant point from which even a single drop of rainwater flows to the river's mouth.\"\nNext April, a Brazilian expedition plans to embark on a journey to measure the length of the Amazon River, starting from the source found by Dr. James Contos. Can the expedition finally put an end to the debate over the world's longest river?\nQ. You are embarking on an expedition next year to personally measure the length of the Amazon River?\n\"I'm Yuri Sanada, a Brazilian explorer, diving instructor, writer, and producer. I am preparing ",
+            "chars": 9292,
+            "truncated": true,
+            "seconds": 0.77
+          },
+          {
+            "url": "https://www.abc12.com/news/what-s-the-world-s-longest-river-new-expedition-aims-to-settle-the-debate-once/article_eb585ba9-39c6-5231-aa76-6e417807faea.html",
+            "title": "What’s the world’s longest river? New expedition aims to settle the debate once and for all",
+            "text": "(CNN) — In today’s modern age, it might be fair to assume that science has decisively answered some of the bigger questions regarding the natural world – or at least those dependent upon sheer physical measurements. But one seemingly straightforward conclusion has continued to confound: Just what is the longest river in the world?\nIndeed, in 2023, science is still grappling with the answer.\nThe title of “world’s longest river” is officially bestowed upon Africa’s Nile by authoritative sources like Encyclopedia Britannica and Guinness World Records. But an upcoming Amazon River expedition by a team of international explorers and researchers – traveling via rafts, horseback and solar-paneled boats – is readying to contest that designation.\n“The Nile is like a worm and the Amazon is an anaconda,” 55-year-old Brazilian expedition leader Yuri Sanada, a seasoned explorer and film producer, recounts of his colleague’s metaphorical take on the Amazon’s volume, which carries four times more water than any other river.\n“So there’s no comparison – we have the biggest river. But the longest, we will see.”\nA 7,000-kilometer expedition\nThe planned five-month-long expedition, due to set off in April 2024, aims to voyage the Amazon’s full length, using modern river-mapping satellite technology to scientifically prove once and for all that the Amazon is not just the world’s most voluminous river, but its longest.\nNotably, the Amazon is not one singular stretch of water, but rather part of a greater “river system” spanning much of northern South America. Not dissimilar to the branches of a tree, its network includes multiple sources and tributaries.\nThe length dispute largely stems from the issue of where the Amazon begins. While Britannica and others have traditionally measured the river as starting from the headwaters of the Apurimac River, in southern Peru, American neuroscientist-turned-river expeditionist James “Rocky” Contos, 51, claims to have discovered a more distant river source – the Mantaro River, in northern Peru – while researching whitewater rafting routes in the country.\n“I was aware that the most distant source of the Amazon was considered to be the Apurimac, but when I was gathering all information – maps, hydrographs, etc. – in preparation for my trip to Peru, I realized that another river appeared to be longer,” Contos says.\nHe further verified this information with topographic maps, satellite imagery and GPS measurements while kayaking there, which he published research on in 2014.\n“The discovery of the new source adds 77 kilometers (48 miles) to the length of the Amazon compared to the previously considered source,” he says.\nSanada says Contos’s findings offer the expedition team an “excuse to be there,” explaining that while mapping the river is its ostensible goal, the expedition has greater aims of more fully documenting and shining a global spotlight on the Amazon rainforest region’s rich biodiversity – and the need for the worldwide community to work together to help conserve it.\nThe planned 7,000-kilometer (4,350-mile) spring expedition route will span the Amazon River’s course through Peru, Colombia and Brazil, starting at its newly purported source at the Mantaro, deep in the Peruvian Andes.\nThe Mantaro’s white waters will be navigated on a rafting expedition with Contos at the helm; once the Mantaro meets the Ene River, the voyage’s longer segment will begin aboard a trio of custom-built solar- and pedal-powered boats that will follow the remainder of the Amazon out to the Atlantic Ocean, on the Brazilian coast.\nSanada says that in early 2025 there will be a secondary expedition starting at the Apurimac River in Peru, the traditionally accepted source of the Amazon, which will allow for a second set of measurements. This segment will reportedly be accompanied by French explorer Celine Cousteau (granddaughter of famed oceanographer Jacques Cousteau) via horseback ride along the riverbanks.\nSanada is currently overseeing a team of roughly 50 collaborators on the project from across the Americas and Europe. The expedition has already secured some prestigious partnerships: support from the Explorers Club, an IMAX deal for a related film production and an assignment to produce a new Amazon river map for Harvard University.\nSanada says the expedition will also host a rotating cast of international scientific researchers, including from partner universities in Brazil, Peru, Colombia, the US and other countries, who will join at different stages with aims of bringing sustainable technology to traditional Amazonian communities.\n“These projects will teach them how to treat the water, techniques on how to build better houses with natural materials, bring electric energy from renewable sources, waste treatment, electromobility transportation, and more,” he explains. “It’s going to really change the life of people there.”\nThe hybrid solar- and pedal-powered expedition boats themselves are meant to demonstrate an affordable, efficient and pollution-reducing alternative to the gas-powered motorboats currently in use by the local communities.\nDeveloped in partnership with a local Brazilian university, the vessels are being constructed with locally sourced bioresin and natural fibers, as well as motors made from 3D printers. Following the expedition, boat motors will be donated locally in what Sanada calls “part of the legacy of the expedition.”\nArmed escorts and bullet-proof cabins\nHowever, despite these optimistic goals, this is not a journey without peril.\n“In this kind of expedition, a lot of things can go wrong,” Sanada says, citing the potential for boats to collapse and wilderness risks (the jungle contains jaguars, anacondas, poisonous frogs and more).\n“The most dangerous part,” though, Sanada says, is “the human interaction.” He notes every time the team comes across somebody in the wilderness, they’ll have to wonder, “Are they drug lords? Are they enemies? Or just a friendly tribe ",
+            "chars": 9230,
+            "truncated": true,
+            "seconds": 0.48
+          },
+          {
+            "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+            "title": "What is the Longest River in the World? | HISTORY",
+            "text": "By: Nate Barksdale\nWhat is the Longest River in the World?\nThe longest river in the world, measured from its mouth to its most distant, year-round source, is likely the Amazon, which flows 4,345 miles from the Peruvian Andes through Brazil to the Atlantic Ocean.\nHowever, much depends on how you measure it.\nReading the Nile\nAncient Egyptians used a Nilometer to treat the rise and fall or the Nile during the flood season. This allowed them to predict which crops would be most successful in the coming harvest.\nUntil 2007, the title belonged to the Nile, which runs 4,258 miles from the mountains of Burundi to its famed and fertile delta fan, where Egypt meets the Mediterranean Sea. The two lengths are close enough that measuring techniques and philosophies can be quite controversial. In fact, the geographers who crowned the Amazon champion were funded in part by the Brazilian government.\nThe Ancient Egyptians were familiar with the Nile as far upstream as today’s Khartoum, Sudan, some 1,700 miles from the river’s mouth. In A.D. 150 Ptolemy, the famed Greek geographer living in Roman Egypt, wrote that the river originated in the “Mountains of the Moon” deep in the African interior. In 1862 English explorer John Hanning Speke journeyed from Africa’s east coast to find what he considered to be the source, where the river exits Lake Victoria in present-day Uganda.\nGeographers did not explore the Amazon’s most distant sources until the mid-20th century, and it was only with the advent of GPS technologies that ever-more accurate estimates, like the 2007 survey, were made possible. Great rivers change course over the seasons and the years, making it difficult to determine which measurement comprises its accurate length. As the crow flies, it is about 2,400 miles from the Nile’s source to its outlet (the meandering Amazon covers a mere 1,100 miles of straight-line distance).\nWhy the Nile River Was So Important to Ancient Egypt\nFrom nourishing agricultural soil to serving as a transportation route, the Nile was vital to ancient Egypt's civilization.",
+            "chars": 2072,
+            "truncated": false,
+            "seconds": 0.29
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.britannica.com/place/Which-river-is-longer-the-Nile-River-or-the-Amazon-River",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.19
+          },
+          {
+            "url": "https://www.washingtonpost.com/world/2023/06/12/amazon-nile-longest-river/",
+            "error": "timeout",
+            "seconds": 15.17
+          }
+        ],
+        "unused": []
+      },
+      "answer": {
+        "text": "The Nile is the traditionally recognized longest river, including by Guinness World Records and Encyclopædia Britannica [3]. However, the sources disagree: HISTORY says the Amazon is likely longer, depending on how it is measured [5]. The dispute remains unresolved because scientists have not agreed on a measurement standard [3].",
+        "citations": [
+          {
+            "source": 3,
+            "url": "https://www.dongascience.com/en/news/61142",
+            "quote": "Guinness World Records and the Encyclopædia Britannica recognize Africa's Nile River as the longest river in the world.",
+            "verified": true
+          },
+          {
+            "source": 5,
+            "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+            "quote": "The longest river in the world, measured from its mouth to its most distant, year-round source, is likely the Amazon",
+            "verified": true
+          },
+          {
+            "source": 5,
+            "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+            "quote": "However, much depends on how you measure it.",
+            "verified": true
+          },
+          {
+            "source": 3,
+            "url": "https://www.dongascience.com/en/news/61142",
+            "quote": "Scientists have still not found a standard that everyone can agree on.",
+            "verified": true
+          }
+        ],
+        "insufficient_evidence": false,
+        "parse_ok": true
+      },
+      "critique": {
+        "verdict": "sufficient",
+        "missing": "",
+        "suggested_queries": [],
+        "reason": "The answer addresses both competing claims and explains that the result depends on measurement, with citations supporting each point and the unresolved status.",
+        "parse_ok": true
+      },
+      "usage": {
+        "search": {
+          "seconds": 5.0,
+          "llm_calls": 2,
+          "input_tokens": 5208,
+          "output_tokens": 75,
+          "searches": 1,
+          "cost_usd": 0.00414
+        },
+        "fetch": {
+          "seconds": 15.2,
+          "llm_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "searches": 0,
+          "cost_usd": 0.0
+        },
+        "answer": {
+          "seconds": 5.1,
+          "llm_calls": 1,
+          "input_tokens": 10176,
+          "output_tokens": 185,
+          "searches": 0,
+          "cost_usd": 0.022202
+        },
+        "critic": {
+          "seconds": 90.3,
+          "llm_calls": 1,
+          "input_tokens": 618,
+          "output_tokens": 49,
+          "searches": 0,
+          "cost_usd": 0.001726
+        }
+      }
+    }
+  ],
+  "answer": {
+    "text": "The Nile is the traditionally recognized longest river, including by Guinness World Records and Encyclopædia Britannica [3]. However, the sources disagree: HISTORY says the Amazon is likely longer, depending on how it is measured [5]. The dispute remains unresolved because scientists have not agreed on a measurement standard [3].",
+    "citations": [
+      {
+        "source": 3,
+        "url": "https://www.dongascience.com/en/news/61142",
+        "quote": "Guinness World Records and the Encyclopædia Britannica recognize Africa's Nile River as the longest river in the world.",
+        "verified": true
+      },
+      {
+        "source": 5,
+        "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+        "quote": "The longest river in the world, measured from its mouth to its most distant, year-round source, is likely the Amazon",
+        "verified": true
+      },
+      {
+        "source": 5,
+        "url": "https://www.history.com/articles/what-is-the-longest-river-in-the-world",
+        "quote": "However, much depends on how you measure it.",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://www.dongascience.com/en/news/61142",
+        "quote": "Scientists have still not found a standard that everyone can agree on.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "answer_sources": [
+    "https://www.nationalgeographic.com/science/article/amazon-longer-than-nile-river",
+    "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+    "https://www.dongascience.com/en/news/61142",
+    "https://www.abc12.com/news/what-s-the-world-s-longest-river-new-expedition-aims-to-settle-the-debate-once/article_eb585ba9-39c6-5231-aa76-6e417807faea.html",
+    "https://www.history.com/articles/what-is-the-longest-river-in-the-world"
+  ],
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 16002,
+    "cached_input_tokens": 4224,
+    "output_tokens": 309,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.028068,
+    "summary": "~$0.02807 (16,002 in / 309 out tokens, 4 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.0,
+    "fetch": 15.2,
+    "answer": 5.1,
+    "critic": 90.3,
+    "total": 115.6
+  },
+  "stages": {
+    "search": {
+      "seconds": 5.0,
+      "llm_calls": 2,
+      "input_tokens": 5208,
+      "output_tokens": 75,
+      "searches": 1,
+      "cost_usd": 0.00414
+    },
+    "fetch": {
+      "seconds": 15.2,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "searches": 0,
+      "cost_usd": 0.0
+    },
+    "answer": {
+      "seconds": 5.1,
+      "llm_calls": 1,
+      "input_tokens": 10176,
+      "output_tokens": 185,
+      "searches": 0,
+      "cost_usd": 0.022202
+    },
+    "critic": {
+      "seconds": 90.3,
+      "llm_calls": 1,
+      "input_tokens": 618,
+      "output_tokens": 49,
+      "searches": 0,
+      "cost_usd": 0.001726
+    }
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Nile Amazon longest river in the world debate authoritative source length"
+    ],
+    "urls_fetched": [
+      "https://www.nationalgeographic.com/science/article/amazon-longer-than-nile-river",
+      "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+      "https://www.dongascience.com/en/news/61142",
+      "https://www.abc12.com/news/what-s-the-world-s-longest-river-new-expedition-aims-to-settle-the-debate-once/article_eb585ba9-39c6-5231-aa76-6e417807faea.html",
+      "https://www.history.com/articles/what-is-the-longest-river-in-the-world"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.britannica.com/place/Which-river-is-longer-the-Nile-River-or-the-Amazon-River",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.washingtonpost.com/world/2023/06/12/amazon-nile-longest-river/",
+        "error": "timeout"
+      }
+    ],
+    "rounds": 1,
+    "critic_verdicts": [
+      "sufficient"
+    ],
+    "answer": "The Nile is the traditionally recognized longest river, including by Guinness World Records and Encyclopædia Britannica [3]. However, the sources disagree: HISTORY says the Amazon is likely longer, depending on how it is measured [5]. The dispute remains unresolved because scientists have not agreed on a measurement standard [3].",
+    "citations_verified": "4/4",
+    "cost_usd": 0.028068,
+    "total_seconds": 115.6
+  }
+}

@@ -22,6 +22,8 @@ def save_run(run: RunResult) -> Path:
         "queries": [q for r in run.rounds for q in r.search.queries],
         "urls_fetched": [p.url for r in run.rounds for p in r.fetch.pages],
         "urls_failed": [{"url": f.url, "error": f.error} for r in run.rounds for f in r.fetch.failures],
+        "rounds": len(run.rounds),
+        "critic_verdicts": [r.critique.verdict for r in run.rounds if r.critique],
         "answer": run.answer.text if run.answer else None,
         "citations_verified": (
             f"{sum(c.verified for c in run.answer.citations)}/{len(run.answer.citations)}" if run.answer else None
