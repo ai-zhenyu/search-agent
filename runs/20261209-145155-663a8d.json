@@ -1,0 +1,326 @@
+{
+  "run_id": "20261209-145155-663a8d",
+  "started_at": "2026-12-09T14:51:55",
+  "question": "Which country has a larger population, Nigeria or Brazil, and by roughly how much?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-145155",
+    "qid": "q03"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Nigeria Brazil population 2026 UN population estimates"
+        ],
+        "candidates": [
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 1,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Data based on the latest United Nations Population Division estimates. Nigeria 242,431,832 +2.06% 4,904,050. Brazil 213,562,666 +0.35% 750,261 26 8,358,140 − ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 2,
+            "title": "World Population Prospects 2024",
+            "url": "https://population.un.org/wpp/",
+            "snippet": "official United Nations population estimates and projections. It presents population estimates from 1950 to the present for 237 countries or areas,",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 3,
+            "title": "The World's Most Populated Countries: 2026 Ranking (8.2 Billion People) - Ryo",
+            "url": "https://ryo.co/en/articles/france/paris/most-populated-countries-in-the-world/",
+            "snippet": "Brazil during the 2010s ・ 2026 estimates based on UN projections ・ some projections place Nigeria in 3rd place worldwide ahead of the United ...",
+            "date": "Sep 16, 2026"
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 4,
+            "title": "Population: Brazil vs Nigeria (1960-2026 charts)",
+            "url": "https://georank.org/population/brazil/nigeria",
+            "snippet": "In 2026, based on the adjusted UN estimation, the current Brazil's population is 214,215,015 people compared to 246,743,841 in Nigeria.",
+            "date": "Nov 23, 2026"
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 5,
+            "title": "World population",
+            "url": "https://en.wikipedia.org/wiki/World_population",
+            "snippet": "Brazil 221,541,832 2.67% 9 Dec 2026 National population clock [97] Nigeria billion people live in these ten countries, representing around 57% of the world's ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 7,
+            "title": "Has the population peaked? 2026",
+            "url": "https://ourworldindata.org/grapher/population-peak-status",
+            "snippet": "Whether the population has passed its highest value between 1950 and 2100, based on UN estimates and medium-scenario projections.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 8,
+            "title": "Nigeria Population 2026: 242 Million, Age and Ethnic Groups",
+            "url": "https://www.riotimesonline.com/nigeria-population-ethnic-groups-explained-2026/",
+            "snippet": "Nigeria has 242.4 million people in 2026, UN estimates show. Median age is about 18 and the UN projects 359 million by 2050.",
+            "date": "Oct 10, 2026"
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 1,
+            "title": "Countries in the world by population (2026)",
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "snippet": "Data based on the latest United Nations Population Division estimates. Nigeria 242,431,832 +2.06% 4,904,050. Brazil 213,562,666 +0.35% 750,261 26 8,358,140 − ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 2,
+            "title": "World Population Prospects 2024",
+            "url": "https://population.un.org/wpp/",
+            "snippet": "official United Nations population estimates and projections. It presents population estimates from 1950 to the present for 237 countries or areas,",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 3,
+            "title": "The World's Most Populated Countries: 2026 Ranking (8.2 Billion People) - Ryo",
+            "url": "https://ryo.co/en/articles/france/paris/most-populated-countries-in-the-world/",
+            "snippet": "Brazil during the 2010s ・ 2026 estimates based on UN projections ・ some projections place Nigeria in 3rd place worldwide ahead of the United ...",
+            "date": "Sep 16, 2026"
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 4,
+            "title": "Population: Brazil vs Nigeria (1960-2026 charts)",
+            "url": "https://georank.org/population/brazil/nigeria",
+            "snippet": "In 2026, based on the adjusted UN estimation, the current Brazil's population is 214,215,015 people compared to 246,743,841 in Nigeria.",
+            "date": "Nov 23, 2026"
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 5,
+            "title": "World population",
+            "url": "https://en.wikipedia.org/wiki/World_population",
+            "snippet": "Brazil 221,541,832 2.67% 9 Dec 2026 National population clock [97] Nigeria billion people live in these ten countries, representing around 57% of the world's ...",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 6,
+            "title": "Our International Database now includes updated population estimates, projections and other demographic data through the year 2100 for 25 countries and areas, plus data for 16638",
+            "url": "https://www.facebook.com/uscensusbureau/videos/our-international-database-now-includes-updated-population-estimates-projections/3543770419130183/",
+            "snippet": "",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 7,
+            "title": "Has the population peaked? 2026",
+            "url": "https://ourworldindata.org/grapher/population-peak-status",
+            "snippet": "Whether the population has passed its highest value between 1950 and 2100, based on UN estimates and medium-scenario projections.",
+            "date": null
+          },
+          {
+            "query": "Nigeria Brazil population 2026 UN population estimates",
+            "rank": 8,
+            "title": "Nigeria Population 2026: 242 Million, Age and Ethnic Groups",
+            "url": "https://www.riotimesonline.com/nigeria-population-ethnic-groups-explained-2026/",
+            "snippet": "Nigeria has 242.4 million people in 2026, UN estimates show. Median age is about 18 and the UN projects 359 million by 2050.",
+            "date": "Oct 10, 2026"
+          }
+        ],
+        "notes": "The 2026 country ranking provides comparable UN-based estimates for both countries, and the UN Population Division supplies the authoritative underlying source.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Nigeria Brazil population 2026 UN population estimates\"}",
+            "result_preview": "[R1] Countries in the world by population (2026) | worldometers.info\n     Data based on the latest United Nations Population Division estimates. Nigeria 242,431,832 +2.06% 4,904,050. Brazil 213,562,66"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.worldometers.info/world-population/population-by-country/",
+            "title": "Population by Country (2026) - Worldometer",
+            "text": "This list includes both the 195 countries and 44 of the 48 other entities, such as overseas territories and special administrative regions. Data based on the latest United Nations Population Division estimates.\nClick a name for current estimates (live population clock), historical data, and projected figures.\nSee also: World Population\n| # | Country or other entity | Population 2026 | Yearly Change | Net Change | Density (P/km²) | Land Area (km²) | Migrants (net) | Fert. Rate | Median Age | Urban Pop % | World Share | \n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 |  | 1,476,625,576 | +0.87% | 12,760,051 | 497 | 2,973,193 | −440,456 | 1.93 | 29.2 | 36.0%[1] | 17.8% | \n| 2 |  | 1,412,914,089 | −0.22% | −3,182,005 | 151 | 9,326,410 | −232,107 | 1.03 | 40.6 | 66.8% | 17.0% | \n| 3 |  | 349,035,494 | +0.51% | 1,759,686 | 38 | 9,147,420 | 1,177,848 | 1.62 | 38.7 | 80.3%[2] | 4.2% | \n| 4 |  | 287,886,782 | +0.76% | 2,165,546 | 159 | 1,811,569 | −39,472 | 2.08 | 30.7 | 60.0% | 3.5% | \n| 5 |  | 259,299,792 | +1.60% | 4,080,238 | 303 | 856,692 | −1,144,738 | 3.44 | 20.8 | 39.9% | 3.1% | \n| 6 |  | 242,431,832 | +2.06% | 4,904,050 | 266 | 910,768 | −2,810 | 4.20 | 18.3 | 64.6% | 2.9% | \n| 7 |  | 213,562,666 | +0.35% | 750,261 | 26 | 8,358,140 | −205,642 | 1.59 | 35.2 | 88.5% | 2.6% | \n| 8 |  | 177,818,044 | +1.21% | 2,131,144 | 1,366 | 130,170 | −371,398 | 2.09 | 26.3 | 33.8% | 2.1% | \n| 9 |  | 143,394,458 | −0.42% | −602,935 | 9 | 16,377,742 | 324,924 | 1.47 | 40.7 | 75.4%[3] | 1.7% | \n| 10 |  | 138,902,185 | +2.53% | 3,430,134 | 127 | 1,096,570 | 27,298 | 3.72 | 19.3 | 24.6% | 1.7% | \n| 11 |  | 132,997,658 | +0.80% | 1,050,758 | 68 | 1,943,945 | −109,844 | 1.85 | 30.0 | 80.3% | 1.6% | \n| 12 |  | 122,427,731 | −0.55% | −675,748 | 336 | 364,485 | 128,619 | 1.23 | 50.2 | 92.4%[4] | 1.5% | \n| 13 |  | 120,101,175 | +1.47% | 1,735,181 | 121 | 995,450 | −52,287 | 2.68 | 24.7 | 43.0% | 1.4% | \n| 14 |  | 117,724,472 | +0.80% | 937,510 | 395 | 298,170 | −144,275 | 1.86 | 26.6 | 56.1% | 1.4% | \n| 15 |  | 116,452,162 | +3.21% | 3,619,689 | 51 | 2,267,048 | −28,843 | 5.80 | 15.9 | 45.5% | 1.4% | \n| 16 |  | 102,177,431 | +0.57% | 578,904 | 330 | 310,070 | −51,045 | 1.86 | 33.9 | 39.2% | 1.2% | \n| 17 |  | 93,168,497 | +0.81% | 750,816 | 61 | 1,531,595 | 66,848 | 1.66 | 34.5 | 77.7% | 1.1% | \n| 18 |  | 87,926,082 | +0.27% | 240,656 | 114 | 769,632 | −217,896 | 1.62 | 33.9 | 89.6% | 1.1% | \n| 19 |  | 83,644,258 | −0.51% | −430,817 | 240 | 348,672 | 158,442 | 1.46 | 45.7 | 82.3%[5] | 1.0% | \n| 20 |  | 72,563,780 | +2.86% | 2,017,915 | 82 | 885,800 | −25,275 | 4.41 | 17.6 | 37.6% | 0.87% | \n| 21 |  | 71,559,614 | −0.08% | −60,249 | 140 | 510,890 | 29,200 | 1.19 | 41.0 | 63.7% | 0.86% | \n| 22 |  | 69,931,528 | +0.55% | 380,196 | 289 | 241,930 | 364,099 | 1.53 | 40.2 | 83.4% | 0.84% | \n| 23 |  | 66,746,401 | +0.14% | 95,597 | 121 | 549,970 | 88,533 | 1.64 | 42.5 | 78.9% | 0.80% | \n| 24 |  | 65,453,084 | +1.09% | 705,765 | 54 | 1,214,470 | 131,684 | 2.17 | 28.9 | 64.0% | 0.79% | \n| 25 |  | 58,926,166 | −0.37% | −220,094 | 200 | 294,140 | 58,272 | 1.22 | 48.6 | 69.8% | 0.71% | \n| 26 |  | 58,636,412 | +1.92% | 1,103,920 | 103 | 569,140 | −34,838 | 3.07 | 20.3 | 32.6%[6] | 0.71% | \n| 27 |  | 55,184,819 | +0.61% | 334,171 | 84 | 653,508 | −40,682 | 2.06 | 30.4 | 30.7% | 0.66% | \n| 28 |  | 53,936,226 | +0.96% | 510,591 | 52 | 1,038,700 | 115,815 | 1.60 | 33.0 | 79.1% | 0.65% | \n| 29 |  | 53,282,719 | +3.14% | 1,620,571 | 31 | 1,731,671 | 252,038 | 4.13 | 18.8 | 35.0%[7] | 0.64% | \n| 30 |  | 52,761,470 | +2.68% | 1,376,576 | 268 | 197,100 | −121,799 | 3.97 | 17.1 | 32.6%[8] | 0.64% | \n| 31 |  | 51,600,388 | −0.13% | −66,641 | 532 | 96,920 | 62,644 | 0.76 | 46.2 | 81.2% | 0.62% | \n| 32 |  | 48,028,334 | +1.25% | 593,022 | 20 | 2,381,740 | −28,841 | 2.62 | 28.8 | 76.4% | 0.58% | \n| 33 |  | 48,007,437 | +2.10% | 986,663 | 110 | 437,367 | −13,102 | 3.13 | 21.1 | 70.0% | 0.58% | \n| 34 |  | 47,850,793 | −0.08% | −39,165 | 96 | 498,980 | 85,305 | 1.24 | 46.3 | 80.7%[9] | 0.58% | \n| 35 |  | 46,003,734 | +0.33% | 152,356 | 17 | 2,736,690 | 2,316 | 1.51 | 33.3 | 92.4% | 0.55% | \n| 36 |  | 45,047,068 | +2.74% | 1,202,956 | 69 | 652,230 | −53,884 | 4.56 | 17.4 | 26.2% | 0.54% | \n| 37 |  | 42,961,653 | +2.84% | 1,187,775 | 81 | 527,968 | −22,178 | 4.33 | 18.5 | 37.2% | 0.52% | \n| 38 |  | 40,467,728 | +0.85% | 341,005 | 4 | 9,093,507 | 291,403 | 1.33 | 40.8 | 83.1%[10] | 0.49% | \n| 39 |  | 40,215,180 | +3.01% | 1,175,141 | 32 | 1,246,700 | −4,270 | 4.89 | 16.7 | 72.3% | 0.48% | \n| 40 |  | 39,535,848 | +1.43% | 555,472 | 68 | 579,330 | −6,229 | 1.00 | 41.8 | 69.7% | 0.48% | \n| 41 |  | 38,762,441 | +0.86% | 331,671 | 87 | 446,300 | −60,886 | 2.16 | 30.1 | 63.5% | 0.47% | \n| 42 |  | 37,843,188 | −0.78% | −297,722 | 124 | 304,255 | −7,971 | 1.31 | 43.0 | 60.2% | 0.46% | \n| 43 |  | 37,724,223 | +1.81% | 670,795 | 89 | 425,400 | −4,517 | 3.40 | 27.0 | 51.1% | 0.45% | \n| 44 |  | 36,639,850 | +2.83% | 1,008,197 | 47 | 786,380 | −55,988 | 4.54 | 16.6 | 38.0% | 0.44% | \n| 45 |  | 36,385,115 | +1.13% | 407,277 | 111 | 328,657 | 159,001 | 1.52 | 31.4 | 77.9%[11] | 0.44% | \n| 46 |  | 35,697,557 | +1.81% | 633,285 | 157 | 227,533 | −24,195 | 3.26 | 21.6 | 59.5% | 0.43% | \n| 47 |  | 35,165,787 | +1.73% | 599,459 | 16 | 2,149,690 | 108,660 | 2.27 | 29.7 | 84.8%[12] | 0.42% | \n| 48 |  | 34,922,148 | +1.00% | 345,483 | 27 | 1,279,996 | 6,707 | 1.93 | 30.5 | 86.0% | 0.42% | \n| 49 |  | 33,522,052 | +2.39% | 781,374 | 58 | 581,540 | −2,665 | 3.78 | 19.4 | 33.4%[13] | 0.40% | \n| 50 |  | 33,494,346 | +2.39% | 782,799 | 105 | 318,003 | 6,535 | 4.10 | 18.5 | 55.1%[14] | 0.40% | \n| 51 |  | 30,640,817 | +2.55% | 761,480 | 65 | 472,710 | −18,922 | 4.12 | 18.2 | 55.9%[15] | 0.37% | \n| 52 |  | 29,629,410 | +0.04% | 11,292 | 207 | 143,351 | −292,014 | 1.92 | 25.7 | 67.2%[16] | 0.36% | \n| 53 |  | 28,814,878 | +3.21% | 897,047 | 23 | 1,266,700 | −10,620 | 5.64 | 15.7 | 18.7%[17] | 0.35% | \n| 54 |  | 28,633,711 | +0.41% | 116,815 | 32 | 882,050 | −92,869 | 2.04 | ",
+            "chars": 32995,
+            "truncated": true,
+            "seconds": 0.6
+          },
+          {
+            "url": "https://ryo.co/en/articles/france/paris/most-populated-countries-in-the-world/",
+            "title": "Most Populated Countries in the World: Complete 2026 Ranking | Ryo",
+            "text": "The World's Most Populated Countries: 2026 Ranking (8.2 Billion People)\nIn 2026, the planet is home to 8.2 billion people, and this population is not distributed evenly. The two most populated countries in the world, India and China, together concentrate nearly 35% of humanity. Behind this duo, the demographic race holds surprises: Nigeria should surpass the United States before 2050, Ethiopia already figures in the global top 10 while it wasn't there at the beginning of the 2000s, and South Korea records the lowest fertility rate ever measured in a country, 0.72 children per woman. This ranking breaks down the top twenty nations, with updated population data, density, projections and what makes each territory's demographic uniqueness for each country. If you're planning a trip to one of these destinations, Ryo offers audio-guided tours to explore their major cities: find for example the Ryo audio guide The Land of the Morning Calm to visit Seoul, capital of a South Korea whose demographic vertigo is one of the most fascinating of the century. To go further, the article on the largest countries in the world by area offers a counterpoint: the most populated nations are not the most extensive.\n1. India, 1st Most Populated Country in the World\nEstimated population in 2026: ~1.463 billion inhabitants.\nIndia officially surpassed China in 2023 to become the most populated country on the planet, according to United Nations projections. This historic shift, long announced but postponed by Chinese birth control policies, is now complete. And unlike China, India has not reached its demographic peak: its population should continue to grow until around 1.7 billion around 2064 before beginning to decline.\nIndia is a continent in itself: 29 states several of which are more populated than most European countries. Uttar Pradesh, in the north, exceeds 230 million inhabitants, more than Brazil. Bihar and Maharashtra each exceed 120 million. The national average density approaches 485 inhabitants/km², but this average masks extremes: the Indo-Gangetic plain sometimes reaches 1,500 inhabitants/km², while arid Rajasthan falls below 50 inhabitants/km².\nThe age structure is a strategic asset: more than 65% of the population is under 35 years old. This demographic advantage fuels economic growth, but it requires creating about 12 million new jobs per year to absorb young people entering the job market. Mumbai and Delhi compete for the title of the world's most populated metropolises with agglomerations of 21 to 33 million inhabitants depending on boundaries.\nThe Indian fertility rate has fallen below the replacement threshold (2.1 children per woman) in the majority of southern states and in urban areas. In Bihar and Rajasthan, it remains higher, which explains why long-term projections remain higher for India than for its neighbors.\n2. China, 2nd in the Ranking\nEstimated population in 2026: ~1.407 billion inhabitants.\nChina officially recorded its first population decline in 2022, a first since the Great Leap Forward of the 1960s. Since then, the trend has confirmed: the number of births is falling despite the abandonment of the one-child policy (2015) then encouragement to have three children (2021). The Chinese fertility rate, estimated at 1.0 to 1.1 children per woman, is among the lowest in the world.\nThis demographic reversal will have profound consequences: accelerated aging of the working population, pressure on pension systems, contraction of the domestic market. UN projections predict that the Chinese population will fall to less than one billion before 2100, a spectacular compression in less than eighty years.\nChina remains the world's second largest economy and is home to colossal metropolises: Shanghai (25-28 million depending on boundaries) and Chongqing (more than 32 million within its administrative limits, dispersed over an immense territory). The national average density is 150 inhabitants/km², but coastal provinces concentrate most of the population while Tibet and Xinjiang, a quarter of the territory, remain quasi-deserted. In 2026, nearly one in five Chinese exceeds 60 years old.\n3. United States, 3rd in the Ranking\nEstimated population in 2026: ~345 million inhabitants.\nThe United States occupies a particular demographic position among major powers: it is the only G7 country whose population continues to grow substantially, mainly thanks to immigration. With a net migration flow of approximately 900,000 to 1.2 million people per year, the United States compensates for a native fertility rate that has fallen to 1.6 children per woman, insufficient alone to ensure generational renewal.\nNational density remains modest, 35 inhabitants/km², but distribution is very uneven. The Northeast megalopolis (Boston, New York, Philadelphia, Washington) concentrates more than 50 million people over a few hundred kilometers, while Alaska shows less than 1 inhabitant/km². Projections for 2050 credit the United States with 380 to 400 million inhabitants, maintaining their 3rd world rank. The Hispanic population, already at 65 million, should represent nearly 30% of the total by 2050.\n4. Indonesia, 4th in the Ranking\nEstimated population in 2026: ~283 million inhabitants.\nWith nearly 283 million inhabitants distributed over an archipelago of 17,000 islands, Indonesia is the world's largest island nation and the first Muslim-majority nation by population size. This fragmented geography makes territorial planning extremely complex: more than 56% of the population lives on Java island, which represents only 7% of the national territory, one of the most densely populated islands in the world, with more than 1,100 inhabitants/km².\nJakarta concentrated more than 10 million inhabitants before the government decided to move the capital to Nusantara, in Borneo, one of the most ambitious capital transfers in modern history. The Indonesian fertility rate (about 2.2 children per woman) ensures moderate but continued grow",
+            "chars": 24905,
+            "truncated": true,
+            "seconds": 0.81
+          },
+          {
+            "url": "https://georank.org/population/brazil/nigeria",
+            "title": "Population: Brazil vs Nigeria (1960-2026 charts)",
+            "text": "The latest officially reported population of Brazil was 212,812,405 in 2025 vs 237,527,782 people in Nigeria in 2025. In 2026, based on the adjusted UN estimation, the current Brazil's population is 214,215,015 people compared to 246,743,841 in Nigeria.\nPopulation statistics:\n- Nigeria's population is 1.15 times bigger than Brazil's.\n- Brazil is ranked the 7th most populous country in the world, while Nigeria is the 6th.\n- The countries together account for 5.53% of the world: 2.57% for Brazil vs 2.96% for Nigeria.\n- For the last 10 years, Brazil has had an average growth rate of +0.56% per year vs +2.25% in Nigeria.\n- Since 2007, the population of Brazil has increased from 189M people to 214M (13.6% growth), while Nigeria has grown from 153M to 247M (61% growth).\nBrazil vs Nigeria: population by year and forecast\n| Year | Population |  | \n|---|---|---|\n|  | Brazil | Nigeria | \n| 2100 | 164,266,855 | 481,640,156 | \n| 2099 | 165,476,254 | 481,456,918 | \n| 2098 | 166,696,264 | 481,181,892 | \n| 2097 | 167,929,414 | 480,838,161 | \n| 2096 | 169,170,182 | 480,422,467 | \n| 2095 | 170,418,279 | 479,938,579 | \n| 2094 | 171,673,285 | 479,395,022 | \n| 2093 | 172,929,867 | 478,769,369 | \n| 2092 | 174,196,660 | 478,059,864 | \n| 2091 | 175,465,250 | 477,236,907 | \n| 2090 | 176,741,676 | 476,329,495 | \n| 2089 | 178,016,467 | 475,326,347 | \n| 2088 | 179,298,655 | 474,231,442 | \n| 2087 | 180,582,637 | 473,035,563 | \n| 2086 | 181,869,555 | 471,732,001 | \n| 2085 | 183,154,436 | 470,328,175 | \n| 2084 | 184,439,572 | 468,806,172 | \n| 2083 | 185,726,230 | 467,187,453 | \n| 2082 | 187,015,781 | 465,472,417 | \n| 2081 | 188,304,247 | 463,643,190 | \n| 2080 | 189,585,345 | 461,705,493 | \n| 2079 | 190,860,450 | 459,644,523 | \n| 2078 | 192,128,265 | 457,477,264 | \n| 2077 | 193,387,405 | 455,218,871 | \n| 2076 | 194,635,237 | 452,849,991 | \n| 2075 | 195,871,705 | 450,367,356 | \n| 2074 | 197,098,086 | 447,789,885 | \n| 2073 | 198,312,538 | 445,117,028 | \n| 2072 | 199,508,048 | 442,340,440 | \n| 2071 | 200,684,948 | 439,464,323 | \n| 2070 | 201,838,290 | 436,505,329 | \n| 2069 | 202,969,511 | 433,437,998 | \n| 2068 | 204,078,136 | 430,286,232 | \n| 2067 | 205,156,343 | 427,032,499 | \n| 2066 | 206,210,336 | 423,702,640 | \n| 2065 | 207,233,670 | 420,285,359 | \n| 2064 | 208,223,021 | 416,778,394 | \n| 2063 | 209,184,325 | 413,198,800 | \n| 2062 | 210,111,930 | 409,551,159 | \n| 2061 | 211,000,165 | 405,827,482 | \n| 2060 | 211,851,790 | 402,041,765 | \n| 2059 | 212,667,148 | 398,197,311 | \n| 2058 | 213,439,165 | 394,284,767 | \n| 2057 | 214,172,487 | 390,311,065 | \n| 2056 | 214,860,969 | 386,267,580 | \n| 2055 | 215,511,064 | 382,162,992 | \n| 2054 | 216,119,176 | 378,000,511 | \n| 2053 | 216,684,051 | 373,769,779 | \n| 2052 | 217,203,400 | 369,472,476 | \n| 2051 | 217,673,624 | 365,120,741 | \n| 2050 | 218,102,997 | 360,706,317 | \n| 2049 | 218,492,176 | 356,243,287 | \n| 2048 | 218,825,106 | 351,724,743 | \n| 2047 | 219,107,600 | 347,142,279 | \n| 2046 | 219,337,375 | 342,505,549 | \n| 2045 | 219,518,678 | 337,807,869 | \n| 2044 | 219,643,532 | 333,050,132 | \n| 2043 | 219,714,087 | 328,230,652 | \n| 2042 | 219,730,173 | 323,363,366 | \n| 2041 | 219,688,816 | 318,443,989 | \n| 2040 | 219,589,786 | 313,468,061 | \n| 2039 | 219,450,960 | 308,450,008 | \n| 2038 | 219,263,564 | 303,399,842 | \n| 2037 | 219,033,555 | 298,327,800 | \n| 2036 | 218,758,565 | 293,227,654 | \n| 2035 | 218,441,478 | 288,115,630 | \n| 2034 | 218,079,673 | 282,995,818 | \n| 2033 | 217,677,081 | 277,875,880 | \n| 2032 | 217,230,117 | 272,747,599 | \n| 2031 | 216,739,295 | 267,645,657 | \n| 2030 | 216,202,357 | 262,562,767 | \n| 2029 | 215,618,762 | 257,484,616 | \n| 2028 | 214,992,547 | 252,445,821 | \n| 2027 | 214,315,680 | 247,437,680 | \n| 2026 | 213,593,266 | 242,458,365 | \n| 2025 | 212,812,405 | 237,527,782 | \n| 2024 | 211,998,573 | 232,679,478 | \n| 2023 | 211,140,729 | 227,882,945 | \n| 2022 | 210,306,415 | 223,150,896 | \n| 2021 | 209,550,294 | 218,529,286 | \n| 2020 | 208,660,842 | 213,996,181 | \n| 2019 | 207,455,459 | 209,485,641 | \n| 2018 | 206,107,261 | 204,938,755 | \n| 2017 | 204,703,445 | 200,254,579 | \n| 2016 | 203,218,114 | 195,443,700 | \n| 2015 | 201,675,532 | 190,671,878 | \n| 2014 | 200,085,127 | 185,896,915 | \n| 2013 | 198,478,299 | 181,049,443 | \n| 2012 | 196,876,111 | 176,200,625 | \n| 2011 | 195,284,734 | 171,379,598 | \n| 2010 | 193,701,929 | 166,642,886 | \n| 2009 | 192,079,951 | 162,049,464 | \n| 2008 | 190,367,302 | 157,595,014 | \n| 2007 | 188,552,320 | 153,267,261 | \n| 2006 | 186,653,106 | 149,077,334 | \n| 2005 | 184,688,101 | 145,017,253 | \n| 2004 | 182,675,143 | 141,057,045 | \n| 2003 | 180,622,688 | 137,202,644 | \n| 2002 | 178,503,484 | 133,471,989 | \n| 2001 | 176,301,203 | 129,862,595 | \n| 2000 | 174,018,282 | 126,382,494 | \n| 1999 | 171,641,543 | 123,047,320 | \n| 1998 | 169,159,655 | 119,846,254 | \n| 1997 | 166,661,659 | 116,754,792 | \n| 1996 | 164,202,549 | 113,754,779 | \n| 1995 | 161,735,073 | 110,819,428 | \n| 1994 | 159,265,006 | 107,935,714 | \n| 1993 | 156,794,577 | 105,122,069 | \n| 1992 | 154,275,079 | 102,372,770 | \n| 1991 | 151,724,256 | 99,720,162 | \n| 1990 | 149,143,223 | 97,120,925 | \n| 1989 | 146,502,972 | 94,531,014 | \n| 1988 | 143,826,357 | 92,020,090 | \n| 1987 | 141,104,944 | 89,591,716 | \n| 1986 | 138,336,370 | 87,235,953 | \n| 1985 | 135,515,595 | 84,897,973 | \n| 1984 | 132,658,864 | 82,526,443 | \n| 1983 | 129,790,077 | 80,438,260 | \n| 1982 | 126,923,155 | 78,378,701 | \n| 1981 | 124,063,109 | 76,068,103 | \n| 1980 | 121,207,461 | 73,764,641 | \n| 1979 | 118,380,821 | 71,498,242 | \n| 1978 | 115,600,942 | 69,326,532 | \n| 1977 | 112,875,292 | 67,234,590 | \n| 1976 | 110,213,349 | 65,258,009 | \n| 1975 | 107,619,565 | 63,410,815 | \n| 1974 | 105,089,675 | 61,679,144 | \n| 1973 | 102,600,976 | 60,082,139 | \n| 1972 | 100,146,797 | 58,601,748 | \n| 1971 | 97,739,273 | 57,214,684 | \n| 1970 | 95,375,651 | 55,893,838 | \n| 1969 | 93,045,777 | 54,631,914 | \n| 1968 | 90,741,240 | 53,432,783 | \n| 1967 | 88,446,124 | 52,293,065 | \n| 1966 | 86,139,359 | 51,188,234 | \n| 1965 | 83",
+            "chars": 18533,
+            "truncated": true,
+            "seconds": 0.64
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/World_population",
+            "title": "World population - Wikipedia",
+            "text": "World population\nIn world demographics, the world population is the total number of humans currently alive. It was estimated by the United Nations to have exceeded 8 billion (8,000,000,000) on November 15, 2022. It took around 300,000 years of human prehistory and history for the human population to reach a billion and only 218 more years from there to reach 8 billion. As of 2026, the world population is approximately 8.3 billion.[2] However, this figure is only a very rough approximation (see § History).\nThe human population experienced continuous growth following the Great Famine of 1315–1317 and the end of the Black Death in 1350, when it had reached nearly 370 million.[3] The highest global population growth rates, with increases of over 1.8% per year, occurred between 1955 and 1975, peaking at 2.1% between 1965 and 1970.[4] The growth rate declined to 1.1% between 2015 and 2020 and is projected to decline further in the 21st century.[5] The global population is still increasing, but there is significant uncertainty about its long-term trajectory due to changing fertility and mortality rates.[6] The UN Department of Economics and Social Affairs (UNDESA) has projected the world population to reach between 9 and 10 billion people by 2050, providing an 80% confidence interval of 10–12 billion by the end of the 21st century,[1] with a growth rate by then of zero. However, other demographers predict that the human population may begin to decline in the second half of the 21st century if global fertility rates continue to fall.[7]\nThe total number of births globally, as of 2024, is approximately 132 million/year, which is projected to peak during the period 2040–2045 at 141 million/year and then decline slowly to 126 million/year by 2100.[8] The total number of deaths is currently 63 million/year and is projected to grow steadily to 122 million/year by 2100.[8]\nThe global median age of human beings, as of 2026, is 31.1 years.[9][2]\nHistory\nEstimates of world population by their nature are an aspect of modernity, possible only since the Age of Discovery. Early estimates for the population of the world[10] date to the 17th century: William Petty, in 1682, estimated the world population at 320 million (current estimates ranging close to twice this number); by the late 18th century, estimates ranged close to one billion (consistent with current estimates).[11] More refined estimates, broken down by continents, were published in the first half of the 19th century, at 600 million to 1 billion in the early 1800s and 800 million to 1 billion in the 1840s.[12]\nIt is difficult for estimates to be better than rough approximations, as even current population estimates are fraught with uncertainties from 3% to 5%.[13]\nPrehistoric patterns\nThe history of the world's population involves a great deal of speculation. Before 9000 BC, virtually all humans were hunter-gatherers living in small bands that usually verged on the edge of extinction. Survival depended on the capture of hunted animals; if supply of animals dwindled for any reason, humans would starve; if the human population grew too large the number of surviving animals would shrink, leading to starvation the next year for the hunters (humans had not yet invented the technique of domesticating and herding animals). The hunting cultures sometimes fished, and usually gathered wild seeds and nuts, but they did not plant or grow vegetables or any other crops. One very rough estimate is 8 million hunters lived circa 9000 BC when the first of several \"agricultural revolutions\" occurred in the eastern hemisphere (the dates are very conjectural). Around the year 9000 BC in the Middle East, for reasons unknown, some groups began to domesticate and graze sheep. The practice of cultivating plants was invented independently in three places: in the Middle East and Europe (wheat, 6500–3500 BC), in Southeast Asia (rice, 6800–4000 BC), and in Central America and Peru (corn, about 2500 BC).[14]\nAgriculture provided a steady food supply that could be stored for a year or longer in order to minimize the risk of famine. Farm production could be expanded by systematic human exertion. The new technology of farming meant that the food supply was proportional to the number of workers who could plant and harvest the crops. Every new pair of hands meant more food for the community, so children were valued in agricultural societies. Later, additional workers found useful work in building irrigation canals and systems that provided a stable water supply for crops, especially in Egypt, Mesopotamia, India, China, Peru and Mexico. The population could now grow because new people paid their own way. (It would take many centuries before the arable land supply became a limiting factor.) However, death rates were high, especially for infants and children, so even with high birth rates growth was slow. The same amount of land could support either 1,000 hunters or 100,000 farmers, and thus farmers ultimately won the fight for the land. Farmers gathered in permanent villages, and through a process of warfare consolidated into much larger states, including those in China, India, Egypt and Mesopotamia. From 300 to 1400 AD large agricultural states also existed throughout the eastern United States, called the \"Hopewell tradition\" and \"Mississippian cultures\". They are most famous as Mound Builders, but their culture collapsed (for unknown reasons) by 1500. The natives encountered by the English and French were nomadic hunters who supplemented their meat diet with cultivated vegetables.[15][16]\nAncient and post-classical history\nEstimates of the population of the world at the time agriculture emerged in around 10,000 BC have ranged between 1 million and 15 million.[17][18] Even earlier, genetic evidence suggests humans may have gone through a population bottleneck of between 1,000 and 10,000 people about 70,000 BC, according to the now largely discredited Toba catastrophe theory. By contr",
+            "chars": 82753,
+            "truncated": true,
+            "seconds": 0.92
+          },
+          {
+            "url": "https://ourworldindata.org/grapher/population-peak-status",
+            "title": "Has the population peaked?",
+            "text": "Interactive visualization requires JavaScript\nInterested in this chart?\nSubscribe to get email updates on Population and Demographic Change.\nSubscribe\nRelated research and data\n- Thailand’s population may have already peaked\n- Which countries have already passed peak population, and when will the rest do so?\nCharts\n- Age group with the largest population\n- Annual change in GDP, population and CO₂ emissions\n- Annual change in population1951-2100, with UN projections\n- Birth rate and death rate\n- Birth rate vs. death rate\n- Birth rates and death rates\n- Births and deaths per year1950-2100, with UN projections\n- Children per woman vs. Natural population growth\n- Contraceptive usage: modern methods vs. any methods\n- Crude death rate\n- Crude death rate: the share of the population that dies each yearWHO\n- Crude death rate: the share of the population that dies each yearIHME\n- Deaths by age group\n- England's economy over the long run: GDP per capita vs. population\n- England's economy over the long run: GDP vs. population\n- Fertility rate: births per woman1950-2100, with UN projections\n- How do UN Population projections compare to the previous revision?\n- Natural population growth rate1950-2100, with UN projections\n- Natural population growth rate vs. child mortality rate\n- Natural population growth rate vs. median age\n- Number of 1-year-olds, by sex\n- Number of births1950-2100, with UN projections\n- Number of births, by world region\n- Number of children under 15, by world region1950-2100, with UN projections\n- Number of children under 51950-2100, with UN projections\n- Number of children under 5, by world region2024-2100, UN projections\n- Number of children who die before age 5\n- Number of children, working-age adults, and older peopleStacked Area chart\n- Number of children, working-age adults, and older people1950-2100, with UN projections\n- Number of deaths1950-2100, with UN projections\n- Number of deaths, by world region\n- Number of live birthsHFD\n- Population\n- Population1950-2100, with UN projections\n- Populationsince 10,000 BCE\n- Population10,000 BCE to 2100, with UN projections\n- PopulationSince 10,000 BCE\n- Population by age groupBar chart\n- Population by age groupStacked Area chart\n- Population by age group1950-2100, with UN projections\n- Population by income levelWorld Bank\n- Population by world region10,000 BCE to 2100, with UN projections\n- Population density\n- Population growth rate1950-2100, with UN projections\n- Population growth rate with and without migration\n- Population growth rate, by level of development1950-2100, with UN projections\n- Population of England over history\n- Population: comparison of UN projections1950-2100, with UN projections\n- Prison population rate\n- Share of births registered\n- Share of global consumption-based CO₂ emissions and population\n- Share of women using contraceptives\n- Share of women who have the next birth\n- The demographic transition in England and Wales\n- The demographic transition in Sweden\n- World population growthSince 1700\n- World population, comparison of UN projections\n- World population, comparison of different historical sources",
+            "chars": 3138,
+            "truncated": false,
+            "seconds": 0.19
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://population.un.org/wpp/",
+            "error": "too little text (0 chars): paywall, login or JavaScript page?",
+            "seconds": 0.63
+          }
+        ],
+        "unused": [
+          "https://www.riotimesonline.com/nigeria-population-ethnic-groups-explained-2026/"
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "text": "Nigeria has the larger population, by roughly 30 million people in 2026 [3]. Source [3] gives inconsistent 2026 figures in its text and table, implying gaps of about 32.5 million and 28.9 million, respectively [3].",
+    "citations": [
+      {
+        "source": 3,
+        "url": "https://georank.org/population/brazil/nigeria",
+        "quote": "In 2026, based on the adjusted UN estimation, the current Brazil's population is 214,215,015 people compared to 246,743,841 in Nigeria.",
+        "verified": true
+      },
+      {
+        "source": 3,
+        "url": "https://georank.org/population/brazil/nigeria",
+        "quote": "| 2026 | 213,593,266 | 242,458,365 |",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 23995,
+    "cached_input_tokens": 0,
+    "output_tokens": 234,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.05133,
+    "summary": "~$0.05133 (23,995 in / 234 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.4,
+    "fetch": 1.7,
+    "answer": 4.2,
+    "total": 12.3
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Nigeria Brazil population 2026 UN population estimates"
+    ],
+    "urls_fetched": [
+      "https://www.worldometers.info/world-population/population-by-country/",
+      "https://ryo.co/en/articles/france/paris/most-populated-countries-in-the-world/",
+      "https://georank.org/population/brazil/nigeria",
+      "https://en.wikipedia.org/wiki/World_population",
+      "https://ourworldindata.org/grapher/population-peak-status"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://population.un.org/wpp/",
+        "error": "too little text (0 chars): paywall, login or JavaScript page?"
+      }
+    ],
+    "answer": "Nigeria has the larger population, by roughly 30 million people in 2026 [3]. Source [3] gives inconsistent 2026 figures in its text and table, implying gaps of about 32.5 million and 28.9 million, respectively [3].",
+    "citations_verified": "2/2",
+    "cost_usd": 0.05133,
+    "total_seconds": 12.3
+  }
+}

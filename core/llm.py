@@ -40,10 +40,13 @@ def call_llm(
     budget: Budget,
     tools: list[dict] | None = None,
     tool_choice: str | None = None,
+    json_mode: bool = False,
 ) -> LLMResponse:
     """Send a conversation to the LLM, record token usage in `budget`, and return the reply.
 
     tool_choice: None/"auto" lets the model decide; "required" forces it to call a tool.
+    json_mode:   the server guarantees the reply is one valid JSON object (the prompt must still
+                 describe the fields and mention JSON).
     """
     budget.check_tokens()
 
@@ -58,6 +61,8 @@ def call_llm(
         kwargs["tools"] = tools
         if tool_choice:
             kwargs["tool_choice"] = tool_choice
+    if json_mode:
+        kwargs["response_format"] = {"type": "json_object"}
 
     response = _get_client().chat.completions.create(**kwargs)
 

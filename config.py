@@ -12,7 +12,7 @@ load_dotenv(override=True)  # .env wins over system environment variables
 
 # --- LLM ---------------------------------------------------------------------
 LLM_PROVIDER = "openai"          # OpenAI-compatible API; endpoint = OPENAI_BASE_URL in .env (heyroute.ai). Later: "ollama"
-LLM_MODEL = "gpt-6.1-terra"      # must be a model the gateway actually serves (see DECISIONS.md D9)
+LLM_MODEL = "gpt-6.1-sol"        # must be a model the gateway actually serves (D9); switched from gpt-6.1-terra after its outage (D21)
 LLM_REASONING_EFFORT = "low"     # none | low | medium | high ...
 LLM_TIMEOUT_SECONDS = 60
 LLM_MAX_RETRIES = 2

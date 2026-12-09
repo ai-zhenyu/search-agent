@@ -1,0 +1,303 @@
+{
+  "run_id": "20261209-144953-303c72",
+  "started_at": "2026-12-09T14:49:53",
+  "question": "Which language has more native speakers, Spanish or English?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144857",
+    "qid": "q15"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "native speakers Spanish vs English number Ethnologue native language speakers"
+        ],
+        "candidates": [
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 2,
+            "title": "The table on the left shows the most commonly spoken five languages in the world by native [Others]",
+            "url": "https://www.gauthmath.com/solution/1752311775603717/The-table-on-the-left-shows-the-most-commonly-spoken-five-languages-in-the-world",
+            "snippet": "This means that 4.8% of the total number of non-native speakers worldwide spoke Spanish as a non-native language. The key to solving this problem is to identify ...",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 4,
+            "title": "Top 10 Most Spoken Languages 2020 | PDF | Linguistics | Human Communication",
+            "url": "https://www.scribd.com/document/851960988/Most-Spoken-Language-in-the-World-Google-Search",
+            "snippet": "1. Mandarin Chinese (1.1 billion speakers) ... · 2. English (983 million speakers) ... · 3. Hindustani (544 million speakers) ... · 4. Spanish (527 million ...",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 5,
+            "title": "The Most Spoken Languages in the World: English, Mandarin, and Spanish",
+            "url": "https://www.neoteo.com/en/the-most-spoken-languages-in-the-world",
+            "snippet": "English leads, and Spanish is in the Top 5, but it ranks second as a native language. Obviously, the infographic confirms all established trends ...",
+            "date": "Apr 29, 2021"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 6,
+            "title": "[FREE] The table shows the most commonly spoken five languages in the world by native and non-native speakers, in",
+            "url": "https://brainly.com/question/56626892",
+            "snippet": "The table shows the most commonly spoken five languages in the world by native and non-native speakers, in millions, according to the 2013 ...",
+            "date": "Jan 15, 2025"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 7,
+            "title": "The language spoken by the greatest number of native speakers in the world is",
+            "url": "https://www.chegg.com/homework-help/questions-and-answers/language-spoken-greatest-number-native-speakers-world-group-answer-choices-spanish-english-q265124072",
+            "snippet": "The language spoken by the greatest number of native speakers in the world is Group of answer choicesSpanish English Hindi Mandarin (Han Chinese)",
+            "date": "Apr 12, 2026"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 8,
+            "title": "Languages worldwide with the most native speakers",
+            "url": "https://www.statista.com/statistics/1871996/languages-worldwide-with-the-most-native-speakers/?srsltid=AY6E962JOBvcifm73HdnAaFv9VbVBv9M_jRfqje-_HBSMq5_rtUDHVBV",
+            "snippet": "In 2025, Mandarin was the language with the most native speakers worldwide, followed by Spanish and English. The most widely spoken language ...",
+            "date": "Apr 1, 2025"
+          }
+        ],
+        "selected_count": 0,
+        "all_results": [
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 1,
+            "title": "Which Language Is Spoken by More People Than English?",
+            "url": "https://www.facebook.com/fb-answers/which-language-is-spoken-by-more-people-than-english/",
+            "snippet": "Mandarin Chinese: 1.3 billion speakers 2. English: 983 million speakers 3. Hindi: 544 million speakers 4. Spanish: 460 million speakers 5. Arabic: 315 million ...",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 2,
+            "title": "The table on the left shows the most commonly spoken five languages in the world by native [Others]",
+            "url": "https://www.gauthmath.com/solution/1752311775603717/The-table-on-the-left-shows-the-most-commonly-spoken-five-languages-in-the-world",
+            "snippet": "This means that 4.8% of the total number of non-native speakers worldwide spoke Spanish as a non-native language. The key to solving this problem is to identify ...",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 3,
+            "title": "What languages are most spoken by native speakers, by percentage of countries? Is Spanish number one? What follows?",
+            "url": "https://www.quora.com/What-languages-are-most-spoken-by-native-speakers-by-percentage-of-countries-Is-Spanish-number-one-What-follows",
+            "snippet": "What languages are most spoken by native speakers, by percentage of countries? Is Spanish number one? What follows?",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 4,
+            "title": "Top 10 Most Spoken Languages 2020 | PDF | Linguistics | Human Communication",
+            "url": "https://www.scribd.com/document/851960988/Most-Spoken-Language-in-the-World-Google-Search",
+            "snippet": "1. Mandarin Chinese (1.1 billion speakers) ... · 2. English (983 million speakers) ... · 3. Hindustani (544 million speakers) ... · 4. Spanish (527 million ...",
+            "date": null
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 5,
+            "title": "The Most Spoken Languages in the World: English, Mandarin, and Spanish",
+            "url": "https://www.neoteo.com/en/the-most-spoken-languages-in-the-world",
+            "snippet": "English leads, and Spanish is in the Top 5, but it ranks second as a native language. Obviously, the infographic confirms all established trends ...",
+            "date": "Apr 29, 2021"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 6,
+            "title": "[FREE] The table shows the most commonly spoken five languages in the world by native and non-native speakers, in",
+            "url": "https://brainly.com/question/56626892",
+            "snippet": "The table shows the most commonly spoken five languages in the world by native and non-native speakers, in millions, according to the 2013 ...",
+            "date": "Jan 15, 2025"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 7,
+            "title": "The language spoken by the greatest number of native speakers in the world is",
+            "url": "https://www.chegg.com/homework-help/questions-and-answers/language-spoken-greatest-number-native-speakers-world-group-answer-choices-spanish-english-q265124072",
+            "snippet": "The language spoken by the greatest number of native speakers in the world is Group of answer choicesSpanish English Hindi Mandarin (Han Chinese)",
+            "date": "Apr 12, 2026"
+          },
+          {
+            "query": "native speakers Spanish vs English number Ethnologue native language speakers",
+            "rank": 8,
+            "title": "Languages worldwide with the most native speakers",
+            "url": "https://www.statista.com/statistics/1871996/languages-worldwide-with-the-most-native-speakers/?srsltid=AY6E962JOBvcifm73HdnAaFv9VbVBv9M_jRfqje-_HBSMq5_rtUDHVBV",
+            "snippet": "In 2025, Mandarin was the language with the most native speakers worldwide, followed by Spanish and English. The most widely spoken language ...",
+            "date": "Apr 1, 2025"
+          }
+        ],
+        "notes": "",
+        "stopped_reason": "final",
+        "used_fallback": true,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"native speakers Spanish vs English number Ethnologue native language speakers\"}",
+            "result_preview": "[R1] The table on the left shows the most commonly spoken five languages in the world by native [Others] | gauthmath.com\n     This means that 4.8% of the total number of non-native speakers worldwide "
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.neoteo.com/en/the-most-spoken-languages-in-the-world",
+            "title": "The Most Spoken Languages in the World: English, Mandarin, and Spanish | NeoTeo",
+            "text": "One of the first hurdles in identifying the world's most spoken languages is defining what counts as a language. Some sources stick strictly to linguistics, while others incorporate multiple social components. Researchers at Ethnologue calculate that the number reaches 7,139, but only 13 are spoken by more than 100 million people. Would you like to know more?\nIf someone asks you which is the most spoken language in the world, your first answer is likely to be English, but from a technical point of view... it depends. While English is indeed the most spoken language in total, it has fewer than 380 million native speakers. Under that category, the number one is Mandarin Chinese with more than 917 million, and second place belongs to Spanish, with 460 million people who have it as their primary language.\nThese are small but important details to better understand the situation of languages on our planet. One of the most important sources tracking their evolution is Ethnologue with more than 15 years of data collection and processing. Updated information is always available on their official website, but last year, the folks at Visual Capitalist prepared an excellent infographic based on 2020 data:\nThe Most Spoken Languages in the World: The Top 100\nObviously, the infographic confirms all established trends: English is the most spoken language in the world, but it doesn't have as many native speakers as we think. This difference is represented by a circle with a cloud of dots inside. Looking at Mandarin Chinese and Spanish, their dot clouds almost completely cover the circle's diameter. Another similar example is French, with only 77 million native speakers but over 279 million in total (many schools still teach it as a secondary language, and it is official in 29 regions).\nA very interesting aspect of the infographic is that it separates languages by their root family. At the top we have the Indo-European family, followed by Sino-Tibetan (here appears Mandarin Chinese), Afro-Asiatic (with 'Standard Arabic' at the head), and Austronesian (Indonesian, Vietnamese, Javanese, and Filipino fit here). Once again, if you need additional details, feel free to visit the Ethnologue page.\nAccess the infographic: Click here\nVisit Ethnologue: Click here",
+            "chars": 2275,
+            "truncated": false,
+            "seconds": 0.06
+          },
+          {
+            "url": "https://www.statista.com/statistics/1871996/languages-worldwide-with-the-most-native-speakers/?srsltid=AY6E962JOBvcifm73HdnAaFv9VbVBv9M_jRfqje-_HBSMq5_rtUDHVBV",
+            "title": "Languages worldwide with the most native speakers | Statista",
+            "text": "JavaScript is required for full site navigation.\nStatista Data\nConsumer Insights products\nInsights by industry\nPopular statistics\nPopular topics\nPopular reports\nPopular infographics\nMarket Insights\nAPI & MCP\nAI assistants\nServices & solutions\nBy function\nBy use case\nBy industry\nStatista+ services\nGet started & learn\nPlans & access\nLanguage & Database\nMost widely spoken native languages worldwide 2025\nLast update: Apr 1, 2025\nRegion: Worldwide\nSurvey time period: 2025\nIn 2025, Mandarin was the language with the most native speakers worldwide, followed by Spanish and English. The most widely spoken language overall (native and second-language speakers combined) was English in the same year.\nFeel free to contact us anytime. We will respond to your inquiry as quickly as possible.",
+            "chars": 786,
+            "truncated": false,
+            "seconds": 0.45
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.gauthmath.com/solution/1752311775603717/The-table-on-the-left-shows-the-most-commonly-spoken-five-languages-in-the-world",
+            "error": "too little text (264 chars): paywall, login or JavaScript page?",
+            "seconds": 1.44
+          },
+          {
+            "url": "https://www.scribd.com/document/851960988/Most-Spoken-Language-in-the-World-Google-Search",
+            "error": "too little text (286 chars): paywall, login or JavaScript page?",
+            "seconds": 0.08
+          },
+          {
+            "url": "https://brainly.com/question/56626892",
+            "error": "HTTP 403",
+            "seconds": 0.06
+          },
+          {
+            "url": "https://www.chegg.com/homework-help/questions-and-answers/language-spoken-greatest-number-native-speakers-world-group-answer-choices-spanish-english-q265124072",
+            "error": "HTTP 403",
+            "seconds": 0.13
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "Spanish has more native speakers than English. [1] [2] {\"source\":1,\"quote\":\"second place belongs to Spanish, with 460 million people who have it as their primary language.\"},{\"source\":2,\"quote\":\"In 2025, Mandarin was the language with the most native speakers worldwide, followed by Spanish and English.\"}],\"insufficient_evidence\":false}",
+    "citations": [],
+    "insufficient_evidence": false,
+    "parse_ok": false
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 1987,
+    "cached_input_tokens": 0,
+    "output_tokens": 115,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 2,
+    "cost_usd": 0.006124,
+    "summary": "~$0.00612 (1,987 in / 115 out tokens, 3 LLM calls, 1 searches, 2 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 4.9,
+    "fetch": 1.4,
+    "answer": 2.6,
+    "total": 9.0
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "native speakers Spanish vs English number Ethnologue native language speakers"
+    ],
+    "urls_fetched": [
+      "https://www.neoteo.com/en/the-most-spoken-languages-in-the-world",
+      "https://www.statista.com/statistics/1871996/languages-worldwide-with-the-most-native-speakers/?srsltid=AY6E962JOBvcifm73HdnAaFv9VbVBv9M_jRfqje-_HBSMq5_rtUDHVBV"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.gauthmath.com/solution/1752311775603717/The-table-on-the-left-shows-the-most-commonly-spoken-five-languages-in-the-world",
+        "error": "too little text (264 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://www.scribd.com/document/851960988/Most-Spoken-Language-in-the-World-Google-Search",
+        "error": "too little text (286 chars): paywall, login or JavaScript page?"
+      },
+      {
+        "url": "https://brainly.com/question/56626892",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.chegg.com/homework-help/questions-and-answers/language-spoken-greatest-number-native-speakers-world-group-answer-choices-spanish-english-q265124072",
+        "error": "HTTP 403"
+      }
+    ],
+    "answer": "Spanish has more native speakers than English. [1] [2] {\"source\":1,\"quote\":\"second place belongs to Spanish, with 460 million people who have it as their primary language.\"},{\"source\":2,\"quote\":\"In 2025, Mandarin was the language with the most native speakers worldwide, followed by Spanish and English.\"}],\"insufficient_evidence\":false}",
+    "citations_verified": "0/0",
+    "cost_usd": 0.006124,
+    "total_seconds": 9.0
+  }
+}

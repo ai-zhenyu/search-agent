@@ -23,8 +23,8 @@ Today's date is {today}.
 
 How to work:
 1. Call web_search with a focused query. Use different angles across searches (key entities, exact terms, \
-add a year for time-sensitive questions). You may run at most {max_queries} searches in total; stop early \
-if the results already look sufficient.
+add a year for time-sensitive questions). Google operators need a colon: site:nasa.gov (not site.nasa.gov). \
+You may run at most {max_queries} searches in total; stop early if the results already look sufficient.
 2. Each result has an ID like R7. Judge results by their title, domain, snippet and date.
 3. When done, reply with ONLY a JSON object, no other text:
 {{"selected": ["R3", "R1", ...], "notes": "<one sentence on why>"}}
@@ -42,6 +42,12 @@ def _is_skipped(url: str) -> bool:
     return any(d == s or d.endswith("." + s) for s in config.SKIP_DOMAINS)
 
 
+def fix_operators(query: str) -> str:
+    """The model often writes 'site.nasa.gov' (ignored by Google) instead of 'site:nasa.gov',
+    even when told not to (eval batch 20261209-145155). Fix it in code."""
+    return re.sub(r"(?<![\w.])site\.(?=[\w-]+\.[a-z]{2,})", "site:", query)
+
+
 def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
     queries: list[str] = []
     all_results: list[SearchResult] = []
@@ -49,6 +55,7 @@ def run_search_agent(question: str, budget: Budget) -> SearchAgentOutput:
     seen_urls: set[str] = set()
 
     def web_search(query: str) -> str:
+        query = fix_operators(query)
         if len(queries) >= config.MAX_QUERIES_PER_ROUND:
             return f"ERROR: search limit ({config.MAX_QUERIES_PER_ROUND}) reached. Give your final JSON answer now."
         queries.append(query)

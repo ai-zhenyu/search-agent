@@ -41,7 +41,8 @@ def _normalize(s: str) -> str:
     differences don't count as a wrong quote."""
     s = s.lower()
     s = s.translate(str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"',
-                                   "–": "-", "—": "-", " ": " "}))
+                                   "–": "-", "—": "-", " ": " ",
+                                   "|": " "}))   # table cell separators from trafilatura's table output
     return re.sub(r"\s+", " ", s).strip().strip(".\"' ")
 
 
@@ -70,7 +71,7 @@ def run_answer_agent(question: str, pages: list[FetchedPage], budget: Budget) ->
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": f"Question: {question}\n\nSources:\n\n{_format_sources(pages)}"},
     ]
-    reply = call_llm(messages, budget)
+    reply = call_llm(messages, budget, json_mode=True)
     return _parse_answer(reply.content or "", pages)
 
 

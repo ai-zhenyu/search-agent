@@ -1,0 +1,319 @@
+{
+  "run_id": "20261209-144941-d85f15",
+  "started_at": "2026-12-09T14:49:41",
+  "question": "Who won the 2026 Nobel Prize in Physics, and for what?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144857",
+    "qid": "q11"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "2026 Nobel Prize in Physics laureates announced NobelPrize.org"
+        ],
+        "candidates": [
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 1,
+            "title": "Press release: Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen University of Wisconsin–Madison, ...",
+            "date": "Oct 6, 2026"
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 4,
+            "title": "Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "snippet": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen \"for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 3,
+            "title": "The Nobel Prize in Physics – NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 2,
+            "title": "The official website of the Nobel Prize - NobelPrize.org",
+            "url": "https://www.nobelprize.org/",
+            "snippet": "Claude Cohen-Tannoudji passed away on 22 October 2026, aged 93. He was awarded the Nobel Prize in Physics 1997 “for development of methods to cool and trap ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 5,
+            "title": "All Nobel Prizes in Physics",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "snippet": "The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026. John Bardeen is the only laureate who has been ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 6,
+            "title": "All Nobel Prizes 2026",
+            "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+            "snippet": "Karl Deisseroth, Peter Hegemann and Georg Nagel have been awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries leading to optogenetics,",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 7,
+            "title": "Prize announcement dates",
+            "url": "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+            "snippet": "The 2026 Nobel Prize announcements took place on 5–12 October. You can read about the 2026 Nobel Prizes here. Nobel Prize in Physiology or Medicine 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 8,
+            "title": "Nobel Prize in Physics",
+            "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+            "snippet": "It is presented in Stockholm at an annual ceremony on 10 December, the anniversary of Nobel's death. As of 2026 , a total of 230 people have been awarded the ...",
+            "date": null
+          }
+        ],
+        "selected_count": 3,
+        "all_results": [
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 1,
+            "title": "Press release: Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen University of Wisconsin–Madison, ...",
+            "date": "Oct 6, 2026"
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 2,
+            "title": "The official website of the Nobel Prize - NobelPrize.org",
+            "url": "https://www.nobelprize.org/",
+            "snippet": "Claude Cohen-Tannoudji passed away on 22 October 2026, aged 93. He was awarded the Nobel Prize in Physics 1997 “for development of methods to cool and trap ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 3,
+            "title": "The Nobel Prize in Physics – NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "snippet": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 4,
+            "title": "Nobel Prize in Physics 2026",
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "snippet": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen \"for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 5,
+            "title": "All Nobel Prizes in Physics",
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "snippet": "The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026. John Bardeen is the only laureate who has been ...",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 6,
+            "title": "All Nobel Prizes 2026",
+            "url": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+            "snippet": "Karl Deisseroth, Peter Hegemann and Georg Nagel have been awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries leading to optogenetics,",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 7,
+            "title": "Prize announcement dates",
+            "url": "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+            "snippet": "The 2026 Nobel Prize announcements took place on 5–12 October. You can read about the 2026 Nobel Prizes here. Nobel Prize in Physiology or Medicine 2026.",
+            "date": null
+          },
+          {
+            "query": "2026 Nobel Prize in Physics laureates announced NobelPrize.org",
+            "rank": 8,
+            "title": "Nobel Prize in Physics",
+            "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+            "snippet": "It is presented in Stockholm at an annual ceremony on 10 December, the anniversary of Nobel's death. As of 2026 , a total of 230 people have been awarded the ...",
+            "date": null
+          }
+        ],
+        "notes": "The official Nobel Prize press release and award pages directly identify the 2026 Physics laureate and the award citation.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"2026 Nobel Prize in Physics laureates announced NobelPrize.org\"}",
+            "result_preview": "[R1] Press release: Nobel Prize in Physics 2026 | nobelprize.org (Oct 6, 2026)\n     The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen Univers"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+            "title": "Nobel Prize in Physics 2026",
+            "text": "Press release\nEnglish\nEnglish (pdf)\nSwedish\nSwedish (pdf)\n6 October 2026\nThe Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to\nFrancis Halzen\nUniversity of Wisconsin–Madison, USA\n“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”\nElusive particles from the universe captured at the South Pole\nFrancis Halzen realised that ice at the South Pole could be used to track particles known as neutrinos. His vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors. Using IceCube, researchers can capture neutrinos from extremely energy-rich processes in the distant universe.\nNeutrinos are everywhere, but they do not make themselves known. They pass all the way through the Earth and through our bodies without us noticing. Very rarely, a single neutrino will interact with an atomic nucleus, which makes it possible for someone with the right equipment to discover them.\nScientists have long known that the cosmos contains natural particle accelerators, which fire out particles with energies up to a million times more than can be achieved in laboratories on Earth. Much about these sources is mysterious: what are they, where are they, and what are the main processes inside them?\nNeutrinos with extremely high energies are created in the same environments as other types of particles. However, unlike other particles, neutrinos reach us without changing direction or losing energy. This means they can provide information that is not available in any other way.\nFrancis Halzen first presented his vision for capturing neutrinos at the South Pole in 1988. When a neutrino collides with an atomic nucleus, it produces a flash of light that can be tracked by sensors in the clear glacial ice. The South Pole’s ice has many advantages, as it is free from various types of interference and the area is geologically stable, with no earthquakes. Halzen and his idea soon gained the support of other researchers and, just a few years later, preliminary testing was conducted on sensors in ice.\nCosmic neutrinos with extremely high energies are very rare, so an enormous volume of ice is needed to observe an adequate number of collisions. IceCube covers an entire cubic kilometre and was finished in 2011. Researchers soon discovered the first high-energy neutrinos and, a few years later, could publish their discovery of neutrinos that must originate far outside our solar system. The search for the universe’s neutrino sources could begin in earnest.\n“Francis Halzen has led an international team of researchers and engineers who have provided us with a fantastic instrument. His tenacity and scientific vision has paved the way for a new kind of astronomy,” says Mark Pearce, Chair of the Nobel Committee for Physics.\nThe neutrino interactions that are continuously collected by IceCube will provide researchers with novel knowledge about the violent settings in which high-energy neutrinos can be created – and could even reveal previously unknown cosmic phenomena.\nIllustrations\nThe illustrations are free to use for non-commercial purposes. Attribute © Johan Jarnestad/The Royal Swedish Academy of Sciences\nIllustration: Nobel Prize in Physics 2026 (jpg)\nIllustration: An observatory in the ice (jpg)\nIllustration: Messengers from space (jpg)\nRead more about this year’s prize\nPopular science background: Ice at the South Pole reveals cosmic particle accelerators (pdf)\nScientific background to the Nobel Prize in Physics 2026 (pdf)\nFrancis Halzen, born 1944 in Tienen, Belgium. PhD 1969 from KU Leuven, Belgium. Professor at University of Wisconsin–Madison, USA.\nPrize amount: 12 million Swedish kronor.\nFurther information: www.kva.se and www.nobelprize.org\nPress contact: Eva Nevelius, Press Secretary, +46 70 878 67 63, [email protected]\nExperts: Ulf Danielsson, +46 70 314 10 86, [email protected] and Mark Pearce, +46 70 166 74 86, [email protected], members of the Nobel Committee for Physics.\nThe Royal Swedish Academy of Sciences, founded in 1739, is an independent organisation whose overall objective is to promote the sciences and strengthen their influence in society. The Academy takes special responsibility for the natural sciences and mathematics, but endeavours to promote the exchange of ideas between various disciplines.\nNobel Prize® is a registered trademark of the Nobel Foundation.\nWatch the 2026 Nobel Prize Concert, the Nobel Prize lectures, Nobel Week Dialogue, the prize award ceremonies in Oslo and Stockholm and Nobel Peace Prize Forum here at nobelprize.org.",
+            "chars": 4706,
+            "truncated": false,
+            "seconds": 0.25
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/2026/summary/",
+            "title": "Nobel Prize in Physics 2026",
+            "text": "To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access that is used exclusively for statistical purposes.\n\t\t\t\t\tThe technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tThe technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+            "chars": 1431,
+            "truncated": false,
+            "seconds": 0.34
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/physics/",
+            "title": "Physics Prize",
+            "text": "Awarded the first Nobel Prize in Physics, Wilhelm Röntgen discovered X-radiation. This X-ray tube became a frequently used instrument in medicine after this discovery.\n“The said interest shall be divided into five equal parts, which shall be apportioned as follows: /- – -/ one part to the person who shall have made the most important discovery or invention within the field of physics …” (Excerpt from the will of Alfred Nobel)\nPhysics was the prize area which Alfred Nobel mentioned first in his will from 1895. At the end of the nineteenth century, many people considered physics as the foremost of the sciences, and perhaps Nobel saw it this way as well. His own research was also closely tied to physics.\nFrancis Halzen realised that ice at the South Pole could be used to track particles known as neutrinos. His vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors. Using IceCube, researchers can capture neutrinos from extremely energy-rich processes in the distant universe.\nThe Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.”\nFrancis Halzen has laid the foundation for an entirely new type of astronomy. His idea was to use glacial ice at the South Pole to capture the secretive particles called neutrinos. The result was the IceCube Neutrino Observatory, which can track neutrinos that originate in the distant cosmos.\n“Francis Halzen has led an international team of researchers and engineers who have provided us with a fantastic instrument. His tenacity and scientific vision has paved the way for a new kind of astronomy.”\nMark Pearce, Chair of the Nobel Committee for Physics\nHave you heard about the IceCube Neutrino Observatory?\nThe Nobel Prize categories are physics, chemistry, physiology or medicine, literature and peace and were laid out in the will of Alfred Nobel. Find out more in the FAQ.\nNobel Prize in Physics 1901 in recognition of the extraordinary services he has rendered by the discovery of the remarkable rays subsequently named after him.\n“I want to take this space to tell any budding scientist that, however bleak the future may seem due to illness or other problems, one cannot say you will not be successful.” Kosterlitz was diagnosed with MS in 1978.\nJ. Michael Kosterlitz, Nobel Prize in Physics 2016\nDiscover how the 2014 physics laureates tamed the unruly semiconductor gallium nitride, paving the way for blue LEDs. This efficient, versatile light source has been a boon to areas without electricity grids.\nThe blue LED: an energy- efficient, environmentally-friendly light source\nRead what caused the Royal Swedish Academy of Sciences to exclaim, “Here, at last!” The Higgs particle completed the Standard Model of particle physics which describes building blocks of the universe.\nPortrait of Peter Higgs, during a visit to CERN in 2008\nThe very first Nobel Prize in Physics was awarded to Wilhelm Röntgen for his discovery of X-rays. They are still used to diagnose bone fractures, locate embedded bullets and more.\nThe charge-coupled device invented by Willard Boyle and George Smith was a breakthrough for digital camera technology, and continues to play a crucial role for scientific imaging.\nGroup of cameras on tripod during photographing urban skyline at twlight. View from Elephant Mountain in Taipei.\nCredit: Jaromir/Getty Images\nSign up for the monthly newsletter\nJoin thousands of global subscribers enjoying the free monthly Nobel Prize highlights, trivia and up-to-date information.\nYour email address\nCheck this box if you are a robot.\nI consent to my email address being used in accordance with the privacy policy.",
+            "chars": 3867,
+            "truncated": false,
+            "seconds": 0.44
+          },
+          {
+            "url": "https://www.nobelprize.org/",
+            "title": "Official homepage of the Nobel Prize",
+            "text": "Nobel Peace Prize award ceremony 2026\nFrancis Halzen: Opening a Neutrino Window on the Universe from the South Pole\nThe Nobel Prize 125 years – follow the celebrations\nHenri Kagan: Non-Linear Effects in Asymmetric Organic Synthesis (delivered by Stéphane Bellemin-Laponnaz)\nKenso Soai: Asymmetric Autocatalysis and Origin of Homochirality\nRobert Hall: Testing the Waters (delivered by Susan Woodward)\nMichael Woodford: Interest-Rate Policy and Economic Stabilization\nLiterature\nWatch and read the lecture by Anne Carson, Nobel Prize laureate in literature 2026.\nPhysiology or medicine\nPeter Hegemann: Channelrhodopsin, Deep Roots in Botany\nGeorg Nagel: From Bacteriorhodopsin via Channelrhodopsin to Optogenetics\nKarl Deisseroth: Light-gated Membrane Channels: Elucidating the Causal Roles of Cells in Animals\nIgor Levit, one of today’s leading pianists, performed at this year’s Nobel Prize Concert at Konserthuset Stockholm, together with vocal soloist Fleur Barron and conductor Sir Antonio Pappano. Watch the concert (for viewers outside of Sweden.)\nEach diploma is a unique work of art, created by leading Swedish and Norwegian artists and calligraphers. Read more about the diplomas here.\nThe front of the gold Nobel Prize medals depict Alfred Nobel. The image on the reverse varies according to the institution awarding the prize. Read more about the medals.\nThe current amount is at SEK 12 million per full Nobel Prize. A Nobel Prize can be awarded to up to three laureates who share the prize sum. Find out more about the prize amounts throughout history.\nThis year’s Nobel Prize banquet chef and pastry chef Jacob Holmström and Frida Bäcke have created a menu that draws inspiration from the first Nobel Prize banquet 125 years ago.\nFrancis Halzen’s vision and scientific leadership have been fundamental for the IceCube Neutrino Observatory – a cubic kilometre of ice that is equipped with light sensors.\nFor a long time, chemists wondered how homochirality can emerge. Henri B. Kagan and Kenso Soai found a solution to this puzzle.\nKarl Deisseroth, Peter Hegemann and Georg Nagel made discoveries leading to optogenetics, which makes it possible to switch on, or off, the activity of individual nerve cells in a living brain.\nThe literature prize was awarded to the Canadian author Anne Carson “for her bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature.”\nNavi Pillay has been at the forefront in the development of an international legal order. She has held states and national leaders accountable and brought hope to victims of violence and conflict.\nRobert E. Hall’s and Michael Woodford’s research has generated a paradigm shift in stabilisation policy.\nThe first design of the Nobel Center project is here – a public building in Stockholm, Sweden for science, literature and peace. It will be an international symbol of knowledge, focusing on the Nobel Prize laureates’ stories and groundbreaking achievements. Read more about the project.\nWilliam D. Nordhaus died on 30 October 2026, aged 85. He was awarded the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2018 “for integrating climate change into long-run macroeconomic analysis.”\nClaude Cohen-Tannoudji passed away on 22 October 2026, aged 93. He was awarded the Nobel Prize in Physics 1997 “for development of methods to cool and trap atoms with laser light.”\nAda Yonath died on 31 August 2026, aged 87. She was awarded the Nobel Prize in Chemistry 2009 “for studies of the structure and function of the ribosome.”\nHideki Shirakawa passed away on 24 August 2026 in Yokohama, Japan, aged 90. He was awarded the Nobel Prize in Chemistry 2000 “for the discovery and development of conductive polymers.”",
+            "chars": 3778,
+            "truncated": false,
+            "seconds": 0.16
+          },
+          {
+            "url": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+            "title": "All Nobel Prizes in Physics",
+            "text": "The Nobel Prize in Physics has been awarded 120 times to 231 Nobel Prize laureates between 1901 and 2026. John Bardeen is the only laureate who has been awarded the Nobel Prize in Physics twice, in 1956 and 1972. This means that a total of 230 individuals have received the Nobel Prize in Physics. Click on the links to get more information.\nFind all prizes in | physics | chemistry | physiology or medicine | literature | peace | economic sciences | all categories\nNobel Prize in Physics 2026\n\t\t“for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”\t\nNobel Prize in Physics 2025\n\t\t“for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit”\t\nNobel Prize in Physics 2024\n\t\t“for foundational discoveries and inventions that enable machine learning with artificial neural networks”\t\nNobel Prize in Physics 2023\n\t\t“for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter”\t\nNobel Prize in Physics 2022\n\t\t“for experiments with entangled photons, establishing the violation of Bell inequalities and  pioneering quantum information science”\t\nNobel Prize in Physics 2021\n\t\t\t\t“for groundbreaking contributions to our understanding of complex physical systems”\t\t\t\n\t\t“for the physical modelling of Earth’s climate, quantifying variability and reliably predicting global warming”\t\n\t\t“for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales”\t\nNobel Prize in Physics 2020\n\t\t“for the discovery that black hole formation is a robust prediction of the general theory of relativity”\t\n\t\t“for the discovery of a supermassive compact object at the centre of our galaxy”",
+            "chars": 1792,
+            "truncated": false,
+            "seconds": 0.4
+          }
+        ],
+        "failures": [],
+        "unused": [
+          "https://www.nobelprize.org/all-nobel-prizes-2026/",
+          "https://www.nobelprize.org/prizes/about/prize-announcement-dates/",
+          "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics"
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "text": "Francis Halzen won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+        "quote": "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2026 to Francis Halzen",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 8830,
+    "cached_input_tokens": 4224,
+    "output_tokens": 160,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.012234,
+    "summary": "~$0.01223 (8,830 in / 160 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.1,
+    "fetch": 1.1,
+    "answer": 3.1,
+    "total": 9.2
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "2026 Nobel Prize in Physics laureates announced NobelPrize.org"
+    ],
+    "urls_fetched": [
+      "https://www.nobelprize.org/prizes/physics/2026/press-release/",
+      "https://www.nobelprize.org/prizes/physics/2026/summary/",
+      "https://www.nobelprize.org/prizes/physics/",
+      "https://www.nobelprize.org/",
+      "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/"
+    ],
+    "urls_failed": [],
+    "answer": "Francis Halzen won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.012234,
+    "total_seconds": 9.2
+  }
+}

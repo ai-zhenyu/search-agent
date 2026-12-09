@@ -76,7 +76,7 @@ def judge(q: dict, run: dict, budget: Budget) -> dict:
     answer = (run.get("answer") or {}).get("text") or "(no answer)"
     prompt = JUDGE_PROMPT.format(question=q["question"], expected=q["expected_answer"],
                                  notes=q.get("notes", ""), answer=answer)
-    reply = call_llm([{"role": "user", "content": prompt}], budget)
+    reply = call_llm([{"role": "user", "content": prompt}], budget, json_mode=True)
     match = re.search(r"\{.*\}", reply.content or "", re.DOTALL)
     try:
         result = json.loads(match.group(0)) if match else {}
@@ -114,6 +114,8 @@ def score_run(q: dict, run: dict) -> dict:
         "cites_ok": ok,
         "cites_total": len(cites),
         "insufficient": bool(answer.get("insufficient_evidence")),
+        "answer_parse_ok": answer.get("parse_ok", True),
+        "search_fallback": any(r["search"]["used_fallback"] for r in rounds),
         "pages": len(pages),
         "fetch_failures": len(failures),
         "searches": sum(len(r["search"]["queries"]) for r in rounds),
@@ -167,6 +169,8 @@ def summarize(rows: list[dict]) -> dict:
         "judge_human_agreement": _mean([r["judge"] == r["human"] for r in both]) if both else None,
         "citation_support": sum(r["cites_ok"] for r in rows) / cites_total if cites_total else None,
         "uncited_answers": sum(r["cites_total"] == 0 and not r["insufficient"] for r in rows),
+        "answer_parse_failures": sum(not r["answer_parse_ok"] for r in rows),
+        "search_fallbacks": sum(r["search_fallback"] for r in rows),
         "errors": sum(bool(r["error"]) for r in rows),
         "avg_cost_usd": _mean([r["cost_usd"] for r in rows]),
         "total_cost_usd": sum(r["cost_usd"] for r in rows),
@@ -199,6 +203,7 @@ def to_markdown(batch: dict, s: dict, rows: list[dict], judge_cost: float) -> st
         f"| Judge-human agreement | {_pct(s['judge_human_agreement'])} |",
         f"| Citation support (quotes verified) | {_pct(s['citation_support'])} |",
         f"| Answers with no citations | {s['uncited_answers']} |",
+        f"| Unparseable answers / search-selection fallbacks | {s['answer_parse_failures']} / {s['search_fallbacks']} |",
         f"| Run errors | {s['errors']} |",
         f"| Avg pages / fetch failure rate | {s['avg_pages']:.1f} / {_pct(s['fetch_failure_rate'])} |",
         f"| Avg cost / total cost | ${s['avg_cost_usd']:.4f} / ${s['total_cost_usd']:.3f} (+ judge ${judge_cost:.4f}) |",
@@ -230,7 +235,7 @@ def main() -> None:
     batch = json.loads((BATCHES_DIR / f"{args.batch_id}.json").read_text(encoding="utf-8"))
     questions = {q["id"]: q for q in load_questions()}
     human = load_human_grades(args.batch_id)
-    judge_budget = Budget()
+    judge_cost = 0.0
 
     rows = []
     for qid, run_id in batch["runs"].items():
@@ -238,7 +243,9 @@ def main() -> None:
         row = score_run(questions[qid], run)
         row["question"] = questions[qid]["question"]
         if not args.no_judge:
+            judge_budget = Budget()   # one per judgment: MAX_TOKENS_PER_RUN is a per-run limit
             verdict = judge(questions[qid], run, judge_budget)
+            judge_cost += judge_budget.cost_usd()
             row["judge"], row["judge_reason"] = verdict["verdict"], verdict.get("reason", "")
         if qid in human:
             row["human"] = human[qid]
@@ -247,7 +254,7 @@ def main() -> None:
 
     s = summarize(rows)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    md = to_markdown(batch, s, rows, judge_budget.cost_usd())
+    md = to_markdown(batch, s, rows, judge_cost)
     (REPORTS_DIR / f"{args.batch_id}.md").write_text(md, encoding="utf-8")
     (REPORTS_DIR / f"{args.batch_id}.json").write_text(
         json.dumps({"batch": batch["batch_id"], "label": batch.get("label"), "summary": s, "rows": rows},

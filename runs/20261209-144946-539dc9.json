@@ -1,0 +1,301 @@
+{
+  "run_id": "20261209-144946-539dc9",
+  "started_at": "2026-12-09T14:49:46",
+  "question": "Which film won Best Picture at the 2026 Academy Awards?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144857",
+    "qid": "q12"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site.oscars.org 2026 oscars best picture winner 98th"
+        ],
+        "candidates": [
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 4,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.cbs8.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 1,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.12newsnow.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Best Picture · \"Bugonia\" · \"F1\" · \"Frankenstein\" · \"Hamnet\" · \"Marty Supreme\" · WINNER: \"One Battle After Another\" · \"The Secret Agent\" · \"Sentimental ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 2,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.wltx.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Best Picture. \"Bugonia\"; \"F1\"; \"Frankenstein\"; \"Hamnet\"; \"Marty Supreme\"; WINNER: \"One Battle After Another\"; \"The Secret Agent\"; \"Sentimental ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 6,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.wkyc.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 7,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.fox43.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Paul Thomas Anderson's \"One Battle After Another\" at the Oscars, capping the evening with the best picture win. Ryan Coogler's",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 8,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.newscentermaine.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": null
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 1,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.12newsnow.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Best Picture · \"Bugonia\" · \"F1\" · \"Frankenstein\" · \"Hamnet\" · \"Marty Supreme\" · WINNER: \"One Battle After Another\" · \"The Secret Agent\" · \"Sentimental ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 2,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.wltx.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Best Picture. \"Bugonia\"; \"F1\"; \"Frankenstein\"; \"Hamnet\"; \"Marty Supreme\"; WINNER: \"One Battle After Another\"; \"The Secret Agent\"; \"Sentimental ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 3,
+            "title": "Oscars 2026: Big winners from 98th Academy Awards",
+            "url": "https://www.youtube.com/watch?v=cZKGcXBdRwQ",
+            "snippet": "The 98th Academy Awards saw Paul Thomas Anderson's \"One Battle After Another\" and Ryan Coogler's \"Sinners\" go toe-to-toe all night.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 4,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.cbs8.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 5,
+            "title": "Oscars 2026 - Best Picture RECAP (98th Academy Awards)",
+            "url": "https://www.youtube.com/watch?v=NNChlUoY-Gg",
+            "snippet": "Oscars 2026 - Best Picture RECAP (98th Academy Awards) Ranking Every \"Best Picture\" of the 21st Century",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 6,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.wkyc.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 7,
+            "title": "Oscars 2026: Full list of winners for 98th Academy Awards",
+            "url": "https://www.fox43.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "snippet": "Paul Thomas Anderson's \"One Battle After Another\" at the Oscars, capping the evening with the best picture win. Ryan Coogler's",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 oscars best picture winner 98th",
+            "rank": 8,
+            "title": "'One Battle After Another' wins best picture at 98th Academy Awards",
+            "url": "https://www.newscentermaine.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "snippet": "Paul Thomas Anderson's “One Battle After Another” was crowned best picture at the 98th Academy Awards,",
+            "date": null
+          }
+        ],
+        "notes": "Both reports directly identify the Best Picture winner at the 98th Academy Awards and are dated March 15, 2026.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.oscars.org 2026 oscars best picture winner 98th\"}",
+            "result_preview": "[R1] Oscars 2026: Full list of winners for 98th Academy Awards | 12newsnow.com (Mar 15, 2026)\n     Best Picture · \"Bugonia\" · \"F1\" · \"Frankenstein\" · \"Hamnet\" · \"Marty Supreme\" · WINNER: \"One Battle A"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [],
+        "failures": [
+          {
+            "url": "https://www.cbs8.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "error": "HTTP 403",
+            "seconds": 0.31
+          },
+          {
+            "url": "https://www.12newsnow.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "error": "HTTP 403",
+            "seconds": 0.42
+          },
+          {
+            "url": "https://www.wltx.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "error": "HTTP 403",
+            "seconds": 0.32
+          },
+          {
+            "url": "https://www.wkyc.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "error": "HTTP 403",
+            "seconds": 0.37
+          },
+          {
+            "url": "https://www.fox43.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+            "error": "HTTP 403",
+            "seconds": 0.35
+          },
+          {
+            "url": "https://www.newscentermaine.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+            "error": "HTTP 403",
+            "seconds": 0.43
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "I couldn't retrieve any usable web pages, so I can't answer this.",
+    "citations": [],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 9298,
+    "cached_input_tokens": 0,
+    "output_tokens": 91,
+    "llm_calls": 2,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 0,
+    "cost_usd": 0.020506,
+    "summary": "~$0.02051 (9,298 in / 91 out tokens, 2 LLM calls, 1 searches, 0 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 6.3,
+    "fetch": 0.4,
+    "answer": 0.0,
+    "total": 6.7
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site.oscars.org 2026 oscars best picture winner 98th"
+    ],
+    "urls_fetched": [],
+    "urls_failed": [
+      {
+        "url": "https://www.cbs8.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.12newsnow.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.wltx.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.wkyc.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.fox43.com/article/entertainment/events/oscars/oscars-2026-full-list-winners-nominees-98th-academy-awards/507-b2839bcf-9117-435d-85d2-ce4ab8d17fd9",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.newscentermaine.com/article/entertainment/events/oscars/who-won-at-the-oscars-2026/507-ebcc2f82-4583-4098-b760-18d30c02a057",
+        "error": "HTTP 403"
+      }
+    ],
+    "answer": "I couldn't retrieve any usable web pages, so I can't answer this.",
+    "citations_verified": "0/0",
+    "cost_usd": 0.020506,
+    "total_seconds": 6.7
+  }
+}

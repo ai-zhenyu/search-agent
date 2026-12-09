@@ -1,0 +1,320 @@
+{
+  "run_id": "20261209-145222-dbc0b9",
+  "started_at": "2026-12-09T14:52:22",
+  "question": "What is the exact speed of light in a vacuum, in metres per second?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-145155",
+    "qid": "q07"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "NIST exact speed of light in vacuum 299792458 metres per second definition SI"
+        ],
+        "candidates": [
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 1,
+            "title": "CODATA Value: speed of light in vacuum",
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "snippet": "speed of light in vacuum $c$. Numerical value, 299 792 458 m s-1. Standard uncertainty, (exact). Relative standard uncertainty, (exact).",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 2,
+            "title": "SI Units – Length",
+            "url": "https://www.nist.gov/pml/owm/si-units-length",
+            "snippet": "The speed of light in vacuum is 299 792 458 meters per second. unit of acceleration is the meter per second per second (m/s2). unit of area is the square meter ...",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 3,
+            "title": "Speed of light",
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "snippet": "The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c 0), exactly equal to 299792458 m⋅s−1. It is exact because, ...",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 4,
+            "title": "Meet the Constants",
+            "url": "https://www.nist.gov/si-redefinition/meet-constants",
+            "snippet": "The speed limit in the universe is the speed of light in vacuum (empty space). c is equal to 299,792,458 meters per second.",
+            "date": "Oct 12, 2018"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 5,
+            "title": "Standard Definition of speed of light and metre",
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "snippet": "The speed of light is the speed at which lightwaves propagate through different materials. In particular, the value for the speed of light in a vacuum ...",
+            "date": "Sep 29, 2019"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 6,
+            "title": "Definitions of SI Base Units",
+            "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+            "snippet": "The meter is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299,792,458 when expressed in the unit m s−1,",
+            "date": "May 29, 2019"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 8,
+            "title": "Is The Speed of Light Everywhere the Same?",
+            "url": "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+            "snippet": "This defines the speed of light in vacuum to be exactly 299,792,458 m/s. Unfortunately, it doesn't mention anything about inertial frames, ...",
+            "date": null
+          }
+        ],
+        "selected_count": 0,
+        "all_results": [
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 1,
+            "title": "CODATA Value: speed of light in vacuum",
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "snippet": "speed of light in vacuum $c$. Numerical value, 299 792 458 m s-1. Standard uncertainty, (exact). Relative standard uncertainty, (exact).",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 2,
+            "title": "SI Units – Length",
+            "url": "https://www.nist.gov/pml/owm/si-units-length",
+            "snippet": "The speed of light in vacuum is 299 792 458 meters per second. unit of acceleration is the meter per second per second (m/s2). unit of area is the square meter ...",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 3,
+            "title": "Speed of light",
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "snippet": "The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards c 0), exactly equal to 299792458 m⋅s−1. It is exact because, ...",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 4,
+            "title": "Meet the Constants",
+            "url": "https://www.nist.gov/si-redefinition/meet-constants",
+            "snippet": "The speed limit in the universe is the speed of light in vacuum (empty space). c is equal to 299,792,458 meters per second.",
+            "date": "Oct 12, 2018"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 5,
+            "title": "Standard Definition of speed of light and metre",
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "snippet": "The speed of light is the speed at which lightwaves propagate through different materials. In particular, the value for the speed of light in a vacuum ...",
+            "date": "Sep 29, 2019"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 6,
+            "title": "Definitions of SI Base Units",
+            "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+            "snippet": "The meter is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299,792,458 when expressed in the unit m s−1,",
+            "date": "May 29, 2019"
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 7,
+            "title": "Speed of light in a vacuum remains constant at 299792458 meters per second",
+            "url": "https://www.facebook.com/engineeringexploration/posts/the-speed-of-light-in-a-vacuum-is-one-of-the-most-fundamental-constants-in-physi/989926286914286/",
+            "snippet": "Known as Speed of Light, its exact value is defined as 299,792,458 meters per second. Since 1983, this constant has been used to define the ...",
+            "date": null
+          },
+          {
+            "query": "NIST exact speed of light in vacuum 299792458 metres per second definition SI",
+            "rank": 8,
+            "title": "Is The Speed of Light Everywhere the Same?",
+            "url": "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html",
+            "snippet": "This defines the speed of light in vacuum to be exactly 299,792,458 m/s. Unfortunately, it doesn't mention anything about inertial frames, ...",
+            "date": null
+          }
+        ],
+        "notes": "",
+        "stopped_reason": "final",
+        "used_fallback": true,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"NIST exact speed of light in vacuum 299792458 metres per second definition SI\"}",
+            "result_preview": "[R1] CODATA Value: speed of light in vacuum | physics.nist.gov\n     speed of light in vacuum $c$. Numerical value, 299 792 458 m s-1. Standard uncertainty, (exact). Relative standard uncertainty, (exa"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+            "title": "CODATA Value: speed of light in vacuum",
+            "text": "|  |  | \n|  |  | \n| Constants Topics: | \n| Values | \n| Energy Equivalents | \n| Searchable Bibliography | \n| Background | \n|  | \n| Constants Bibliography | \n|  | \n| Constants, Units & Uncertainty home page | \n| speed of light in vacuum |  |  | \n| Numerical value | 299 792 458 m s-1 |  | \n| Standard uncertainty | (exact) |  | \n| Relative standard uncertainty | (exact) |  | \n| Concise form | 299 792 458 m s-1 |  | \n| Click here for correlation coefficient of this constant with other constants |  |  | \n|  |  |  | \n| Source: 2022 CODATA recommended values | Definition of uncertainty | Correlation coefficient with any other constant |",
+            "chars": 636,
+            "truncated": false,
+            "seconds": 0.69
+          },
+          {
+            "url": "https://www.nist.gov/pml/owm/si-units-length",
+            "title": "SI Units – Length",
+            "text": "An official website of the United States government\nHere’s how you know\nHere’s how you know\nOfficial websites use .gov\nA .gov website belongs to an official government organization in the United States.\nSecure .gov websites use HTTPS\nA lock (\n) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.\nThe meter (m) is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299,792,458 when expressed in the unit m s−1, where the second is defined in terms of ∆νCs.\nThe meter was once defined by a physical artifact - two marks inscribed on a platinum-iridium bar, like these from the NIST Museum.\nFrom the meter, several other units of measure are derived such as the:\nunit of speed is the meter per second (m/s). The speed of light in vacuum is 299 792 458 meters per second.\nunit of acceleration is the meter per second per second (m/s2).\nunit of volume is the cubic meter (m3). The liter (1 cubic decimeter), although not an SI unit, is accepted for use with the SI and is commonly used when measuring fluid volume, but is also used when measuring gases and solids.\nThe Metric Meal (option 2) focuses exclusively on length measurements and uses a multidisciplinary approach to build measurement skills.\nPractice measuring length with centimeters in the Squares and Rectangles activity (PBS). k-2\nCalculate Focal Length (The Optical Society) – Use this hands-on activity to explore an important concept that’s used in STEAM tools like microscopes, telescopes, and cameras. K-\nThis comic book-style video animation series has been developed to help middle school students learn about the 7 SI base measurement units.\nSI Units Card Deck (SP 1297) - this activity offers a fun way to enhance understanding of the International System of Units. (NIST)\nMetric Estimation Game (SP 1336) - this fun, hands-on activity helps participants become familiar with SI measurements by practicing estimation skills. During this activity, participants will become familiar with using the metric system (International System of Units, SI) measurements on common, everyday items.\nMetric Ruler (SP 376) (NIST) - an educational tool designed to teach SI) length measurements. 3\nWhat is a Nanometer? (IEEE) – In this activity, develop an understanding of how small a nanometer really is. During the lesson, students will measure common classroom objects and convert the results to nanometers. 3\nLength Column Game (Quintessential Instructional Archive) – Become familiar with equivalent metric length measurements. Draw a line to connect between like measurements. Look carefully, because some items do not have a match! 3\nThe Wright Way: Innovation Through Engineering (NASA) - This educational poster includes metric activities associated with the Wright Brothers' flight experiments and include constructing and testing a sled kite, analyzing the resulting data, and assembling a metric cube. The student worksheet includes the learning objectives and academic standards (Pre-K to 12th grades), the sled kite template, worksheet and metric cube. 3\nSI Area (NIST) – Explore resources to become familiar with units used to measure area, including the hectare.\nSI Volume (NIST) – Explore resources to become familiar with units used to measure volume, including the liter.\nCredit:\nN. Hanacek/NIST\nResources for Grade 6-8\nMetric Estimation Game (SP 1336) - this fun, hands-on activity helps participants become familiar with SI measurements by practicing estimation skills. During this activity, participants will become familiar with using the metric system (International System of Units, SI) measurements on common, everyday items.\nSI Base Units Relationship Poster (SP 1247)(NIST) – a colorful poster illustrating the relationships of the International System of Units (SI) derived units with special names and symbols and the seven traditional base units.\nSI Units Card Deck (SP 1297) (NIST) – this activity offers a fun way to enhance understanding of the International System of Units, including the defining constants, base units, derived units with special names, and prefixes.\nSea Floor Mapping (NOAA)- An educational resource on how scientists map the ocean floor using sonar and other technologies, with classroom materials included.\nCoral Reef Infographics Collection (NOAA) – A set of visually engaging posters and graphics that illustrate coral reef ecosystems, their importance, threats, and conservation efforts.\nHistoric Meter Stick (Smithsonian National Museum of American History). This historic meter stick was used to teach length. One side is graduated in centimeters (cm) by alternate markings of black paint. One side is divided into decimeters, with alternate decimeters (dm) in plain wood or black paint.\nExamine Cell Size and Scale using an interactive graphic (University of Utah).\nHow Do You Measure the Depth of the Ocean(NIST HDYMI Series) – Scientists and researchers can use sonar, radar and satellite methods to measure ocean depth. The average ocean depth is 3.7 km, but the deepest part ever recorded is located in the Mariana Trench, at a depth of around 11 km.\nGarden Layout (University of California at Berkley, University of Nottingham) – Design, plan, and draw a garden to scale using a metric ruler.\nSI Area (NIST) – Explore resources to become familiar with units used to measure area, including the hectare.\nSI Volume (NIST) – Explore resources to become familiar with units used to measure volume, including the liter.\nCalculate Circumference, Area and Volume (NIST) – Become familiar with methods used to calculate the circumference, area, and volume of common objects.\nCredit:\nN. Hanacek/NIST\nResources for Grade 9+\nMetric Estimation Game (SP 1336) - this fun, hands-on activity helps participants become familiar with SI measurements by practicing estimation skills. During this activity, participants will become familiar with using the metric system (International System",
+            "chars": 8833,
+            "truncated": true,
+            "seconds": 0.14
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+            "title": "Speed of light - Wikipedia",
+            "text": "Speed of light\n| Speed of light in vacuum |  | \n|---|---|\n| Exact value |  | \n|---|---|\n| metres per second | 299792458[2] | \n| Approximate values (to three significant digits) |  | \n| kilometres per hour | 1080000000 | \n| miles per second | 186000 | \n| miles per hour[3] | 671000000 | \n| astronomical units per day | 173[Note 1] | \n| parsecs per year | 0.307[Note 2] | \n| Approximate light signal travel times |  | \n| Distance | Time | \n| one foot | 1.0 ns | \n| one metre | 3.3 ns | \n| from geostationary orbit to Earth | 119 ms | \n| the length of Earth's equator | 134 ms | \n| from Moon to Earth | 1.3 s | \n| from Sun to Earth (1 AU) | 8.3 min | \n| one light-year | 1.0 year | \n| one parsec | 3.26 years | \n| from the nearest star to Sun (1.3 pc) | 4.2 years | \n| from the nearest galaxy to Earth | 70000 years | \n| across the Milky Way | 87400 years | \n| from the Andromeda Galaxy to Earth | 2.5 million years | \nThe speed of light is the speed of electromagnetic waves. Light travels at slower speed inside materials like glass or water; its highest speed is in a vacuum. The speed of light in vacuum is a universal physical constant denoted c (in ISO and IEC standards [4]), exactly equal to 299792458 m⋅s−1.[2] It is exact because, by international agreement, a metre is defined as the length of the path travelled by light in vacuum during a time interval of 1⁄299792458 second. The value 299,792,458 metres per second is approximately 1 billion kilometres per hour; 700 million miles per hour. For other approximations of c, valid for various units and size scales see the infobox. The shorter form, speed of light, means speed of light in vacuum in any context where the vacuum is implied.[4]\nAll forms of electromagnetic radiation, including visible light, travel in vacuum at the speed c as do massless particles and field perturbations, such as gravitational waves. The speed of light in vacuum is the same for all observers, no matter their relative velocity. As a result, massless particles and waves travel at c in a vacuum regardless of the motion of the source or the inertial reference frame of the observer. The speed of light in vacuum is the upper limit for the speed at which information, matter, or energy can travel through space.[5][6][7] Particles with nonzero rest mass can be accelerated to approach c but can never reach it, regardless of the frame of reference in which their speed is measured.\nFor long distances and sensitive measurements, the finite speed of light has noticeable effects. Much starlight viewed on Earth is from the distant past, allowing humans to study the history of the universe by viewing distant objects. When communicating with distant space probes, it can take hours for signals to travel. In computing, the speed of light fixes the ultimate minimum communication delay. The speed of light in vacuum can be used in time of flight measurements to measure large distances to extremely high precision.\nThe speed at which light propagates through transparent materials, such as glass or air, is less than c; similarly, the speed of electromagnetic waves around wire cables (the speed of electricity) is slower than c. The ratio between c and the speed v at which light travels in a material is called the refractive index n of the material (n = c/v). For example, for visible light, the refractive index of glass is typically around 1.5, meaning that light in glass travels at c/1.5 ≈ 200000 km/s (124000 mi/s); the refractive index of air for visible light is about 1.0003, so the speed of light in air is about 90 km/s (56 mi/s) slower than c.\nIn the context of relativity, luminal speed may be used.[4] In some cases, objects or waves may appear to travel faster than light, also called superluminal speed. Simplistic calculations of the speed of distant galaxies due to the expansion of the universe appear to exceed the speed of light, but only local velocity can be defined uniquely. Ole Rømer first demonstrated that light does not travel instantaneously by studying the apparent motion of Jupiter's moon Io. In an 1865 paper, James Clerk Maxwell proposed that light was an electromagnetic wave and, therefore, travelled at speed c.[8] Albert Einstein postulated that the speed of light c with respect to any inertial frame of reference is a constant and is independent of the motion of the light source.[9] He explored the consequences of that postulate by deriving the theory of relativity, and so showed that the parameter c had relevance outside of the context of light and electromagnetism. In the theory of relativity, c interrelates space and time and appears in the famous mass–energy equivalence, E = mc2.[10]\nNotation\nThe speed of light in vacuum is usually denoted by a lowercase c. The origin of the letter choice is unclear, with guesses including \"c\" for \"constant\" or the Latin celeritas (meaning 'swiftness, celerity').[11] The \"c\" was used for \"celerity\" meaning a velocity in books by Leonhard Euler and others, but this velocity was not specifically for light; Isaac Asimov wrote a popular science article, \"C for Celeritas\", but did not explain the origin.[12] In 1856, Wilhelm Eduard Weber and Rudolf Kohlrausch had used c for a different constant that was later shown to equal √2 times the speed of light in vacuum. Historically, the symbol V was used as an alternative symbol for the speed of light, introduced by James Clerk Maxwell in 1865. In 1903, Max Abraham used c with its modern meaning in a widely read textbook on electromagnetism. Einstein used V in his original German-language papers on special relativity in 1905, but in 1907 he switched to c, which by then had become the standard symbol for the speed of light.[13][11]\nSometimes c is used for the speed of waves in any material medium, and c0 for the speed of light in vacuum.[14]\nIn unit systems\nThe constant c is defined in the International System of Units (SI) as exactly 299792458 m/s. This fixed value is used to define the metre as exactly the ",
+            "chars": 96158,
+            "truncated": true,
+            "seconds": 0.94
+          },
+          {
+            "url": "https://www.nist.gov/si-redefinition/meet-constants",
+            "title": "Meet the Constants",
+            "text": "The revised SI rests on a foundation of seven values, known as the constants. (SI is the acronym for the International System of Units, which is informally known as the metric system.) The values of the constants are the same everywhere in the universe. In the revised SI, these constants completely define the seven base SI units, from the second to the candela.\nThe below graphic shows the seven base SI units and the constants used to define them. Click on each of the SI units (outer boxes) to see which constants (inner boxes) define them.\nThe speed limit in the universe is the speed of light in vacuum (empty space). Nothing in the cosmos—matter, information, energy—can travel faster than c.\nc is equal to 299,792,458 meters per second.\nIn the revised SI, c helps to define the meter and kilogram.\nThe Planck constant is one of the fundamental constants of quantum mechanics. Quantum mechanics shows us that energy is exchanged and absorbed in specific amounts, known as “quanta.” h defines the size of those quanta, which can be visualized as packets of energy exchanged by matter.\nIn the revised SI, the Planck constant h is equal to exactly 6.626 070 15 × 10-34 Joule seconds. This value for the Planck constant was only finalized in 2017, and that value is key to redefining the kilogram.\nh helps to define the kilogram, kelvin and candela.\ne is the magnitude of charge in an electron. It’s connected to electromagnetism, one of the four forces of nature.\nIn the revised SI, e is equal to 1.602176634 × 10-19 coulombs.\nIt helps to define the ampere.\nThis might sound (and look) like sci-fi jargon, so let’s break this down a little bit. Cesium is a metal atom in the periodic table. Cesium-133 is its most common form, or isotope, containing a total of 133 protons and neutrons.\nLike all atoms, cesium is orbited by electrons. The energy of cesium’s outermost electron can be controlled with microwave radiation. The frequency of microwave radiation that causes this electron to jump between two closely spaced low-energy states is known as the hyperfine transition frequency.\nThe hyperfine transition frequency ∆νCs is equal to 9,192,631,770 hertz.\nIn the revised SI, ∆νCs helps to define the second, meter, kilogram, kelvin and ampere.\nThe Boltzmann constant relates an object’s energy to its temperature.\nIn the revised SI, the Boltzmann constant k equals 1.380649 × 10-23 joules/kelvin.\nk helps to define the kelvin.\nThe Avogadro constant defines the number of particles in a mole, the SI unit that expresses the amount of substance. Simply put, Avogadro’s number of electrons equals one mole of electrons. Similarly, Avogadro’s number of water molecules equals one mole of water.\nIn the revised SI, NA equals 6.02214076 x 1023 particles per mole.\nThis last constant is arguably one of the most artificial and human-centered.\nTo explain it, let’s decode the entire second half of the definition first. “Monochromatic radiation of frequency 540 × 1012 hertz” is simply green light, specifically the shade of green light that the human eye can pick up most sensitively in a well-lit room.\nAnd “luminous efficacy” is basically the total amount of visible light that a source produces using a certain amount of power.\nKcd is equal to 683 lumens per watt and helps to define the candela.",
+            "chars": 3298,
+            "truncated": false,
+            "seconds": 0.7
+          },
+          {
+            "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+            "title": "Definitions of SI Base Units",
+            "text": "Symbol: s\nThe second is defined by taking the fixed numerical value of the cesium frequency ∆νCs, the unperturbed ground-state hyperfine transition frequency of the cesium-133 atom, to be 9,192,631,770 when expressed in the unit Hz, which is equal to s−1.\nSymbol: m\nThe meter is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299,792,458 when expressed in the unit m s−1, where the second is defined in terms of ∆νCs.\nSymbol: kg\nThe kilogram is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 ×10−34 when expressed in the unit J s, which is equal to kg m2 s−1, where the meter and the second are defined in terms of c and ∆νCs.\nSymbol: A\nThe ampere is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10−19 when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νCs.\nSymbol: K\nThe kelvin is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380 649 ×10−23 when expressed in the unit J K−1, which is equal to kg m2 s−2 K−1, where the kilogram, meter and second are defined in terms of h, c and ∆νCs.\nSymbol: mol\nOne mole contains exactly 6.02214076 × 1023 elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol−1 and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nSymbol: cd\nThe candela is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 1012 Hz, Kcd, to be 683 when expressed in the unit lm W−1, which is equal to cd sr W−1, or cd sr kg−1 m−2 s3, where the kilogram, meter and second are defined in terms of h, c and ∆νCs.\nAs you can see above, the units in the revised SI are based completely on seven unchanging quantities or “universal constants,” including the speed of light, the amount of electric charge in an electron, and the Planck constant. Learn more about each of these “invariants of nature” and how they come into play in the revised SI.",
+            "chars": 2287,
+            "truncated": false,
+            "seconds": 0.48
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+            "error": "HTTP 403",
+            "seconds": 0.04
+          }
+        ],
+        "unused": [
+          "https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/speed_of_light.html"
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "text": "The exact speed of light in a vacuum is 299,792,458 metres per second [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+        "quote": "Numerical value 299 792 458 m s-1",
+        "verified": false
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 5675,
+    "cached_input_tokens": 0,
+    "output_tokens": 102,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.01337,
+    "summary": "~$0.01337 (5,675 in / 102 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 3.6,
+    "fetch": 0.9,
+    "answer": 2.9,
+    "total": 7.4
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "NIST exact speed of light in vacuum 299792458 metres per second definition SI"
+    ],
+    "urls_fetched": [
+      "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+      "https://www.nist.gov/pml/owm/si-units-length",
+      "https://en.wikipedia.org/wiki/Speed_of_light",
+      "https://www.nist.gov/si-redefinition/meet-constants",
+      "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://physics.stackexchange.com/questions/505360/standard-definition-of-speed-of-light-and-metre",
+        "error": "HTTP 403"
+      }
+    ],
+    "answer": "The exact speed of light in a vacuum is 299,792,458 metres per second [1].",
+    "citations_verified": "0/1",
+    "cost_usd": 0.01337,
+    "total_seconds": 7.4
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "run_id": "20261209-144908-687303",
+  "started_at": "2026-12-09T14:49:08",
+  "question": "How much did the James Webb Space Telescope cost to build and launch, in US dollars?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144857",
+    "qid": "q04"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+          "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch"
+        ],
+        "candidates": [
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 1,
+            "title": "How much does the James Webb Space Telescope cost?",
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "snippet": "The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft ...",
+            "date": "Oct 25, 2021"
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 8,
+            "title": "James Webb Space Telescope: Project Nearing Completion, but Work to Resolve Challenges Continues",
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "snippet": "The cost of the telescope has nearly doubled—to $9.7 billion—since 2009. Its launch, now planned for October 2021, has been delayed over 7 years ...",
+            "date": "May 13, 2021"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 1,
+            "title": "NASA launches flagship $10bn James Webb Space Telescope",
+            "url": "https://physicsworld.com/a/nasa-launches-flagship-10bn-james-webb-space-telescope/",
+            "snippet": "First mooted in the late 1990s as the Next Generation Space Telescope, the craft was initially pegged for launch in 2007 at a cost of $1bn.",
+            "date": "Dec 25, 2021"
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 6,
+            "title": "James Webb Space Telescope",
+            "url": "https://science.nasa.gov/mission/webb/",
+            "snippet": "Images from Webb's testing and commissioning, road to launch from the US to ESA's launch facility in French Guiana, Webb's launch, Webb's development and more.",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 5,
+            "title": "The $10 Billion James Web Space Telescope Is Our New Time Machine",
+            "url": "https://moorinsightsstrategy.com/the-10-billion-james-web-space-telescope-is-our-new-time-machine/",
+            "snippet": "Despite its cost of $10 billion and delays, the James Webb observatory has been reported as ready for launch. At a weight of 7-tons, it is the T-Rex of space ...",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 2,
+            "title": "James Webb Space Telescope, the world's new great space observatory",
+            "url": "https://www.planetary.org/space-missions/james-webb-space-telescope",
+            "snippet": "JWST is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft development between 2003 and 2021;",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 3,
+            "title": "Ready for launch",
+            "url": "https://www.planetary.org/planetary-report/ready-for-launch-james-webb-space-telescope",
+            "snippet": "The James Webb Space Telescope is currently slated for a November 2021 launch. This epic, $10 billion dollar observatory has been in development since 1996,",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 4,
+            "title": "James Webb Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+            "snippet": "NASA's lifetime cost for the project is [when?] expected to be US$9.7 billion, of which US$8.8 billion was spent on spacecraft design and development, and US ...",
+            "date": null
+          }
+        ],
+        "selected_count": 4,
+        "all_results": [
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 1,
+            "title": "NASA launches flagship $10bn James Webb Space Telescope",
+            "url": "https://physicsworld.com/a/nasa-launches-flagship-10bn-james-webb-space-telescope/",
+            "snippet": "First mooted in the late 1990s as the Next Generation Space Telescope, the craft was initially pegged for launch in 2007 at a cost of $1bn.",
+            "date": "Dec 25, 2021"
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 2,
+            "title": "Did NASA made the right choice investing billions in James Webb?",
+            "url": "https://www.facebook.com/groups/810265769826493/posts/2131328037720253/",
+            "snippet": "Did NASA made the right choice investing billions in James Webb?",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 3,
+            "title": "The James Webb Space Telescope is a $10-billion gamble : r/Astronomy",
+            "url": "https://www.reddit.com/r/Astronomy/comments/rjysse/the_james_webb_space_telescope_is_a_10billion/",
+            "snippet": "It is 20 years in the making and $9.5 billion over budget. JWST total cost will be $9.7 billion over 24 years. essentially a single penny out ...",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 4,
+            "title": "How can a space telescope cost 10 billion dollars? Would granting ...",
+            "url": "https://www.quora.com/How-can-a-space-telescope-cost-10-billion-dollars-Would-granting-the-public-sector-some-funding-to-develop-powerful-space-telescopes-drive-the-cost-down-by-much",
+            "snippet": "How can a space telescope cost 10 billion dollars? Would granting the public sector some funding to develop powerful space telescopes drive the cost ...",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 5,
+            "title": "The $10 Billion James Web Space Telescope Is Our New Time Machine",
+            "url": "https://moorinsightsstrategy.com/the-10-billion-james-web-space-telescope-is-our-new-time-machine/",
+            "snippet": "Despite its cost of $10 billion and delays, the James Webb observatory has been reported as ready for launch. At a weight of 7-tons, it is the T-Rex of space ...",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 6,
+            "title": "How should we solve the budget fight over the James Webb Space ...",
+            "url": "https://www.quora.com/How-should-we-solve-the-budget-fight-over-the-James-Webb-Space-Telescope",
+            "snippet": "How should we solve the budget fight over the James Webb Space Telescope?",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 7,
+            "title": "The James Webb telescope cost huge amounts because of development ...",
+            "url": "https://www.quora.com/The-James-Webb-telescope-cost-huge-amounts-because-of-development-costs-It-has-a-finite-life-because-of-limited-cooling-capacity-How-much-would-an-exact-duplicate-cost-when-its-life-ends",
+            "snippet": "The James Webb telescope cost huge amounts because of development costs. It has a finite life because of limited cooling capacity. How much would ...",
+            "date": null
+          },
+          {
+            "query": "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+            "rank": 8,
+            "title": "The $10 Billion James Webb Space Telescope",
+            "url": "https://www.youtube.com/watch?v=EXazXzh2-2A",
+            "snippet": "NASA recently announced that the James Webb Space Telescope has reached a point from which it could observe the universe for up to 20 years.",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 1,
+            "title": "How much does the James Webb Space Telescope cost?",
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "snippet": "The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft ...",
+            "date": "Oct 25, 2021"
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 2,
+            "title": "James Webb Space Telescope, the world's new great space observatory",
+            "url": "https://www.planetary.org/space-missions/james-webb-space-telescope",
+            "snippet": "JWST is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft development between 2003 and 2021;",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 3,
+            "title": "Ready for launch",
+            "url": "https://www.planetary.org/planetary-report/ready-for-launch-james-webb-space-telescope",
+            "snippet": "The James Webb Space Telescope is currently slated for a November 2021 launch. This epic, $10 billion dollar observatory has been in development since 1996,",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 4,
+            "title": "James Webb Space Telescope",
+            "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+            "snippet": "NASA's lifetime cost for the project is [when?] expected to be US$9.7 billion, of which US$8.8 billion was spent on spacecraft design and development, and US ...",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 5,
+            "title": "JWST launch guide: Everything you need to know",
+            "url": "https://www.planetary.org/articles/jwst-launch-guide",
+            "snippet": "JWST is one of the most expensive scientific platforms in history. The total cost? $9.7 billion, spread out over 24 years including five years ...",
+            "date": "Dec 15, 2021"
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 6,
+            "title": "James Webb Space Telescope",
+            "url": "https://science.nasa.gov/mission/webb/",
+            "snippet": "Images from Webb's testing and commissioning, road to launch from the US to ESA's launch facility in French Guiana, Webb's launch, Webb's development and more.",
+            "date": null
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 7,
+            "title": "JWST Slips Another Year to 2020, Could Breach $8 Billion Cost Cap",
+            "url": "https://spacepolicyonline.com/news/jwst-slips-another-year-to-2020-could-breach-8-billion-cost-cap/",
+            "snippet": "The cost estimate was $8 billion, with launch in October 2018. launch was delayed to sometime in the 3-month window between March and June 2019 ...",
+            "date": "Mar 27, 2018"
+          },
+          {
+            "query": "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch",
+            "rank": 8,
+            "title": "James Webb Space Telescope: Project Nearing Completion, but Work to Resolve Challenges Continues",
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "snippet": "The cost of the telescope has nearly doubled—to $9.7 billion—since 2009. Its launch, now planned for October 2021, has been delayed over 7 years ...",
+            "date": "May 13, 2021"
+          }
+        ],
+        "notes": "The Planetary Society separates development costs from lifetime costs, GAO supplies an authoritative cost assessment, and Physics World reports the approximate total at launch.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion\"}",
+            "result_preview": "[R1] NASA launches flagship $10bn James Webb Space Telescope | physicsworld.com (Dec 25, 2021)\n     First mooted in the late 1990s as the Next Generation Space Telescope, the craft was initially pegge"
+          },
+          {
+            "step": 2,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.planetary.org JWST cost 8.8 billion development 9.7 billion launch\"}",
+            "result_preview": "[R3] How much does the James Webb Space Telescope cost? | planetary.org (Oct 25, 2021)\n     The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+            "title": "How much does the James Webb Space Telescope cost?",
+            "text": "How much does the James Webb Space Telescope cost?\nWritten by \nCasey Dreier\nChief of Space Policy, The Planetary Society                                                                                                                                                                            \nOctober 25, 2021\nThe James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft development between 2003 and 2021; $861 million is planned to support five years of operations. Adjusted for inflation to 2020 dollars, the lifetime cost to NASA will be approximately $10.8 billion.\nThat is only NASA’s portion. The European Space Agency provided the Ariane 5 launch vehicle and two of the four science instruments for an estimated cost of €700 million. The Canadian Space Agency contributed sensors and scientific instrumentation, which cost approximately CA$200 million.\nThis places the James Webb Space Telescope among the most expensive scientific platforms in history, comparable only to the Hubble Space Telescope and the Large Hadron Collider at CERN.\nNASA’s contributions to the telescope were not paid out all at once, but spread out over the course of two decades. Annual expenditures vary depending on the particular needs of the project and how many highly-trained technicians, engineers, and scientists are assigned to the program at any given time. This type of cost phasing makes it easier for NASA to shoulder the expenses of a large project year-to-year. Despite its delays and cost overruns, the project never required more than 3% of NASA's annual budget.\nNASA's annual obligations for the James Webb Space Telescope (JWST) project, not adjusted for inflation. The spacecraft will begin its operational phase in FY 2022. Amounts after the current year are official projections. Source: NASA Budget Requests FYs 2005 - 2022.\nYou can access the raw data behind the charts in this article via this Google Spreadsheet.\nThe Webb telescope was not always planned to be a megaproject. It was originally estimated to cost $4.96 billion and launch in 2014. But serious mismanagement and under-resourcing during critical early planning stages caused the ambitious spacecraft to fall behind schedule. After NASA restructured the project to launch in 2018 the total cost increased to $8.8 billion. In the intervening years, the program struggled to address serious technical problems, further delaying the launch to 2021. This final delay added yet another billion dollars to the total cost.\nThis did not come without consequences for NASA’s Astrophysics Division, which is responsible for the agency’s space telescope missions. Since 2003, one out of every three dollars spent on astrophysics has gone toward the Webb telescope, crowding out and delaying other projects. Only a handful of small missions have launched in the last decade. The Nancy Grace Roman Space Telescope, the top recommendation of the National Academy of Sciences’ decadal survey for the 2010s, will not launch until 2027 at the earliest.\nDevelopment costs of NASA's James Webb Space Telescope (JWST) represented a significant portion of total spending on all astrophysics programs, as demonstrated by this chart comparing annual program obligations. Between 2003 and 2022, 1 out of every 3 dollars spent on astrophysics went to the JWST project. Amounts after the current year are official projections. Source: NASA Budget Requests FYs 2005 - 2022.\nMost scientists believe this investment will be worth it. For comparison, the Hubble Space Telescope also suffered years of delays and billions of dollars in cost overruns, but it is arguably the most successful space science project of all time. As of 2021, the program had produced over 18,000 peer-reviewed publications that had been cited more than a million times in the scientific literature. It literally revealed new perspectives on the cosmos and is one of a handful of scientific projects to become a household name. Few (if any) people now wish that the Hubble had been canceled during its troubled development period. The James Webb Space Telescope, with its ability to peer further into space and time than the Hubble, is expected to provide similar rewards to our scientific knowledge.\nIt is also important to consider the cost of the James Webb Space Telescope in context. Not only are its costs spread out over more than two decades, but its total cost pales in comparison to human spaceflight projects, infrastructure spending, or even a partial border wall. Compared to the hundreds of billions of dollars the United States spends per year on defense, social, and medical safety net programs, the James Webb Space Telescope’s cost is a rounding error.\nTo quantify this, in the same 2003 - 2026 period that NASA will spend $9.7 billion on Webb, the United States government will spend, in total, approximately $101 trillion. The James Webb Space Telescope accounts for a mere 0.0095% of all U.S. spending during this period — the equivalent of setting aside a single penny out of a 100 dollars to answer fundamental questions about our cosmos.\nThe James Webb Space Telescope is expensive for a purely scientific endeavor, but perhaps that says more about our society’s limited investments in science than anything else. Should the mission succeed, the dollars and cents it took to create this technological marvel will look paltry compared to the priceless insights it provides into our cosmos.\nPowered by people like you\nTogether, we make space exploration and discoveries possible. Please make your gift today to keep that work going strong into 2027 and beyond.\nDonate",
+            "chars": 5688,
+            "truncated": false,
+            "seconds": 0.14
+          },
+          {
+            "url": "https://physicsworld.com/a/nasa-launches-flagship-10bn-james-webb-space-telescope/",
+            "title": "NASA launches flagship $10bn James Webb Space Telescope – Physics World",
+            "text": "NASA has successfully launched its much anticipated $10bn James Webb Space Telescope (JWST). The mission took off today aboard an Ariane 5 rocket from the European Spaceport located near Kourou, French Guiana, at 12:20 GMT. It will now make its way to Lagrange point L2 – a place in space some 1.5 × 106 km away from the Earth in the exact opposite direction from the Sun.\nContinue reading with a free account\nWhy register for a free account?\n- Unlock access to more free articles each month\n- Explore content from our 25-year archive\n- Sign up for newsletters on the topics that matter to you\nLooking for unlimited access? Explore our subscription options.\nCreate your free account now Sign in if you already have an account\nFirst mooted in the late 1990s as the Next Generation Space Telescope, the craft was initially pegged for launch in 2007 at a cost of $1bn. Yet the mission, which was renamed in 2002 after a former NASA administrator, has been beset by delays and cost overruns. Indeed, on several occasions US Congress had to grant NASA more funds to continue its progress towards launch.\nThe JWST was set to take off in March but that was postponed to October due to the impact of the COVID-19 pandemic. NASA then pushed it back to 18 December, but that was delayed twice in December near launch – the first time when the unplanned release of a clamp band caused a vibration through the observatory that warranted investigation, while on 14 December NASA announced that the craft would not launch before 24 December due to the discovery of a “communications issue” between the observatory and the launch vehicle system.\nOn 16 December Thomas Zurbuchen, NASA’s associate administrator for the science mission directorate, took to Twitter to confirm that the communication issue had been fixed and the JWST was undergoing final “aliveness” tests.\nNow that the observatory has finally got off the ground, astronomers will be hoping that once it arrives at L2, the fraught 30-day period when the 6.5 m primary mirror is unpacked and the tennis-court-sized sunshield unfurls go without incidence.\n\t\t\t\n\t\t\t\t The ten-billion-dollar gamble: What the JWST will do (and why it’s taken so long)\nIf all goes well, then the JWST is set to revolutionize astronomy, peering back some 300 million years after the Big Bang when some of the first galaxies existed. It will also probe the atmospheres of the planets as they pass between the telescope and their parent stars. It will so via four main scientific instruments, which include spectrographs, imagers and infra-red cameras.\n“The James Webb Space Telescope represents the ambition that NASA and our partners maintain to propel us forward into the future,” says NASA administrator Bill Nelson. “The promise of Webb is not what we know we will discover; it’s what we don’t yet understand or can’t yet fathom about our universe. I can’t wait to see what it uncovers!”",
+            "chars": 2914,
+            "truncated": false,
+            "seconds": 1.23
+          },
+          {
+            "url": "https://science.nasa.gov/mission/webb/",
+            "title": "James Webb Space Telescope - NASA Science",
+            "text": "James Webb Space Telescope\nWebb is the largest and most powerful observatory ever sent to space, serving thousands of astronomers worldwide.\nKey Facts\nFeatured Image\nNASA’s Webb Shows How Supernova Dust Chronicles Star Evolution\nNASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants…\nRead the Story\nLatest News\nThe feed below is a mix of Webb Science Releases, Webb Science Blogs, Webb press releases and NASA articles tagged with \"James Webb Space Telescope\".  To filter out everything except the Webb Science Releases, simply select that filter check box.  Updated 10/16/26 - Image detail pages were removed from this feed to simplify it.  \nSearch Help: Searching/Filtering | Filter Definitions | About Webb Images\nSearch More: News | Science |  Images | Videos | Products\nFilters\nNASA’s James Webb Space Telescope has painted a vibrant tapestry of the legendary supernova remnant Cassiopeia A (Cas A). Remnants…\nResearchers recently identified a first of its kind: A star slightly less massive than the Sun spiraled into and merged…\nA new album from NASA’s Chandra X-ray Observatory collects snapshots of baby stars across the galaxy and beyond and transforms…\nThe LISA (Laser Interferometer Space Antenna) observatory, now in development, will detect gravitational waves, the tiny ripples in space-time caused…\nLike a spectral form rising out of a cold mist, NASA’s Hubble and James Webb Space Telescopes have captured a…\nFirst discovered in 2007, fast radio bursts are enigmatic, millisecond-long flashes of radio emission from the distant universe. Their origin…\nA cauldron of cosmic creation is being revealed in a new image from NASA’s James Webb Space Telescope. Webb has…\nIn the early history of our solar system, scientists theorize that a Mars-sized object called Theia smashed into the infant…\nThis starry view of the nearby star-forming region IC 348 is one of the largest images released to date from…\nFor the first time, scientists used the joint power of NASA’s Hubble and James Webb Space Telescopes to study some…\nNASA’s James Webb Space Telescope captured this Aug. 6, 2026, infrared image of part of the Carina Nebula, a star-forming…\nObserving across the starry “plains” of space, NASA’s James Webb Space Telescope has taken new images of NGC 2392, nicknamed…\nLatest 2026 Images\nThe image below is a SLIDESHOW. Hover over the image to see the image title and controls. Click the image to go to a detail page with more info and the ability to download the image at various resolutions (click the downward arrow icon in lower right corner).\nMore Webb Images\nWhat is Webb Observing?\nSee current, upcoming and recent past observations scientists are making with the Webb Space Telescope. View details about each observation's science focus areas, the instruments used and more.\nView the Tool\nThe Webb Mission\nWebb is the largest and most complex observatory ever sent to space, serving thousands of astronomers worldwide. It studies every phase in the history of our Universe, ranging from the first luminous glows after the Big Bang, to the formation of solar systems capable of supporting life on planets like Earth, to the evolution of our own Solar System.\nLearn More\nWebb's Science Goals\nThe James Webb Space Telescope is a giant leap forward in our quest to understand the Universe and our origins. Webb is examining every phase of cosmic history: from the first luminous glows after the Big Bang to the formation of galaxies, stars, and planets to the evolution of our own solar system. Learn about the 4 main science themes for Webb.\nLearn More\nThe Spacecraft\nThe Webb Space Telescope is the largest, most powerful and most complex telescope ever launched into space . It's design and development history stretches back before the Hubble Space Telescope was launched. Learn about the design, the major components and subsystems of Webb and see Webb in 3d in a 3d Solar System.\nLearn More\nThe International Webb Team\nWebb is for the world, and from the world. Thousands of skilled scientists, engineers and technicians from 14 countries (and more than 29 U.S. states, and Washington, D.C.) contributed to the design, build, test, integration, launch, commissioning and operations of Webb. It is a joint NASA/ESA/CSA mission. Assembly and testing of the mirror and instruments occurred at NASA Goddard (GSFC).\nLearn More\nDo NASA Science with Galaxy Zoo!\n- Join NASA researchers and help discover the secrets of the universe. NASA invites people of all ages and backgrounds to participate in authentic NASA research via \"citizen science\" or \"participatory science\" projects, where volunteers and amateurs have helped make thousands of important scientific discoveries! As a part of the Galaxy Zoo project, you can help classify the latest images of galaxies from NASA's Webb telescope.",
+            "chars": 4885,
+            "truncated": false,
+            "seconds": 0.16
+          },
+          {
+            "url": "https://www.planetary.org/space-missions/james-webb-space-telescope",
+            "title": "James Webb Space Telescope, the world's new great space observatory",
+            "text": "James Webb Space Telescope, the world's new great space observatory\nHighlights\n- NASA’s James Webb Space Telescope, JWST, is a multipurpose observatory launched in December 2021.\n- JWST is helping us understand the Cosmos, study whether other planets could support life, and learn about the early history of galaxies.\n- Like Hubble, JWST is expected to revolutionize our view of the Universe.\nWhy We Need JWST\nScience is all about standing on the shoulders of giants, and that’s certainly the case for JWST. The observatory builds upon three decades of discoveries by the Hubble Space Telescope, which launched in 1990 and has revolutionized our understanding of the Cosmos.\nEarth’s atmosphere distorts our view of distant celestial objects and blocks certain wavelengths of light, including slices of infrared that human eyes cannot see. Infrared-capable space telescopes can determine the atmospheric composition of planets orbiting other stars, look through clouds of dust and gas to see newborn stars, and even peer back through time to see galaxies that formed right after the Big Bang.\nJWST is able to see a much larger portion of the infrared spectrum than Hubble, and collects six times more light. It complements and extends Hubble’s observations, becoming the world’s newest premiere space observatory.\nSo far, we know of more than 5,000 exoplanets — planets orbiting stars. Do any of these worlds host life as we know it? JWST is taking us another step closer to finding out. One of the ways we study exoplanets is by watching them pass in front of their host stars, which creates a small dip in the amount of starlight we see from Earth. Not only does the amount of light change, the type changes too, due to interactions between the starlight and exoplanet’s atmosphere.\nThese changes show up particularly well in the infrared, which is exactly the kind of light JWST is equipped to see. What are we looking for? Life on other worlds may be more exotic than anything we’ve ever imagined, but it makes sense to start by looking for worlds like our own. An Earth-like planet would have an atmosphere made primarily of nitrogen and oxygen, with trace amounts of gases associated with life like methane and ozone. An early target for JWST has been TRAPPIST-1, a star system 40 light-years away that contains multiple planets in the habitable zone, the not-too-hot, not-too-cold region around a star where liquid water can exist on a planet’s surface.\nJWST is an international observatory. In addition to providing the Ariane 5 rocket, the European Space Agency contributed to two of JWST’s four science instruments. The Canadian Space Agency also provided one instrument.\nHow much does JWST cost?\nJWST is expected to cost NASA $9.7 billion over 24 years. Of that amount, $8.8 billion was spent on spacecraft development between 2003 and 2021; $861 million is planned to support five years of operations. Adjusted for inflation to 2020 dollars, the lifetime cost to NASA will be approximately $10.8 billion.\nThe Planetary Society has additional context to help you understand these numbers. JWST was originally estimated to cost $4.96 billion and launch in 2014. But serious mismanagement and under-resourcing during critical early planning stages caused the ambitious spacecraft to fall behind schedule. After NASA restructured the project to launch in 2018 the total cost increased to $8.8 billion. In the intervening years, the program struggled to address serious technical problems, further delaying the launch to 2021. This final delay added yet another billion dollars to the total cost.\nHow JWST Works\nBefore JWST could do its job, it first had to get to space. The telescope launched aboard Europe’s Ariane 5 rocket, which has a payload fairing, or nose cone, 5.4 meters across — one of the world’s biggest. That still was not wide enough for JWST’s 6.5-meter mirror, which consists of 18 hexagonal segments arranged like a honeycomb. Three segments on each side folded back for launch so the telescope could fit.\nOther parts of JWST were packed up for launch, too, making it a contortionist spacecraft. The three struts that hold the telescope’s secondary mirror folded together. The tennis-court-size sunshade folded and rolled into a tight bundle that relied on a multi-step process for unpacking. Other deployable components included the telescope’s solar panels, an antenna, and radiators that shunt extra heat into space.\nJWST Deployment Sequence Before JWST can do its job, it must first get to space and execute one of the most complex deployment sequences ever attempted. Credit: NASA's Goddard Space Flight Center\nIn order to see infrared light, JWST must block out heat from both the Sun and its own instruments. The first line of defense is a five-layer sunshield, which will keep the telescope chilled to -233 degrees Celsius (-388 degrees Fahrenheit). At a glance, JWST’s sunshield looks a little like the solar sail aboard The Planetary Society’s LightSail spacecraft. Although JWST’s sunshield isn’t used for propulsion, the Sun’s rays still give it a push, so the spacecraft has a reflective trim tab that deploys at a different angle to help offset the forces of solar radiation.\nBut even a sunshield's not enough: JWST also needs to block out light from Earth and the Moon, which is difficult in Earth orbit. JWST is located at a special spot called L2, 1.5 million kilometers (932,000 miles) away. There, the Sun and Earth’s gravity balance out in a way that allows JWST to permanently keep the Sun, Earth, and Moon at its back while it observes the Cosmos.\nOnce JWST arrived at L2 with its instruments and equipment deployed, the fun began. Light from distant objects bounces off its hexagonal mirrors, which are coated with a thin layer of gold to help it see better in the infrared. The light travels up to a secondary mirror, which focuses it into a beam the size of a dinner plate, sending it back through a hole in the center of the primary mirror. From the",
+            "chars": 7483,
+            "truncated": true,
+            "seconds": 0.19
+          },
+          {
+            "url": "https://www.planetary.org/planetary-report/ready-for-launch-james-webb-space-telescope",
+            "title": "Ready for launch",
+            "text": "On the Cover: After three decades of planning, construction and delays, NASA’s James Webb Space Telescope is finally ready for launch. This artist’s concept shows Webb at a special location in space called L2, located 1.5 million kilometers (932,000 miles) from Earth. There, the Sun and Earth’s gravity balance in a way that allows Webb to permanently keep the Sun, Earth and the Moon at its back while it observes the cosmos. Credit: NASA / Adriana Manrique Gutierrez\nDownload PDF\nFeatures\nSeptember Equinox 2021\nThe people's space telescopes\nHow space advocates came to the rescue of the Hubble Space Telescope in 2004.\nThe James Webb Space Telescope is almost ready for launch\nWebb is the largest, most powerful, most complex and most expensive space telescope ever built.\nYour impact: September equinox 2021\nMembers helped us send letters to the U.S. Congress asking for increased funding for NASA's planetary defense efforts.\nYour place in space\nA few reflections on mighty reflectors: Looking forward to the next great space observatory\nBy Bill Nye, Planetary Society CEO\nEver since Galileo built his telescopes and observed the heavens, telescopes have empowered us to know more of the cosmos and our place within it. Along with the night sky, I hope you and your family have marveled at the breathtaking views from NASA’s Hubble Space Telescope and the European Space Agency’s Planck and Herschel telescopes, among others. Along with the sheer beauty of what they record, they’ve taught us much about the early universe and the leftover effects of the Big Bang. \nAfter many delays, the James Webb Space Telescope is finally complete. As I write, it just has one final more or less routine launch-vehicle delay to wait out, but before the end of the year, it may be in space and gathering light at last. I hope you trust me when I tell you that it is going to be well worth the wait. \nWith longer wavelength coverage and higher sensitivity, JWST will be the key that unlocks the next secrets of the cosmos. It makes me reflect (that’s a telescope pun, everyone) on words I heard The Planetary Society’s co-founder Bruce Murray say from time to time. When asked, \"Why are you all building this telescope? What are you going to see?\" his answer would be something like, \"We don't know what we're going to see. That's why we built it!\" \nThis issue of The Planetary Report takes a close look at JWST. We explore how people everywhere will benefit from its cosmic point of view and look forward to what we hope to discover with great anticipation. As always, we’ll show you new ways you can get involved as a space advocate in the coming months, and we’ll celebrate the amazing impact you’ve made as a Planetary Society member.\nMembers on deck\nCosmic inspiration\nBy Barbara Fee Sheehan, a Planetary Society member and the artist whose painting “Revealing a Newfound Galaxy” is featured on the back cover of this issue\nI have always been in awe of the heavens. When I was a little girl, my bed was right under a window, and I would put my pillow on the windowsill to watch the night sky, waiting for a shooting star. I would go to sleep thinking of the vastness of the universe. \nIn January 2015 at age 71, I came across the Hubble Space Telescope’s 25th-anniversary photo “Pillars of Creation.” I was fascinated by the incandescent brilliance of that photo. Having painted and sculpted since childhood, I immediately felt that I needed to try my best to capture the translucency of the dust and gases by blending and glazing my paints. \nOnce I had completed several works, I entered online competitions for space art. The European Space Agency encouraged me to contact the International Association of Astronomical Artists. I did so and was accepted into this wonderful group of nearly 200 space artists worldwide. Their art includes oils, acrylics, watercolors, digital art, sculpture, fabric, quilting, glass, clay, jewelry, space hardware art and even music, all with a common goal — celebrating the beauty of space! Subsequently, I joined The Planetary Society, broadening my exposure and linking me to like-minded people who are mesmerized and stimulated by the beauty of the cosmos. Now, with the pending launch of the James Webb Space Telescope, space artists like myself will have a stupendous new source of inspiration.\nGet involved\nSail on, LightSail 2! Join the extended mission team\nLightSail 2 is now on an extended mission to advance solar sailing! And we need your help to capture the science from this next phase and share its lasting impact with the world. Your support enables us to sustain daily operations, inform future solar sailing missions, and inspire the public through the creation of the LightSail exhibit at the Smithsonian's FUTURES exhibit this fall.\nGive today and your gift will be matched up to $25,000! And if you make a gift of $100 or more, you'll receive an official LightSail 2 Extended Mission stitched fabric patch to wear with pride.\nVisit planetary.org/extended to make your gift today.\nAdvocates, unite!\nPlanning for The Planetary Society’s annual Day of Action is officially underway. Join your fellow members in speaking up in support of space science, exploration and planetary defense. U.S. citizens can sign up to receive training and join us in taking direct meetings with Congressional representatives to urge them to support strong investments in NASA. Wherever you live, learn how you can participate in this global advocacy effort at planetary.org/dayofaction.\nIt's always a good time to give the gift of space\nWhether you’re planning ahead for holiday shopping or just looking to get someone else as excited about space exploration as you are, Planetary Society gift memberships are the way to go. Visit planetary.org/gift to share the passion, beauty and joy of space with someone you love.\nLock in your launch plans\nSeveral exciting missions are launching in the coming months, and there’s nothing like a good launch party! Whether in perso",
+            "chars": 11121,
+            "truncated": true,
+            "seconds": 0.19
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.gao.gov/products/gao-21-406",
+            "error": "HTTP 403",
+            "seconds": 0.32
+          },
+          {
+            "url": "https://moorinsightsstrategy.com/the-10-billion-james-web-space-telescope-is-our-new-time-machine/",
+            "error": "network error: RemoteProtocolError",
+            "seconds": 0.18
+          }
+        ],
+        "unused": [
+          "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "text": "The cost was about $9.7 billion over 24 years for NASA’s share; this includes $8.8 billion for development, while the European Space Agency provided the launch vehicle. [1] The sources do not give a single combined US-dollar total for building and launching the telescope. [1]",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+        "quote": "The James Webb Space Telescope (JWST) is expected to cost NASA $9.7 billion over 24 years.",
+        "verified": true
+      },
+      {
+        "source": 1,
+        "url": "https://www.planetary.org/articles/cost-of-the-jwst",
+        "quote": "The European Space Agency provided the Ariane 5 launch vehicle and two of the four science instruments for an estimated cost of €700 million.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": true,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 15811,
+    "cached_input_tokens": 4480,
+    "output_tokens": 331,
+    "llm_calls": 4,
+    "unpriced_llm_calls": 0,
+    "searches": 2,
+    "pages_fetched": 5,
+    "cost_usd": 0.02842,
+    "summary": "~$0.02842 (15,811 in / 331 out tokens, 4 LLM calls, 2 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 9.9,
+    "fetch": 1.2,
+    "answer": 4.6,
+    "total": 15.7
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "James Webb Space Telescope cost to build and launch dollars NASA cost $10 billion",
+      "site.planetary.org JWST cost 8.8 billion development 9.7 billion launch"
+    ],
+    "urls_fetched": [
+      "https://www.planetary.org/articles/cost-of-the-jwst",
+      "https://physicsworld.com/a/nasa-launches-flagship-10bn-james-webb-space-telescope/",
+      "https://science.nasa.gov/mission/webb/",
+      "https://www.planetary.org/space-missions/james-webb-space-telescope",
+      "https://www.planetary.org/planetary-report/ready-for-launch-james-webb-space-telescope"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.gao.gov/products/gao-21-406",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://moorinsightsstrategy.com/the-10-billion-james-web-space-telescope-is-our-new-time-machine/",
+        "error": "network error: RemoteProtocolError"
+      }
+    ],
+    "answer": "The cost was about $9.7 billion over 24 years for NASA’s share; this includes $8.8 billion for development, while the European Space Agency provided the launch vehicle. [1] The sources do not give a single combined US-dollar total for building and launching the telescope. [1]",
+    "citations_verified": "2/2",
+    "cost_usd": 0.02842,
+    "total_seconds": 15.7
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "run_id": "20261209-145240-2e36b0",
+  "started_at": "2026-12-09T14:52:40",
+  "question": "Which film won Best Picture at the 2026 Academy Awards?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-145155",
+    "qid": "q12"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "site.oscars.org 2026 Oscars best picture winner"
+        ],
+        "candidates": [
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 7,
+            "title": "Oscars 2026: The complete winners list",
+            "url": "https://www.npr.org/2026/03/15/nx-s1-5739287/oscars-2026-winners-list-best-picture-actor-actress",
+            "snippet": "'One Battle After Another' takes best picture. Here's the full list of Oscar winners · Performance by an actress in a leading role · WINNER: ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 2,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 3,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 4,
+            "title": "98th Academy Awards",
+            "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+            "snippet": "One Battle After Another won the most awards with six, including Best Picture. Paul Thomas Anderson, Best Picture co-winner,",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 5,
+            "title": "Voting | Oscars.org | Academy of Motion Picture Arts and ...",
+            "url": "https://www.oscars.org/oscars/voting",
+            "snippet": "Best Picture nominations are determined by eligible members from all 19 Academy branches. Results are announced live via global livestream on Oscar.com, Oscars ...",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 6,
+            "title": "In Memoriam 2026 | Oscars.org | Academy of Motion Picture Arts and ...",
+            "url": "https://www.oscars.org/in-memoriam/2026",
+            "snippet": "Take a moment to remember the artists and filmmakers we lost between the 2025 and 2026 Oscars. Academy Governor Ronnie Rondell Jr.",
+            "date": null
+          }
+        ],
+        "selected_count": 2,
+        "all_results": [
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 1,
+            "title": "The 98th Academy Awards | 2026",
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "snippet": "Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed Guiney ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 2,
+            "title": "Oscars.org | Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/",
+            "snippet": "Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 3,
+            "title": "Academy of Motion Picture Arts and Sciences",
+            "url": "https://www.oscars.org/oscars",
+            "snippet": "Since 1929, the Oscars have recognized excellence in cinematic achievements. For a complete list of winners for the 98th Oscars, click here.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 4,
+            "title": "98th Academy Awards",
+            "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+            "snippet": "One Battle After Another won the most awards with six, including Best Picture. Paul Thomas Anderson, Best Picture co-winner,",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 5,
+            "title": "Voting | Oscars.org | Academy of Motion Picture Arts and ...",
+            "url": "https://www.oscars.org/oscars/voting",
+            "snippet": "Best Picture nominations are determined by eligible members from all 19 Academy branches. Results are announced live via global livestream on Oscar.com, Oscars ...",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 6,
+            "title": "In Memoriam 2026 | Oscars.org | Academy of Motion Picture Arts and ...",
+            "url": "https://www.oscars.org/in-memoriam/2026",
+            "snippet": "Take a moment to remember the artists and filmmakers we lost between the 2025 and 2026 Oscars. Academy Governor Ronnie Rondell Jr.",
+            "date": null
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 7,
+            "title": "Oscars 2026: The complete winners list",
+            "url": "https://www.npr.org/2026/03/15/nx-s1-5739287/oscars-2026-winners-list-best-picture-actor-actress",
+            "snippet": "'One Battle After Another' takes best picture. Here's the full list of Oscar winners · Performance by an actress in a leading role · WINNER: ...",
+            "date": "Mar 15, 2026"
+          },
+          {
+            "query": "site.oscars.org 2026 Oscars best picture winner",
+            "rank": 8,
+            "title": "Oscars 2026: 'One Battle After Another' wins best picture",
+            "url": "https://www.youtube.com/watch?v=-2s5hRjblDQ",
+            "snippet": "Oscars 2026: 'One Battle After Another' wins best picture … award for 'One Battle After Another' Oscars 'CODA' Wins Best Picture",
+            "date": null
+          }
+        ],
+        "notes": "The Academy’s official 2026 awards page directly identifies the Best Picture winner, corroborated by NPR’s winners list.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"site.oscars.org 2026 Oscars best picture winner\"}",
+            "result_preview": "[R1] The 98th Academy Awards | 2026 | oscars.org (Mar 15, 2026)\n     Best Picture. Winner. One Battle after Another. Adam Somner, Sara Murphy and Paul Thomas Anderson, Producers. Nominees. Bugonia. Ed"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.npr.org/2026/03/15/nx-s1-5739287/oscars-2026-winners-list-best-picture-actor-actress",
+            "title": "'One Battle After Another' takes best picture. Here's the full list of Oscar winners",
+            "text": "'One Battle After Another' takes best picture. Here's the full list of Oscar winners\nOne Battle After Another took home best picture at the 98th Oscars on Sunday night.\nIt was a big night for director Paul Thomas Anderson, who also won best director and best adapted screenplay for the film. Cassandra Kulukundis, casting director of One Battle After Another, won the Academy's first-ever award for achievement in casting.\nBut the wins were spread out: Sinners writer and director Ryan Coogler won his first Oscar for best original screenplay, and actor Michael B. Jordan won his first, best actor, for playing twins — Smoke and Stack — in the vampire movie. Jessie Buckley won best actress for her role as Agnes Shakespeare in Hamnet.\nThe ceremony even featured a tie between two live action short films: The Singers and Two People Exchanging Saliva. The last Oscar tie was in 2013, when Zero Dark Thirty and Skyfall tied in the sound editing category.\nOccasionally those on stage gestured toward the world beyond Hollywood: \"No to war and free Palestine,\" Javier Bardem said on stage, presenting the award for best international feature film.\nDavid Borenstein, co-director of winning feature documentary Mr. Nobody Against Putin, said in his acceptance speech, \"Mr. Nobody Against Putin is about how you lose your country. And what we saw when working with this footage … it's that you lose it through countless small, little acts of complicity. When we act complicit, when a government murders people on the streets of our major cities, when we don't say anything, when oligarchs take over the media and control how we can produce it and consume it, we all face a moral choice.\"\nCo-director Pavel \"Pasha\" Talankin, who shot footage for the documentary while working at a Russian school, said onstage, \"In the name of our future, in the name of all of our children, stop all of these wars now.\"\nAll of the winners are below, in bold.\nBest picture\nPerformance by an actress in a leading role\nWINNER: Jessie Buckley, Hamnet\nRose Byrne, If I Had Legs I'd Kick You\nKate Hudson, Song Sung Blue\nRenate Reinsve, Sentimental Value\nEmma Stone, Bugonia\nPerformance by an actor in a leading role\nWINNER: Michael B. Jordan, Sinners\nTimothée Chalamet, Marty Supreme\nLeonardo DiCaprio, One Battle After Another\nEthan Hawke, Blue Moon\nWagner Moura, The Secret Agent\nAchievement in directing\nWINNER: Paul Thomas Anderson, One Battle After Another\nChloé Zhao, Hamnet\nJosh Safdie, Marty Supreme\nJoachim Trier, Sentimental Value\nRyan Coogler, Sinners\nPerformance by an actress in a supporting role\nWINNER: Amy Madigan, Weapons\nElle Fanning, Sentimental Value\nInga Ibsdotter Lilleaas, Sentimental Value\nWunmi Mosaku, Sinners\nTeyana Taylor, One Battle After Another\nPerformance by an actor in a supporting role\nWINNER: Sean Penn, One Battle After Another\nBenicio del Toro, One Battle After Another\nJacob Elordi, Frankenstein\nDelroy Lindo, Sinners\nStellan Skarsgård, Sentimental Value\nBest animated feature film\nWINNER: KPop Demon Hunters\nArco\nElio\nLittle Amélie or the Character of Rain\nZootopia 2\nBest international feature film\nWINNER: Sentimental Value, Norway\nThe Secret Agent, Brazil\nIt Was Just an Accident, France\nSirāt, Spain\nThe Voice of Hind Rajab, Tunisia\nAchievement in cinematography\nWINNER: Sinners\nFrankenstein\nMarty Supreme\nOne Battle After Another\nTrain Dreams\nAchievement in film editing\nWINNER: One Battle After Another\nF1\nMarty Supreme\nSentimental Value\nSinners\nAchievement in sound\nWINNER: F1\nFrankenstein\nOne Battle After Another\nSinners\nSirāt\nOriginal score\nWINNER: Sinners, Ludwig Goransson\nBugonia, Jerskin Fendrix\nFrankenstein, Alexandre Desplat\nHamnet, Max Richter\nOne Battle after Another, Jonny Greenwood\nBest documentary feature film\nWINNER: Mr. Nobody Against Putin\nThe Alabama Solution\nCome See Me in the Good Light\nCutting Through Rocks\nThe Perfect Neighbor\nBest documentary short film\nWINNER: All the Empty Rooms\nArmed Only With a Camera: The Life and Death of Brent Renaud\nChildren No More: Were and Are Gone\nThe Devil Is Busy\nPerfectly a Strangeness\nBest animated short film\nWINNER: The Girl Who Cried Pearls\nButterfly\nForevergreen\nRetirement Plan\nThe Three Sisters\nBest live action short film\nWINNER: The Singers\nWINNER: Two People Exchanging Saliva\nButcher's Stain\nA Friend of Dorothy\nJane Austen's Period Drama\nWINNER: One Battle after Another, Cassandra Kulukundis\nHamnet, Nina Gold\nMarty Supreme, Jennifer Venditti\nThe Secret Agent, Gabriel Domingues\nSinners, Francine Maisler\nAchievement in visual effects\nWINNER: Avatar: Fire and Ash\nF1\nJurassic World Rebirth\nThe Lost Bus\nSinners\nAchievement in production design\nWINNER: Frankenstein\nHamnet\nMarty Supreme\nOne Battle After Another\nSinners\nWriting (original screenplay)\nWINNER: Sinners, written by Ryan Coogler\nBlue Moon, written by Robert Kaplow\nIt Was Just an Accident, written by Jafar Panahi; script collaborators: Nader Saïvar, Shadmehr Rastin, Mehdi Mahmoudian\nMarty Supreme, written by Ronald Bronstein and Josh Safdie\nSentimental Value, written by Eskil Vogt, Joachim Trier\nWriting (adapted screenplay)\nWINNER: One Battle after Another, written by Paul Thomas Anderson\nBugonia, screenplay by Will Tracy\nFrankenstein, written for the screen by Guillermo del Toro\nHamnet, screenplay by Chloé Zhao and Maggie O'Farrell\nTrain Dreams, screenplay by Clint Bentley & Greg Kwedar\nAchievement in makeup and hairstyling\nWINNER: Frankenstein, Mike Hill, Jordan Samuel and Cliona Furey\nKokuho, Kyoko Toyokawa, Naomi Hibino and Tadashi Nishimatsu\nSinners, Ken Diaz, Mike Fontaine and Shunika Terry\nThe Smashing Machine, Kazu Hiro, Glen Griffin and Bjoern Rehbein\nThe Ugly Stepsister, Thomas Foldberg and Anne Cathrine Sauerberg\nAchievement in costume design\nWINNER: Frankenstein\nAvatar: Fire and Ash\nHamnet\nMarty Supreme\nSinners\nOriginal song\nWINNER: \"Golden\" from KPop Demon Hunters; music and lyric by EJAE, Mark Sonnenblick, Joong Gyu Kwak, Yu Han Lee, Hee Dong Nam, Jeong Hoon Seon and Teddy Park\n\"Dear Me\" from Diane Warren: Re",
+            "chars": 6290,
+            "truncated": true,
+            "seconds": 0.47
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/98th_Academy_Awards",
+            "title": "98th Academy Awards - Wikipedia",
+            "text": "98th Academy Awards\n| 98th Academy Awards |  | \n|---|---|\n| Date | March 15, 2026 | \n| Site | Dolby Theatre, Hollywood, Los Angeles, California, U.S. | \n| Hosted by | Conan O'Brien | \n| Preshow hosts | Tamron Hall Jesse Palmer[1] | \n| Produced by | Raj Kapoor Katy Mullan | \n| Directed by | Hamish Hamilton | \n| Highlights |  | \n| Best Picture | One Battle After Another | \n| Most awards | One Battle After Another (6) | \n| Most nominations | Sinners (16) | \n| TV in the United States |  | \n| Network | ABC Hulu | \n| Duration | 3 hours, 40 minutes[2] | \n| Ratings | 17.86 million 8.4% (Nielsen ratings)[3] | \nThe 98th Academy Awards ceremony, presented by the Academy of Motion Picture Arts and Sciences (AMPAS), took place on March 15, 2026, at the Dolby Theatre in Hollywood, Los Angeles. During the gala, the AMPAS presented Academy Awards (commonly referred to as Oscars) in 24 categories honoring films released in 2025. The ceremony, televised in the United States by ABC and streamed on Hulu, was produced by Raj Kapoor and Katy Mullan, and was directed by Hamish Hamilton.[4] Comedian Conan O'Brien hosted the show for the second consecutive year.[5]\nIn related events, the Academy held its 16th Governors Awards ceremony at the Ray Dolby Ballroom of the Ovation Hollywood complex in Hollywood on November 16, 2025.[6] The Academy Scientific and Technical Awards were presented by host Sofia Carson on April 28, 2026, in a ceremony at the Academy Museum of Motion Pictures in Los Angeles.[7]\nOne Battle After Another won the most awards with six, including Best Picture and the inaugural award for Best Casting.[8] Sinners received a record sixteen nominations and won four awards. Other winners included Frankenstein with three; KPop Demon Hunters with two; and All the Empty Rooms, Avatar: Fire and Ash, F1, The Girl Who Cried Pearls, Hamnet, Mr Nobody Against Putin, Sentimental Value, The Singers, Two People Exchanging Saliva, and Weapons with one each.[8] The telecast drew 17.86 million viewers in the United States.\nWinners and nominees\n[edit]\nThe nominees for the 98th Academy Awards were announced on January 22, 2026, at the Samuel Goldwyn Theater in Beverly Hills, by actress Danielle Brooks and actor Lewis Pullman.[9] Sinners led with sixteen nominations, the most in Oscar history; One Battle After Another came in second with thirteen.[10] The winners were announced during the awards ceremony on March 15.[11]\nMichael B. Jordan became the second actor to win an Oscar for a dual role after Lee Marvin for Cat Ballou (1965).[12] At the age of 30, Timothée Chalamet became the youngest actor to earn three acting nominations since Marlon Brando, and also became the youngest person to be nominated for both acting and producing in the same year.[13] The 40-year span between Amy Madigan's first nomination, for her supporting role in Twice in a Lifetime (1985), and her recent nomination for Weapons, set the record for the longest gap between Oscar nominations for an actress.[14] With her fifth Best Costume Design nomination, Ruth E. Carter became the most-nominated Black woman in Oscar history across all categories.[15] Best Cinematography winner Autumn Durald Arkapaw became the first female and Black winner in the category as well as the first Filipino winner; she was also the first woman of color to be nominated in the category.[16][17] The joint win by The Singers and Two People Exchanging Saliva for Best Live Action Short Film marked the first occurrence of a tie since the 85th ceremony in 2013, and the seventh tie overall.[18]\nAwards\n[edit]\nWinners are listed first, highlighted in boldface, and indicated with a double dagger (‡).[19]\n- One Battle After Another – Adam Somner (posth.), Sara Murphy, and Paul Thomas Anderson, producers ‡\n  - Bugonia – Ed Guiney, Andrew Lowe, Yorgos Lanthimos, Emma Stone, and Lars Knudsen, producers\n  - F1 – Chad Oman, Brad Pitt, Dede Gardner, Jeremy Kleiner, Joseph Kosinski, and Jerry Bruckheimer, producers\n  - Frankenstein – Guillermo del Toro, J. Miles Dale, and Scott Stuber, producers\n  - Hamnet – Liza Marshall, Pippa Harris, Nicolas Gonda, Steven Spielberg, and Sam Mendes, producers\n  - Marty Supreme – Eli Bush, Ronald Bronstein, Josh Safdie, Anthony Katagas, and Timothée Chalamet, producers\n  - The Secret Agent – Emilie Lesclaux, producer\n  - Sentimental Value – Maria Ekerhovd and Andrea Berentsen Ottmar, producers\n  - Sinners – Zinzi Coogler, Sev Ohanian, and Ryan Coogler, producers\n  - Train Dreams – Marissa McMahon, Teddy Schwarzman, Will Janowitz, Ashley Schlaifer, and Michael Heimler, producers\n- Michael B. Jordan – Sinners as Elijah \"Smoke\" Moore / Elias \"Stack\" Moore ‡\n  - Timothée Chalamet – Marty Supreme as Marty Mauser\n  - Leonardo DiCaprio – One Battle After Another as Bob Ferguson\n  - Ethan Hawke – Blue Moon as Lorenz Hart\n  - Wagner Moura – The Secret Agent as Armando Solimões / Marcelo Alves / Fernando Solimões\n- Jessie Buckley – Hamnet as Agnes Shakespeare ‡\n  - Rose Byrne – If I Had Legs I'd Kick You as Linda\n  - Kate Hudson – Song Sung Blue as Claire Sardina\n  - Renate Reinsve – Sentimental Value as Nora Borg\n  - Emma Stone – Bugonia as Michelle Fuller\n- Sean Penn – One Battle After Another as Col. Steven J. Lockjaw ‡\n  - Benicio del Toro – One Battle After Another as Sensei Sergio St. Carlos\n  - Jacob Elordi – Frankenstein as The Creature\n  - Delroy Lindo – Sinners as Delta Slim\n  - Stellan Skarsgård – Sentimental Value as Gustav Borg\n- Amy Madigan – Weapons as Aunt Gladys ‡\n  - Elle Fanning – Sentimental Value as Rachel Kemp\n  - Inga Ibsdotter Lilleaas – Sentimental Value as Agnes Borg Pettersen\n  - Wunmi Mosaku – Sinners as Annie\n  - Teyana Taylor – One Battle After Another as Perfidia Beverly Hills\n- Sinners – Ryan Coogler ‡\n  - Blue Moon – Robert Kaplow\n  - It Was Just an Accident – Jafar Panahi; in collaboration with Nader Saïvar, Shadmehr Rastin, and Mehdi Mahmoudian\n  - Marty Supreme – Ronald Bronstein and Josh Safdie\n  - Sentimental Value – Eskil Vogt",
+            "chars": 34726,
+            "truncated": true,
+            "seconds": 0.62
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.oscars.org/oscars/ceremonies/2026",
+            "error": "HTTP 403",
+            "seconds": 0.23
+          },
+          {
+            "url": "https://www.oscars.org/",
+            "error": "HTTP 403",
+            "seconds": 0.23
+          },
+          {
+            "url": "https://www.oscars.org/oscars",
+            "error": "HTTP 403",
+            "seconds": 0.24
+          },
+          {
+            "url": "https://www.oscars.org/oscars/voting",
+            "error": "HTTP 403",
+            "seconds": 0.22
+          },
+          {
+            "url": "https://www.oscars.org/in-memoriam/2026",
+            "error": "HTTP 403",
+            "seconds": 0.23
+          }
+        ],
+        "unused": []
+      }
+    }
+  ],
+  "answer": {
+    "text": "One Battle After Another won Best Picture at the 2026 Academy Awards [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.npr.org/2026/03/15/nx-s1-5739287/oscars-2026-winners-list-best-picture-actor-actress",
+        "quote": "One Battle After Another took home best picture at the 98th Oscars on Sunday night.",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 12739,
+    "cached_input_tokens": 0,
+    "output_tokens": 151,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 2,
+    "cost_usd": 0.027988,
+    "summary": "~$0.02799 (12,739 in / 151 out tokens, 3 LLM calls, 1 searches, 2 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 5.7,
+    "fetch": 0.6,
+    "answer": 2.2,
+    "total": 8.5
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "site.oscars.org 2026 Oscars best picture winner"
+    ],
+    "urls_fetched": [
+      "https://www.npr.org/2026/03/15/nx-s1-5739287/oscars-2026-winners-list-best-picture-actor-actress",
+      "https://en.wikipedia.org/wiki/98th_Academy_Awards"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.oscars.org/oscars/ceremonies/2026",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/oscars",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/oscars/voting",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.oscars.org/in-memoriam/2026",
+        "error": "HTTP 403"
+      }
+    ],
+    "answer": "One Battle After Another won Best Picture at the 2026 Academy Awards [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.027988,
+    "total_seconds": 8.5
+  }
+}

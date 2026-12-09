@@ -181,8 +181,25 @@ Newest entries at the bottom.
 - **Parallelism:** `EVAL_PARALLEL = 3`. The gateway's ~10 s per call is waiting time, not a capacity limit, so running 3 questions at once should cut wall time about 3x. Measured below.
 - **Validation:** Scored the 5 stage-5 runs as batch `stage5` (no judge): numbers match the manual stage-5 table (evidence 100%, answer facts 100%, citation support 100%). Gold domain fetched was 80%: q01's pages were Al Jazeera, NPR and similar, not on our gold list. That's a known limitation of gold lists, which is why evidence recall is the main recall metric.
 
-## D21. Gateway outage during the first 15-question batch (2026-12-09) — OPEN
+## D21. Gateway outage during the first 15-question batch (2026-12-09)
 - **Problem:** Batch `20261209-144314` failed on all 15 questions. heyroute returned HTTP 503 `model_unavailable` for gpt-6.1-terra ("temporarily unable to process requests; retry in 5 s or switch models"). Each run stopped at its first LLM call, so no answers were produced and the batch was not scored. Its 15 failed run logs are kept as evidence.
 - **What we tried:** 3 single sequential calls with no parallelism: all 503 within 0.1 s, so parallel requests were not the cause. Checked other models at the same moment: gpt-5.6-terra, gpt-6.1-sol and gpt-6-sol all answered, in 1-4 s (much faster than the ~10 s measured in D14). The gateway also now lists gpt-6.2-astra and gpt-6.2-sol.
 - **Options:** (a) wait for gpt-6.1-terra to come back, which keeps results comparable with stage 5; (b) switch to an available model, e.g. gpt-5.6-terra ($2/$12 per 1M tokens) or gpt-6.1-sol ($2/$10), about 2x the cost. Stage 5 numbers would then come from a different model.
-- **Decision:** Pending (user).
+- **Decision:** (b), the user's choice: switch to **gpt-6.1-sol** rather than gpt-5.6-terra. It is the same 6.1 generation as gpt-6.1-terra and cheaper on output ($2 / $0.10 cached / $10 vs $2 / $0.20 / $12 per 1M tokens). Verified before switching: it answers as itself and makes a correct tool call, also with `tool_choice="required"`, in 1.3-1.8 s. Consequence: results from stages 3-5 (gpt-6.1-terra) and stage 6 onward (gpt-6.1-sol) come from different models. Cost per run is expected to be roughly 2x.
+
+## D22. Stage 6 baseline and first measured iteration (2026-12-09)
+- **Problem:** Get a baseline on all 15 questions and fix what it exposes.
+- **Baseline** (batch `20261209-144857`, gpt-6.1-sol, 65 s wall time for 15 questions at 3 in parallel): judge 87% (12 correct / 2 partial / 1 incorrect), evidence recall 93%, citation support 100%, 2 uncited answers, $0.0215/question. Failure analysis from the run logs:
+  - q12 (incorrect): all 6 candidates were the same syndicated article on 6 local-TV domains, and all returned HTTP 403, so 0 pages were fetched and the answer was "can't answer". The query was also malformed: `site.oscars.org`.
+  - q07, q15 (uncited): the model wrote prose before a broken JSON object, so `parse_ok=False` and the citations were lost (both answers were still correct).
+  - q03 (partial): the fetched Wikipedia table mixed a 2023 figure for Nigeria with a 2026 figure for Brazil, giving a 9.6M gap; the answer itself flagged the date mismatch.
+  - q04 (partial): the answer agent was over-cautious ("no combined total") although a fetched title said "$10bn".
+  - 3 search-selection fallbacks (the agent's final pick list was not parseable).
+- **Options considered for the JSON failures:** a stronger prompt, or **JSON mode** (`response_format={"type":"json_object"}`, enforced by the server and also supported by Ollama). For `site.` queries: a prompt hint, or a fix in code.
+- **What we tried (v2, batch `20261209-145155`):** JSON mode for the answer agent and the judge, plus a prompt hint for `site:` syntax.
+- **What we measured (v2):** judge **97%** (14 correct / 1 partial), evidence recall 100%, gold domain among candidates 100%, 0 unparseable answers, 0 uncited answers, citation support 96%, $0.0251/question.
+  - The one unverified quote (q07) was genuine but came from a table: the model left out trafilatura's `|` cell separators. **Fix:** treat `|` as whitespace in the quote check. Re-scored: citation support 100%.
+  - The `site:` prompt hint was ignored (q12 and q14 still used `site.`). **Fix:** `fix_operators()` rewrites `site.x.com` to `site:x.com` in code (unit-tested; not yet measured in a batch).
+  - Search-selection fallbacks stayed at 3 (q07, q11, q13); all three answers were still correct.
+- **Caveat:** one run per question on 15 questions. q12 went from incorrect to correct mostly because the search returned different results, not because of a fix. A 1-2 question difference is within run-to-run noise. Repeated batches are needed before claiming small gains.
+- **Decision:** Keep JSON mode, the table-aware quote check and the `site:` rewrite. Next candidates: (1) the stage 7 critic / second search round when evidence is missing (q12 baseline); (2) make the search agent's final pick list a tool call (`submit_selection`) to remove fallbacks; (3) test a "don't put a guessed answer in the query" prompt; (4) human-grade a batch to check the judge.

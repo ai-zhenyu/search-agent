@@ -1,0 +1,320 @@
+{
+  "run_id": "20261209-144919-a68192",
+  "started_at": "2026-12-09T14:49:19",
+  "question": "In what year was the Eiffel Tower completed?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-sol",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144857",
+    "qid": "q06"
+  },
+  "rounds": [
+    {
+      "number": 1,
+      "search": {
+        "queries": [
+          "Eiffel Tower completed year official history"
+        ],
+        "candidates": [
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 1,
+            "title": "Eiffel Tower history, architecture, design & construction",
+            "url": "https://www.toureiffel.paris/en/the-monument/history",
+            "snippet": "Construction began on January 26, 1887. On March 31, 1889, the Tower was completed in record time – 2 years, 2 months and 5 days – and stood as a a remarkable ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 2,
+            "title": "Eiffel Tower",
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+            "snippet": "31 March 1889; 137 years ago (1889-03-31) · 15 May 1889; 137 years ago (1889-05-15) · City of Paris, France · Société d'Exploitation de la Tour Eiffel (SETE).",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 3,
+            "title": "Eiffel Tower opens in Paris | March 31, 1889",
+            "url": "https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens",
+            "snippet": "On March 31, 1889, the Eiffel Tower is dedicated in Paris in a ceremony presided over by Gustave Eiffel, the tower's designer, and attended by French Prime ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 4,
+            "title": "133 years and 330 metres - The Eiffel Tower",
+            "url": "https://www.toureiffel.paris/en/news/history-and-culture/133-years-and-1083-feet",
+            "snippet": "... the Eiffel Tower was completed on March 31, 1889. The very same day, Gustave Eiffel inaugurated the Tower, raising a large French flag at the ...",
+            "date": "Mar 31, 2022"
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 6,
+            "title": "Eiffel Tower",
+            "url": "https://kids.nationalgeographic.com/history/article/eiffel-tower",
+            "snippet": "The Eiffel Tower was officially opened at the 1889 world's fair. First held in London, England, in 1851, world's fairs showcased cutting-edge inventions, ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 7,
+            "title": "1889-2019: 130 years of amazement!",
+            "url": "https://www.toureiffel.paris/en/news/130-years/1889-2019-130-years-amazement",
+            "snippet": "March 31, 1889: the inauguration of the Tower. The construction of the Eiffel Tower structure was completed on Sunday, March 31, 1889. On ...",
+            "date": "Mar 21, 2019"
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 8,
+            "title": "The History of Eiffel Tower Made Simple",
+            "url": "https://www.klook.com/blog/eiffel-tower-history/",
+            "snippet": "Construction started in 1887 and finished in just two years. It officially opened on March 31, 1889. At the time, it was the tallest man-made ...",
+            "date": "Mar 5, 2026"
+          }
+        ],
+        "selected_count": 1,
+        "all_results": [
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 1,
+            "title": "Eiffel Tower history, architecture, design & construction",
+            "url": "https://www.toureiffel.paris/en/the-monument/history",
+            "snippet": "Construction began on January 26, 1887. On March 31, 1889, the Tower was completed in record time – 2 years, 2 months and 5 days – and stood as a a remarkable ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 2,
+            "title": "Eiffel Tower",
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+            "snippet": "31 March 1889; 137 years ago (1889-03-31) · 15 May 1889; 137 years ago (1889-05-15) · City of Paris, France · Société d'Exploitation de la Tour Eiffel (SETE).",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 3,
+            "title": "Eiffel Tower opens in Paris | March 31, 1889",
+            "url": "https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens",
+            "snippet": "On March 31, 1889, the Eiffel Tower is dedicated in Paris in a ceremony presided over by Gustave Eiffel, the tower's designer, and attended by French Prime ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 4,
+            "title": "133 years and 330 metres - The Eiffel Tower",
+            "url": "https://www.toureiffel.paris/en/news/history-and-culture/133-years-and-1083-feet",
+            "snippet": "... the Eiffel Tower was completed on March 31, 1889. The very same day, Gustave Eiffel inaugurated the Tower, raising a large French flag at the ...",
+            "date": "Mar 31, 2022"
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 5,
+            "title": "The Eiffel Tower was completed and dedicated on this day in 1889. It was built to be the main attraction of the 1889 Paris Exposition, a world's fair to celebrate the 100th anniversary of the",
+            "url": "https://www.facebook.com/libraryofcongress/posts/the-eiffel-tower-was-completed-and-dedicated-on-this-day-in-1889-it-was-built-to/1381798300659350/",
+            "snippet": "The tower, built in just about 26 months from 1887 to 1889, was originally supposed to be a temporary structure. Hard to imagine given its ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 6,
+            "title": "Eiffel Tower",
+            "url": "https://kids.nationalgeographic.com/history/article/eiffel-tower",
+            "snippet": "The Eiffel Tower was officially opened at the 1889 world's fair. First held in London, England, in 1851, world's fairs showcased cutting-edge inventions, ...",
+            "date": null
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 7,
+            "title": "1889-2019: 130 years of amazement!",
+            "url": "https://www.toureiffel.paris/en/news/130-years/1889-2019-130-years-amazement",
+            "snippet": "March 31, 1889: the inauguration of the Tower. The construction of the Eiffel Tower structure was completed on Sunday, March 31, 1889. On ...",
+            "date": "Mar 21, 2019"
+          },
+          {
+            "query": "Eiffel Tower completed year official history",
+            "rank": 8,
+            "title": "The History of Eiffel Tower Made Simple",
+            "url": "https://www.klook.com/blog/eiffel-tower-history/",
+            "snippet": "Construction started in 1887 and finished in just two years. It officially opened on March 31, 1889. At the time, it was the tallest man-made ...",
+            "date": "Mar 5, 2026"
+          }
+        ],
+        "notes": "The Eiffel Tower’s official website directly states its completion date.",
+        "stopped_reason": "final",
+        "used_fallback": false,
+        "trace": [
+          {
+            "step": 1,
+            "tool": "web_search",
+            "args": "{\"query\":\"Eiffel Tower completed year official history\"}",
+            "result_preview": "[R1] Eiffel Tower history, architecture, design & construction | toureiffel.paris\n     Construction began on January 26, 1887. On March 31, 1889, the Tower was completed in record time – 2 years, 2 mo"
+          }
+        ]
+      },
+      "fetch": {
+        "pages": [
+          {
+            "url": "https://www.toureiffel.paris/en/the-monument/history",
+            "title": "The birth of the Eiffel Tower - Official Eiffel Tower Website",
+            "text": "It was for the Paris World's Fair in 1889, the date that marked the 100th anniversary of the French Revolution, that a great competition was announced in the official government journal.\nConstruction began on January 26, 1887. On March 31, 1889, the Tower was completed in record time – 2 years, 2 months and 5 days – and stood as a a remarkable engineering achievement.\nKey figures\n| Design | 18,038 metallic parts | \n|  | 5,300 workshop designs | \n|  | 50 engineers and designers | \n| Construction | 150 workers in the Levallois-Perret factory | \n|  | Between 150 and 300 workers on the construction site | \n|  | 2,500,000 rivets | \n|  | 7,300 tonnes of iron | \n|  | 60 tonnes of paint | \n|  | 5 elevators | \n| Duration | 2 years, 2 months and 5 days of construction | \nThe construction schedule\n| Works kick-off | January 26, 1887 | \n| Start of the pillars' mounting | July 1, 1887 | \n| First floor achievement | April 1, 1888 | \n| Second floor achievement | August 14, 1888 | \n| Top and assembly achievement | March 31, 1889 | \nThe Design of the Eiffel Tower\nThe plan to build a tower 300 meters (984 feet) high was conceived as part of preparations for the Paris World's Fair of 1889.\nThe challenge was to \"study the feasibility of building an iron tower on the Champ-de-Mars with a square base, 125 meters (410 feet) across and 300 meters (984 feet) tall\". Selected from among 107 projects, it was that of Gustave Eiffel, an entrepreneur, Maurice Koechlin and Emile Nouguier, both engineers, and Stephen Sauvestre, an architect, that was accepted.\nEmile Nouguier and Maurice Koechlin, the two chief engineers in Eiffel's company, had the idea for a very tall tower in June 1884. It was to be designed like a large pylon with four columns of lattice work girders, separated at the base and coming together at the top, and joined to each other by more metal girders at regular intervals.\nThe tower project was a bold extension of this principle up to a height of 300 meters - equivalent to the symbolic height of 1,000 feet. On September 18, 1884, Eiffel registered a patent \"for a new configuration allowing the construction of metal supports and pylons capable of exceeding a height of 300 meters\".\nIn order to make the project more appealing to the public, Nouguier and Koechlin commissioned the architect Stephen Sauvestre to work on the project's appearance.\nA Very Different Original Design\nStephen Sauvestre proposed stonework pedestals to dress the legs, monumental arches to link the columns and the first level, large glass-walled halls on each level, a bulb-shaped design for the top and various other decorative features to decorate the whole of the structure. In the end the project was simplified, but certain elements such as the large arches at the base were retained, which in part give it its very characteristic appearance.\nThe curvature of the uprights is mathematically determined to offer the most efficient wind resistance possible. As Eiffel himself explains: \"All the cutting force of the wind passes into the interior of the leading edge uprights. Lines drawn tangential to each upright with the point of each tangent at the same height, will always intersect at a second point, which is exactly the point through which passes the flow resultant from the action of the wind on that part of the tower support situated above the two points in question. Before coming together at the high pinnacle, the uprights appear to burst out of the ground, and in a way to be shaped by the action of the wind\".\nThe construction\nThe assembly of the supports began on July 1, 1887 and was completed twenty-two months later.\nAll the elements were prepared in Eiffel’s factory located at Levallois-Perret on the outskirts of Paris. Each of the 18,000 pieces used to construct the Tower were specifically designed and calculated, drawn to an accuracy of one-tenth of a millimeter and then put together assembled into sections about five meters long (16 feet) each. A team of constructors, who had worked on the great metal viaduct projects, were responsible for the 150 to 300 workers on site assembling this giant construction project.\nThe Rivet Workers\nAll the metal pieces of the tower are held together by rivets, a well-refined method of construction at the time the Tower was constructed. First the pieces were assembled in the factory using bolts, later to be replaced one by one with heat-driven rivets, which contracted during cooling thus ensuring a very tight fit. A team of four men was needed for each rivet assembled: one to heat it up, another to hold it in place, a third to shape the head and a fourth to beat it with a sledgehammer. Only a third of the 2,500,000 rivets used in the construction of the Tower were inserted directly on site.\nThe uprights rest on concrete foundations installed a few metres below ground-level on top of a layer of compacted gravel. Each corner edge rests on its own supporting block, applying to it a pressure of 3 to 4 kilograms per square centimeter (approximately 43 to 57 psi) and each block is joined to the others by walls.\nOn the Seine side of the construction, the builders used watertight metal caissons and injected compressed air, so that they were able to work below the level of the water.\nThe tower was assembled using wooden scaffolding and small steam cranes mounted onto the tower itself.\nThe assembly of the first level was achieved by the use of twelve temporary wooden scaffolds, 30 meters (98 feet) high, and four larger scaffolds of 40 meters (131 feet) high each.\n\"Sand boxes\" and hydraulic jacks - replaced after use by permanent wedges - allowed the metal girders to be positioned to an accuracy of one millimetre.\nOn December 7, 1887, the joining of the major girders up to the first level was completed. The pieces were hauled up by steam cranes, which themselves climbed up the Tower as they went along using the runners to be used for the Tower's elevators.\nRecord construction time\nIt only took five months to",
+            "chars": 11717,
+            "truncated": true,
+            "seconds": 0.76
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+            "title": "Eiffel Tower - Wikipedia",
+            "text": "Eiffel Tower\n| Eiffel Tower |  | \n|---|---|\n| Tour Eiffel (French) |  | \n| Record height |  | \n| Tallest in the world from 1889 to 1930[I] |  | \n| Preceded by | Washington Monument | \n| Surpassed by | Chrysler Building | \n| General information |  | \n| Type | Observation tower Broadcasting tower | \n| Location | 7th arrondissement of Paris, France | \n| Coordinates | 48°51′29.6″N 2°17′40.2″E / 48.858222°N 2.294500°E | \n| Construction started | 28 January 1887 | \n| Completed | 31 March 1889[1] | \n| Opening | 15 May 1889[1] | \n| Owner | City of Paris, France | \n| Operator | Société d'Exploitation de la Tour Eiffel (SETE) | \n| Height |  | \n| Architectural | 300 m (984 ft)[2] | \n| Tip | 330 m (1,083 ft) | \n| Top floor | 276 m (906 ft)[2] | \n| Technical details |  | \n| Floor count | 4 (3 accessible, 1 residual)[3] | \n| Lifts/elevators | 8[4] | \n| Design and construction |  | \n| Architect | Stephen Sauvestre | \n| Structural engineer | Maurice Koechlin Émile Nouguier | \n| Main contractor | Compagnie des Etablissements Eiffel | \n| Website |  | \n| toureiffel.paris |  | \n| Official name | Tour Eiffel | \n| Type | Classé | \n| Designated | 1964 | \n| References |  | \n| I. ^\"Eiffel Tower\". Emporis. Archived from the original on 22 April 2016. |  | \n| Part of | Paris, Banks of the Seine | \n| Criteria | Cultural: i, ii, iv | \n| Reference | 600 | \n| Inscription | 1991 (15th Session) | \nThe Eiffel Tower (/ˈaɪfəl/ ⓘ EYE-fəl; French: Tour Eiffel [tuʁ ɛfɛl] ⓘ) is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.\nLocally nicknamed \"La dame de fer\" (French for \"Iron Lady\") for its use of wrought iron, it was constructed as the centrepiece of the 1889 World's Fair, and to crown the centennial anniversary of the French Revolution. Although initially criticised by some of France's leading artists and intellectuals for its design, it has since become a global cultural icon of France and one of the most recognisable structures in the world.[5] The tower received 5,889,000 visitors in 2022.[6] The Eiffel Tower is the most visited monument with an entrance fee in the world:[7] 6.91 million people ascended it in 2015. It was designated a monument historique in 1964, and was named part of a UNESCO World Heritage Site (\"Paris, Banks of the Seine\") in 1991.[8]\nThe tower is 330 metres (1,083 ft) tall,[9] about the same height as an 81-storey building, and the tallest structure in Paris. Its base is square, measuring 125 metres (410 ft) on each side. During its construction, the Eiffel Tower surpassed the Washington Monument to become by far the tallest human-made structure in the world, a title it held for 41 years until the Chrysler Building in New York City was finished in 1930. It was the first structure in the world to surpass both the 200-metre and 300-metre mark in height. Due to the addition of a broadcasting aerial at the top of the tower in 1957, it is now taller than the Chrysler Building by 11 metres (36 ft). Excluding transmitters, the Eiffel Tower is the second tallest free-standing structure in France after the Millau Viaduct.\nThe tower has three levels for visitors, with restaurants on the first and second levels. The top level's upper platform is 276 m (906 ft) above the ground—the highest public observation deck in the European Union. Tickets can be purchased to ascend by stairs or lift to the first and second levels. The climb from ground level to the first level is over 300 steps, as is the climb from the first level to the second, making the entire ascent a 600-step climb. Although there is a staircase to the top level, it is usually accessible only by lift. On this top, third level, is a private apartment built for Gustave Eiffel, who decorated it with furniture made by Jean Lachaise and invited friends such as Thomas Edison.\nHistory\nOrigin\nThe design of the Eiffel Tower is attributed to Maurice Koechlin and Émile Nouguier, two senior engineers working for the Compagnie des Établissements Eiffel. It was envisaged after discussion about a suitable centrepiece for the proposed 1889 Exposition Universelle, a world's fair to celebrate the centennial of the French Revolution. In May 1884, working at home, Koechlin made a sketch of their idea, described by him as \"a great pylon, consisting of four lattice girders standing apart at the base and coming together at the top, joined together by metal trusses at regular intervals\".[10] Eiffel initially showed little enthusiasm, but he did approve further study, and the two engineers then asked Stephen Sauvestre, the head of the company's architectural department, to contribute to the design. Sauvestre added decorative arches to the base of the tower, a glass pavilion to the first level, and other embellishments.[citation needed ]\nThe new version gained Eiffel's support: he bought the rights to the patent on the design which Koechlin, Nouguier, and Sauvestre had taken out, and the design was put on display at the Exhibition of Decorative Arts in the autumn of 1884 under the company name. On 30 March 1885, Eiffel presented his plans to the Société des Ingénieurs Civils; after discussing the technical problems and emphasising the practical uses of the tower, he finished his talk by saying the tower would symbolise\n[n]ot only the art of the modern engineer, but also the century of Industry and Science in which we are living, and for which the way was prepared by the great scientific movement of the eighteenth century and by the Revolution of 1789, to which this monument will be built as an expression of France's gratitude.[11]\nLittle progress was made until 1886, when Jules Grévy was re-elected as president of France and Édouard Lockroy was appointed as minister for trade. A budget for the exposition was passed and, on 1 May, Lockroy announced an alteration to the terms of the open competition being held for a centrepiece to the exposition, which effectively ",
+            "chars": 65851,
+            "truncated": true,
+            "seconds": 0.89
+          },
+          {
+            "url": "https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens",
+            "title": "Eiffel Tower opens in Paris | March 31, 1889 | HISTORY",
+            "text": "By: HISTORY.com Editors\nEiffel Tower opens in Paris\nOn March 31, 1889, the Eiffel Tower is dedicated in Paris in a ceremony presided over by Gustave Eiffel, the tower’s designer, and attended by French Prime Minister Pierre Tirard, a handful of other dignitaries and 200 construction workers.\nIn 1889, to honor of the centenary of the French Revolution, the French government planned an international exposition and announced a design competition for a monument to be built on the Champ-de-Mars in central Paris. Out of more than 100 designs submitted, the Centennial Committee chose Eiffel’s plan of an open-lattice wrought-iron tower that would reach almost 1,000 feet above Paris and be the world’s tallest man-made structure. Eiffel, a noted bridge builder, was a master of metal construction and designed the framework of the Statue of Liberty that had recently been erected in New York Harbor.\nEiffel’s tower was greeted with skepticism from critics who argued that it would be structurally unsound, and indignation from others who thought it would be an eyesore in the heart of Paris. Unperturbed, Eiffel completed his great tower under budget in just two years. Only one worker lost his life during construction, which at the time was a remarkably low casualty number for a project of that magnitude. The light, airy structure was by all accounts a technological wonder and within a few decades came to be regarded as an architectural masterpiece.\nBuilding the Eiffel Tower\nThe Eiffel Tower was originally not well-liked by Parisians, but over time, it has become an iconic symbol of the city.\nThe Eiffel Tower is 984 feet tall and consists of an iron framework supported on four masonry piers, from which rise four columns that unite to form a single vertical tower. Platforms, each with an observation deck, are at three levels. Elevators ascend the piers on a curve, and Eiffel contracted the Otis Elevator Company of the United States to design the tower’s famous glass-cage elevators.\nThe elevators were not completed by March 31, 1889, however, so Gustave Eiffel ascended the tower’s stairs with a few hardy companions and raised an enormous French tricolor on the structure’s flagpole. Fireworks were then set off from the second platform. Eiffel and his party descended, and the architect addressed the guests and about 200 workers. In early May, the Paris International Exposition opened, and the tower served as the entrance gateway to the giant fair.\nThe Eiffel Tower remained the world’s tallest man-made structure until the completion of the Chrysler Building in New York in 1930. Incredibly, the Eiffel Tower was almost demolished when the International Exposition’s 20-year lease on the land expired in 1909, but its value as an antenna for radio transmission saved it. It remains largely unchanged today and is one of the world’s premier tourist attractions.\nWhich Landmark Was Built First?\nCorrectly identify which building, structure or bridge was created first in this timed quiz.\nAlso on This Day in History\nDiscover more of the major events, famous births, notable deaths and everything else history-making that happened on March 31st\nRelated\nEuropean History\n43 videos\nLearn eight surprising facts about the execution device once dubbed the “National Razor” of France.\nInside the unhappy reign of Sisi, Empress of Austria and Queen of Hungary.\nFor rulers, militaries and civilians alike, the Spanish Civil War served as a dress rehearsal for the larger conflict to follow.\nAbout the author\nHISTORY.com works with a wide range of writers and editors to create accurate and informative content. All articles are regularly reviewed and updated by the HISTORY.com team. Articles with the “HISTORY.com Editors” byline have been written or edited by the HISTORY.com editors, including Amanda Onion, Christian Zapata, Cristiana Lombardo and Adrienne Donica.\nFact Check\nWe strive for accuracy and fairness. But if you see something that doesn't look right, click here to contact us! HISTORY reviews and updates its content regularly to ensure it is complete and accurate.\nCitation Information\n- Article Title\n- Eiffel Tower opens in Paris\n- Author\n- HISTORY.com Editors\n- Website Name\n- History\n- Date Accessed\n- December 07, 2026\n- Publisher\n- A&E Television Networks\n- Last Updated\n- August 17, 2026\n- Original Published Date\n- November 24, 2009",
+            "chars": 4369,
+            "truncated": false,
+            "seconds": 0.18
+          },
+          {
+            "url": "https://www.toureiffel.paris/en/news/history-and-culture/133-years-and-1083-feet",
+            "title": "133 years and 1,083 feet!",
+            "text": "There are just a few days between the Eiffel Tower celebrating its new height of 1,083 feet (March 22) and its 133rd birthday (March 31). The monument has just grown 20 feet, with the installation of a new digital radio (DAB+) antenna. What a neat little set of numbers!\nWhat happened on March 31, 1889?\nAfter 2 years, 2 months and 5 days of construction works, the Eiffel Tower was completed on March 31, 1889. The very same day, Gustave Eiffel inaugurated the Tower, raising a large French flag at the top in the company of some of his collaborators and figures from the government and City of Paris. The director of the Paris World Exhibition was also present: the “300-meter Tower” would be the star of the Exhibition, scheduled to start several weeks later.\nBack on the ground, Gustave Eiffel paid a stirring tribute to his teams and in particular, to the 300 construction workers who built what would become known as the Iron Lady. \nWhat was the Tower like on March 31, 1889?\nWas it really finished? \nOn March 31, the Tower’s interiors were not yet finished. The construction team were still busy working on every floor. Just like the major site of the World Exhibition, stretching from Champ de Mars to Trocadéro, everything was being finalized. The Tower would open to the public on May 15, 1889.\nWhat color was it?\nIn 1889, the Tower was red. The very first color was Venetian red, from the anti-rust paint originally applied to all the puddle iron pieces during pre-assembly in the Eiffel workshop in Levallois-Perret. During the month of March 1889, the Tower was covered with a thick coat of a splendid “red-brown” paint. This would be the first of its 7 official colors.\nWhat about the elevators?\nThe hydraulic elevators in each pillar that were meant to take visitors from the ground to the 2nd floor were not yet operational! They would only enter into service in June, a good month after the public opening. While waiting, the construction workers, then the first visitors had to use... the stairs, at least to the 2nd floor.\nWhat were the stairs like?\nThe Tower featured stairs with 360 steps, interspersed with landings, from the ground to the 1st floor. To get to the 2nd floor, visitors had to climb 380 steps in a very narrow, spiral staircase with no landings! Another spiral staircase connected the 2nd floor to the top: this one is not open to the public, as it is too dangerous (a portion of the historic stair is exhibited at the 1st floor of the Tower). \nHow tall was it?\nThe monument known as the “300-meter Tower” grew on the day of its inauguration. This was thanks to the large flagpole and tricolor national flag, installed at the top by Gustave Eiffel. It measured 1,024 feet (or 312 meters) when it opened to the public on May 15, 1889, for the World Exhibition.",
+            "chars": 2796,
+            "truncated": false,
+            "seconds": 0.67
+          },
+          {
+            "url": "https://kids.nationalgeographic.com/history/article/eiffel-tower",
+            "title": "Eiffel Tower",
+            "text": "Eiffel Tower\nGo behind the scenes of this amazing landmark.\nTOWER POWER\nThe Eiffel Tower in Paris, France, has serious celeb status. Completed in March 1889, it's one of the most recognizable monuments in the world. And the site, which is also known as the Iron Lady, receives nearly seven millions tourists a year. But despite its fame, the tower has some monumental secrets. Get the lowdown on this Parisian highlight.\nHIDDEN APARTMENT\nIf you were in charge of constructing the Eiffel Tower, where else would you live but ... the Eiffel Tower? Gustave Eiffel, who designed the landmark, built himself a small apartment on the top level of the structure. The sky-high hideaway had plush rugs, oil paintings, and even a grand piano. Only a few VIPs were allowed to visit, such as superstar scientist Thomas Edison. Unused since the 1920s after Eiffel's death, few knew about the 950-foot-high pad until 2015 when it opened for public viewing.\nSKY LAB\nThe top of the Eiffel Tower seems like the perfect spot to study stars and weather. No wonder Eiffel set up two small laboratories on the third level where astronomers and meteorologists could work. Eiffel conducted his own experiments as well. To learn more about how objects move against air, he dropped items attached to cords from the second level of the tower (about 380 feet above ground) and observed how they fell.\nGREEN SCENE\nMaybe this landmark should be renamed the Eco Tower. In 2015 workers gave the Iron Lady an environmentally friendly makeover by installing two wind turbines on the second level of the structure. These devices convert wind into electricity for the tower's shops and restaurants. A system was also set up to collect and funnel rainwater into the tower's toilets.\nFAIR FRENZY\nThe Eiffel Tower was officially opened at the 1889 world's fair. First held in London, England, in 1851, world's fairs showcased cutting-edge inventions, architecture, and art from around the globe. The events have revealed many \"futuristic\" inventions, including the Ferris wheel, the television, x-ray machines, and ice cream cones. The world's fair, which is now called an expo, is held every three years in a different city and country around the world.\nSPY HIGH\nThe Eiffel Tower doubled as a secret agent! During World War I—a worldwide conflict that lasted from 1914 to 1918—the French military used the tower's radio and telegraph center to communicate with ground troops and battleships. It also intercepted enemy messages. In 1916 the tower picked up a message about a female spy known as the Mata Hari. Using the captured information, the French military tracked down and arrested the agent.\nCALLING ALL DAREDEVILS\nSome people visit the Eiffel Tower for the view. Others come for more daring thrills. In 1889 a man walked up 704 of the tower's steps...on stilts. In 1952 three trapeze artists swung 400 feet aboveground from ropes without a net. And in 2010 a man roller-skated off a platform set up under the tower's first level down a 90-foot-tall ramp to the ground.\nTRUE COLORS\nThe Eiffel Tower has had a colorful history—literally. The original structure was dark red. In 1899 it was painted yellow. About 50 years ago the tower was coated in bronze paint. Today the Eiffel Tower, which gets a paint job every several years, is covered in almost 16,000 gallons of paint.\nTHE EIFFEL TOWER BY THE NUMBERS\n• When the tower opened in the 19th century, it was the world's tallest building at 1,024 feet (312.11 meters).\n• The Eiffel Tower has 1,665 stairs and three viewing platforms.\n• Nearly 50 miles of electric cables cover the structure.\n• There are 120 antennas atop the Eiffel Tower.\n• The tower is made of 18,000 iron pieces bolted together by over 2.5 million rivets.\n• 20,000 light bulbs illuminate the landmark every night.\nText by Sean McCollum from National Geographic Kids magazine, March 2016.",
+            "chars": 3877,
+            "truncated": false,
+            "seconds": 0.51
+          }
+        ],
+        "failures": [
+          {
+            "url": "https://www.klook.com/blog/eiffel-tower-history/",
+            "error": "HTTP 403",
+            "seconds": 0.28
+          }
+        ],
+        "unused": [
+          "https://www.toureiffel.paris/en/news/130-years/1889-2019-130-years-amazement"
+        ]
+      }
+    }
+  ],
+  "answer": {
+    "text": "The Eiffel Tower was completed in 1889 [1].",
+    "citations": [
+      {
+        "source": 1,
+        "url": "https://www.toureiffel.paris/en/the-monument/history",
+        "quote": "On March 31, 1889, the Tower was completed in record time",
+        "verified": true
+      }
+    ],
+    "insufficient_evidence": false,
+    "parse_ok": true
+  },
+  "usage": {
+    "models_used": [
+      "gpt-6.1-sol"
+    ],
+    "input_tokens": 10900,
+    "cached_input_tokens": 0,
+    "output_tokens": 105,
+    "llm_calls": 3,
+    "unpriced_llm_calls": 0,
+    "searches": 1,
+    "pages_fetched": 5,
+    "cost_usd": 0.02385,
+    "summary": "~$0.02385 (10,900 in / 105 out tokens, 3 LLM calls, 1 searches, 5 pages; models: gpt-6.1-sol)"
+  },
+  "seconds": {
+    "search": 7.7,
+    "fetch": 0.9,
+    "answer": 2.0,
+    "total": 10.6
+  },
+  "error": null,
+  "summary": {
+    "queries": [
+      "Eiffel Tower completed year official history"
+    ],
+    "urls_fetched": [
+      "https://www.toureiffel.paris/en/the-monument/history",
+      "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens",
+      "https://www.toureiffel.paris/en/news/history-and-culture/133-years-and-1083-feet",
+      "https://kids.nationalgeographic.com/history/article/eiffel-tower"
+    ],
+    "urls_failed": [
+      {
+        "url": "https://www.klook.com/blog/eiffel-tower-history/",
+        "error": "HTTP 403"
+      }
+    ],
+    "answer": "The Eiffel Tower was completed in 1889 [1].",
+    "citations_verified": "1/1",
+    "cost_usd": 0.02385,
+    "total_seconds": 10.6
+  }
+}
