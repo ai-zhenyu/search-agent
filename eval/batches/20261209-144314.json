@@ -1,0 +1,77 @@
+{
+  "batch_id": "20261209-144314",
+  "label": "baseline: 15 questions, stage 5 system",
+  "seconds": 73.4,
+  "runs": {
+    "q01": "20261209-144314-b5ca02",
+    "q02": "20261209-144314-28ec38",
+    "q03": "20261209-144314-3e2c5e",
+    "q04": "20261209-144346-81287b",
+    "q05": "20261209-144346-3733a5",
+    "q06": "20261209-144346-52efa3",
+    "q07": "20261209-144357-acf5c1",
+    "q08": "20261209-144357-64fa6f",
+    "q09": "20261209-144357-2c5646",
+    "q10": "20261209-144407-4ef4f0",
+    "q11": "20261209-144407-e9baf2",
+    "q12": "20261209-144407-f6e309",
+    "q13": "20261209-144417-ed5153",
+    "q14": "20261209-144417-2174f2",
+    "q15": "20261209-144417-bdfb63"
+  },
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-terra",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  }
+}

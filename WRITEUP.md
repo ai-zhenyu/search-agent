@@ -2,7 +2,7 @@
 
 *A living report, updated at the end of every work session. Detailed design rationale is in [DECISIONS.md](DECISIONS.md).*
 
-**Status (2026-12-07):** Stages 0–5 of 8 done. **The full app works:** `python cli.py "question"` gives a cited answer. On the 5 draft evaluation questions: 5/5 answers correct (judged by hand), 12/12 citation quotes found verbatim in their sources, $0.003–0.013 and 2–3 minutes per question (slow LLM gateway). Next: stage 6, an automatic scoring script, then grow the question set.
+**Status (2026-12-09):** Stages 0–5 of 8 done; stage 6 (evaluation) is built but **blocked**. **The full app works:** `python cli.py "question"` gives a cited answer. On the first 5 evaluation questions: 5/5 answers correct, 100% of citation quotes verified. The question set has grown to 15 and the scoring tools are ready, but the first 15-question batch failed because the gateway's `gpt-6.1-terra` model was unavailable (HTTP 503) (D21). Next: re-run the batch, or switch models (user decision).
 
 ---
 
@@ -140,7 +140,19 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - The search agent still sometimes puts the answer it believes into a query, e.g. `site:fifa.com "Spain" "Argentina" "1-0"`. It also once added "December 2026" (today's month) to a query about a July event.
 - fifa.com pages always fail (built by JavaScript), so in one run 4 of 8 candidates were wasted on them.
 
-**Spend so far:** about $0.12 in LLM calls (estimated) and about 55 Serper searches from the free credits.
+**Spend so far:** about $0.12 in LLM calls (estimated) and about 60 Serper searches from the free credits.
+
+### Stage 6: evaluation tooling (built; full batch pending)
+
+- **Question set:** 15 questions (D19), covering simple fact, numeric, comparison, multi-hop, recent events (2026), false premise and disputed/definitional. The 2026 answers were checked with real searches first.
+- **`python -m eval.run_eval`:** runs a batch, 3 questions at a time, tagging each run log with its batch and question id.
+- **`python -m eval.score <batch>`:** produces a Markdown and JSON report (D20):
+  - Recall: a trusted domain among candidates and among fetched pages; the share of key facts present in the fetched text.
+  - Correctness: key facts present in the answer (automatic); an LLM judge (correct / partial / incorrect, cached); optional human grades from a CSV, with judge-human agreement.
+  - Citation support: quotes rechecked against the stored page text.
+  - Cost, time, pages and fetch failure rate.
+- **Scorer check on the 5 stage-5 runs** (batch `stage5`, no judge): evidence recall 100%, key facts in answer 100%, citation support 100%, trusted domain fetched 80% (q01's pages were Al Jazeera and similar, which aren't on the gold list; this is why evidence recall is the main recall metric). Average $0.0076 and 162 s per question, fetch failure rate 43%.
+- **First 15-question batch:** failed. The gateway returned 503 `model_unavailable` for gpt-6.1-terra on every request, while other models on the gateway still worked (D21).
 
 ## 6. Problems found and how we handled them
 
@@ -174,8 +186,14 @@ Common failure causes: sites blocking automated downloads (HTTP 403/429: gao.gov
 - **Stage 4:** built the fetch tool and fetch agent (D15). The first search-then-fetch run found the key facts for 4/5 questions; after forcing a first search and adding backup candidates, 5/5 (D16).
 - **Stage 5:** built the answer agent with automatic quote checking (D17), the orchestrator, the run log format (D18) and `cli.py`. Full app on the 5 questions: 5/5 correct, 12/12 quotes verified (after accepting "..." in quotes). The first 6 run logs are in `runs/`.
 
+### Session 4 — 2026-12-09
+- Grew the evaluation set to 15 questions (D19); verified the three 2026 answers with real searches.
+- **Stage 6 (tooling):** `eval/run_eval.py` (batch runner, 3 in parallel) and `eval/score.py` (recall, correctness with auto check plus LLM judge plus optional human grades, citation support) (D20). Validated the scorer on the 5 stage-5 runs.
+- First 15-question batch failed: the gateway's gpt-6.1-terra returned 503 for every request; other gateway models worked (D21, open).
+
 ## 8. Next steps
 
+0. **Unblock the evaluation (D21):** re-run `python -m eval.run_eval` once gpt-6.1-terra is back, or switch models.
 1. **Stage 6:** `eval/score.py` to score run logs automatically: recall (trusted domain fetched, key facts present in fetched text), correctness (key facts in the answer, plus a manual or LLM-judge check), citation support (quotes rechecked from stored text). Then grow the question set to 20–30.
 2. **Possible prompt fix** (to measure in stage 6): tell the search agent not to put a suspected answer or the current month into queries.
 3. **Stage 7:** critic agent and the search-again loop, measured against stage 6.

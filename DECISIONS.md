@@ -163,3 +163,26 @@ Newest entries at the bottom.
 
 ## D18. Run log format (2026-12-07)
 - **Decision:** One JSON file per run, `runs/<YYYYMMDD-HHMMSS>-<6 hex>.json`, containing: the question; a config snapshot (UPPER_CASE constants only, so no API keys); per round, the search output (queries, all results, candidates, trace) and fetch output (pages **with their text**, so citations can be re-checked offline, plus failures with errors); the answer and citations; usage and cost; seconds per stage; any error. A flat `summary` block at the top-level gives the queries, URLs fetched and failed, the answer, citations verified, cost and time for quick reading. Checked: no key-like strings in the log.
+
+## D19. Evaluation set grown to 15 questions (2026-12-09)
+- **Problem:** 5 questions are too few to measure anything; the user asked for 15 (target 20-30 later).
+- **Decision:** Added q06-q15 to cover more question types: simple fact (Eiffel Tower), exact numeric (speed of light), comparison with arithmetic (Burj Khalifa vs Shanghai Tower), **multi-hop** (US president at Hubble's launch), recent numeric (2026 Winter Olympics golds), recent events (2026 Nobel Prize in Physics, 2026 Best Picture), **false premise** (Einstein's "second" Nobel), disputed/definitional (tomato), comparison with varying numbers (Spanish vs English native speakers).
+- **What we did:** Checked the three 2026 answers with real Serper searches before writing them down: Norway 18 golds (Yahoo Sports medal table), Francis Halzen / IceCube (nobelprize.org), One Battle After Another (oscars.org). Noted a trap: an abc.com snippet lists "Bugonia" (a nominee) first under Best Picture.
+
+## D20. Evaluation method (2026-12-09)
+- **Problem:** Measure recall, correctness and citation support repeatably and cheaply.
+- **Options considered for correctness:** (a) human grading only (free, most trusted, slow); (b) LLM judge only (automatic, but the judge may be wrong, and it's the same model family judging itself); (c) both, with human grades used to check how far the judge can be trusted.
+- **Decision:** (c), plus a strict automatic check.
+  - **Recall:** a gold domain among the candidates (search recall); a gold domain actually fetched; the share of `key_facts` regexes found in the fetched text (evidence recall, which doesn't depend on our gold-domain lists).
+  - **Correctness:** the share of `key_facts` in the answer (automatic, strict, misses rewordings); an LLM judge (correct / partial / incorrect against `expected_answer` and the grading notes, cached per run in `eval/judgments/`, so re-scoring is free); optional human grades from `eval/reports/<batch>_human.csv`, with judge-human agreement reported.
+  - **Citation support:** quotes rechecked from the stored page text.
+  - **Also:** cost, time, pages and fetch failure rate.
+- **Tooling:** `python -m eval.run_eval` runs a batch (each run is tagged in `meta` with the batch and question id; the batch file is in `eval/batches/`), then `python -m eval.score <batch>` writes `eval/reports/<batch>.md/.json`.
+- **Parallelism:** `EVAL_PARALLEL = 3`. The gateway's ~10 s per call is waiting time, not a capacity limit, so running 3 questions at once should cut wall time about 3x. Measured below.
+- **Validation:** Scored the 5 stage-5 runs as batch `stage5` (no judge): numbers match the manual stage-5 table (evidence 100%, answer facts 100%, citation support 100%). Gold domain fetched was 80%: q01's pages were Al Jazeera, NPR and similar, not on our gold list. That's a known limitation of gold lists, which is why evidence recall is the main recall metric.
+
+## D21. Gateway outage during the first 15-question batch (2026-12-09) — OPEN
+- **Problem:** Batch `20261209-144314` failed on all 15 questions. heyroute returned HTTP 503 `model_unavailable` for gpt-6.1-terra ("temporarily unable to process requests; retry in 5 s or switch models"). Each run stopped at its first LLM call, so no answers were produced and the batch was not scored. Its 15 failed run logs are kept as evidence.
+- **What we tried:** 3 single sequential calls with no parallelism: all 503 within 0.1 s, so parallel requests were not the cause. Checked other models at the same moment: gpt-5.6-terra, gpt-6.1-sol and gpt-6-sol all answered, in 1-4 s (much faster than the ~10 s measured in D14). The gateway also now lists gpt-6.2-astra and gpt-6.2-sol.
+- **Options:** (a) wait for gpt-6.1-terra to come back, which keeps results comparable with stage 5; (b) switch to an available model, e.g. gpt-5.6-terra ($2/$12 per 1M tokens) or gpt-6.1-sol ($2/$10), about 2x the cost. Stage 5 numbers would then come from a different model.
+- **Decision:** Pending (user).

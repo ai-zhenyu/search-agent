@@ -46,6 +46,9 @@ SKIP_DOMAINS = (
 )
 FETCH_TIMEOUT_SECONDS = 15
 
+# --- Evaluation --------------------------------------------------------------
+EVAL_PARALLEL = 3                # questions run at the same time (the gateway is slow, not busy)
+
 # --- Paths -------------------------------------------------------------------
 RUNS_DIR = "runs"
 

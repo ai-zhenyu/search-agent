@@ -1,0 +1,91 @@
+{
+  "run_id": "20261209-144314-b5ca02",
+  "started_at": "2026-12-09T14:43:14",
+  "question": "What is the official height of Mount Everest in metres according to the 2020 China-Nepal survey?",
+  "config": {
+    "LLM_PROVIDER": "openai",
+    "LLM_MODEL": "gpt-6.1-terra",
+    "LLM_REASONING_EFFORT": "low",
+    "LLM_TIMEOUT_SECONDS": 60,
+    "LLM_MAX_RETRIES": 2,
+    "PRICES_PER_M_TOKENS": {
+      "gpt-6.1-terra": {
+        "input": 1.0,
+        "cached_input": 0.05,
+        "output": 5.0
+      },
+      "gpt-5.6-terra": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "gpt-6.1-sol": {
+        "input": 2.0,
+        "cached_input": 0.1,
+        "output": 10.0
+      },
+      "gpt-6-luna": {
+        "input": 0.1,
+        "cached_input": 0.01,
+        "output": 0.5
+      }
+    },
+    "SERPER_COST_PER_QUERY": 0.001,
+    "MAX_ROUNDS": 2,
+    "MAX_QUERIES_PER_ROUND": 3,
+    "RESULTS_PER_QUERY": 8,
+    "MAX_PAGES_FETCHED": 5,
+    "MAX_CHARS_PER_PAGE": 6000,
+    "MAX_TOKENS_PER_RUN": 30000,
+    "MAX_OUTPUT_TOKENS_PER_CALL": 2000,
+    "MAX_AGENT_STEPS": 6,
+    "MAX_CANDIDATES": 8,
+    "SKIP_DOMAINS": [
+      "youtube.com",
+      "youtu.be",
+      "facebook.com",
+      "instagram.com",
+      "tiktok.com",
+      "x.com",
+      "twitter.com",
+      "linkedin.com",
+      "pinterest.com",
+      "quora.com",
+      "reddit.com"
+    ],
+    "FETCH_TIMEOUT_SECONDS": 15,
+    "EVAL_PARALLEL": 3,
+    "RUNS_DIR": "runs"
+  },
+  "meta": {
+    "batch": "20261209-144314",
+    "qid": "q01"
+  },
+  "rounds": [],
+  "answer": null,
+  "usage": {
+    "models_used": [],
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "llm_calls": 0,
+    "unpriced_llm_calls": 0,
+    "searches": 0,
+    "pages_fetched": 0,
+    "cost_usd": 0.0,
+    "summary": "~$0.00000 (0 in / 0 out tokens, 0 LLM calls, 0 searches, 0 pages; models: -)"
+  },
+  "seconds": {
+    "total": 32.7
+  },
+  "error": "InternalServerError: Error code: 503 - 模型「gpt-6.1-terra」暂时无法处理请求。请 5 秒后重试，或先改用其他模型。 (code: model_unavailable, try again in 5s, request id: 2026120922434713319685226248298dZIaESvr)",
+  "summary": {
+    "queries": [],
+    "urls_fetched": [],
+    "urls_failed": [],
+    "answer": null,
+    "citations_verified": null,
+    "cost_usd": 0.0,
+    "total_seconds": 32.7
+  }
+}

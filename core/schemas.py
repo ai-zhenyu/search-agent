@@ -107,6 +107,7 @@ class RunResult:
     started_at: str                       # ISO timestamp
     question: str
     config: dict                          # snapshot of config.py limits and model
+    meta: dict = field(default_factory=dict)          # e.g. {"batch": ..., "qid": ...} for eval runs
     rounds: list[Round] = field(default_factory=list)
     answer: Answer | None = None
     usage: dict = field(default_factory=dict)        # Budget.to_dict()

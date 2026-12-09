@@ -19,13 +19,18 @@ from core.run_log import config_snapshot, save_run
 from core.schemas import Round, RunResult
 
 
-def answer_question(question: str, on_progress: Callable[[str], None] = lambda msg: None) -> RunResult:
+def answer_question(
+    question: str,
+    on_progress: Callable[[str], None] = lambda msg: None,
+    meta: dict | None = None,
+) -> RunResult:
     now = datetime.datetime.now()
     run = RunResult(
         run_id=now.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6],
         started_at=now.isoformat(timespec="seconds"),
         question=question,
         config=config_snapshot(),
+        meta=meta or {},
     )
     budget = Budget()
     t0 = time.perf_counter()
